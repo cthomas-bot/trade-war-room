@@ -1,8 +1,88 @@
 {
  "season": "2026",
  "week": 12,
- "updated": "2026-11-29 4:50 PM PT",
+ "updated": "2026-11-30 6:31 AM PT",
  "games": [
+  {
+   "id": "401873094",
+   "kickoff": "2026-12-01T01:15Z",
+   "state": "pre",
+   "home": "TB",
+   "away": "CAR",
+   "homeScore": "0",
+   "awayScore": "0",
+   "venue": "Raymond James Stadium",
+   "tv": "ESPN",
+   "details": "TB -3.5",
+   "total": 43.5,
+   "fav": "TB",
+   "spread": 3.5,
+   "homeML": null,
+   "awayML": null,
+   "homeImplied": 23.5,
+   "awayImplied": 20.0
+  },
+  {
+   "id": "401873079",
+   "kickoff": "2026-11-26T01:00Z",
+   "state": "post",
+   "home": "LAR",
+   "away": "GB",
+   "homeScore": "26",
+   "awayScore": "13",
+   "venue": "SoFi Stadium",
+   "tv": "Netflix",
+   "weather": {
+    "roof": "dome"
+   }
+  },
+  {
+   "id": "401873081",
+   "kickoff": "2026-11-26T18:00Z",
+   "state": "post",
+   "home": "DET",
+   "away": "CHI",
+   "homeScore": "35",
+   "awayScore": "39",
+   "venue": "Ford Field",
+   "tv": "CBS",
+   "weather": {
+    "roof": "dome"
+   }
+  },
+  {
+   "id": "401873080",
+   "kickoff": "2026-11-26T21:30Z",
+   "state": "post",
+   "home": "DAL",
+   "away": "PHI",
+   "homeScore": "38",
+   "awayScore": "39",
+   "venue": "AT&T Stadium",
+   "tv": "Fox"
+  },
+  {
+   "id": "401873082",
+   "kickoff": "2026-11-27T01:20Z",
+   "state": "post",
+   "home": "BUF",
+   "away": "KC",
+   "homeScore": "13",
+   "awayScore": "10",
+   "venue": "Highmark Stadium",
+   "tv": "NBC"
+  },
+  {
+   "id": "401873083",
+   "kickoff": "2026-11-27T20:00Z",
+   "state": "post",
+   "home": "PIT",
+   "away": "DEN",
+   "homeScore": "27",
+   "awayScore": "5",
+   "venue": "Acrisure Stadium",
+   "tv": "Prime Video"
+  },
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
@@ -167,139 +247,19 @@
   {
    "id": "401873086",
    "kickoff": "2026-11-30T01:20Z",
-   "state": "pre",
+   "state": "post",
    "home": "CLE",
    "away": "LV",
-   "homeScore": "0",
-   "awayScore": "0",
+   "homeScore": "13",
+   "awayScore": "16",
    "venue": "Huntington Bank Field",
    "tv": "NBC",
-   "details": "CLE -6.5",
-   "total": 37.5,
-   "fav": "CLE",
-   "spread": 6.5,
-   "homeML": null,
-   "awayML": null,
-   "homeImplied": 22.0,
-   "awayImplied": 15.5,
    "weather": {
     "roof": "open",
-    "temp": 47.7,
-    "precip": 51,
-    "code": 3,
-    "wind": 11.5,
-    "night": true
-   }
-  },
-  {
-   "id": "401873079",
-   "kickoff": "2026-11-26T01:00Z",
-   "state": "post",
-   "home": "LAR",
-   "away": "GB",
-   "homeScore": "26",
-   "awayScore": "13",
-   "venue": "SoFi Stadium",
-   "tv": "Netflix",
-   "weather": {
-    "roof": "dome"
-   }
-  },
-  {
-   "id": "401873081",
-   "kickoff": "2026-11-26T18:00Z",
-   "state": "post",
-   "home": "DET",
-   "away": "CHI",
-   "homeScore": "35",
-   "awayScore": "39",
-   "venue": "Ford Field",
-   "tv": "CBS",
-   "weather": {
-    "roof": "dome"
-   }
-  },
-  {
-   "id": "401873080",
-   "kickoff": "2026-11-26T21:30Z",
-   "state": "post",
-   "home": "DAL",
-   "away": "PHI",
-   "homeScore": "38",
-   "awayScore": "39",
-   "venue": "AT&T Stadium",
-   "tv": "Fox",
-   "weather": {
-    "roof": "retract",
-    "temp": 54.4,
-    "precip": 0,
-    "code": 0,
-    "wind": 10.8,
-    "night": false
-   }
-  },
-  {
-   "id": "401873082",
-   "kickoff": "2026-11-27T01:20Z",
-   "state": "post",
-   "home": "BUF",
-   "away": "KC",
-   "homeScore": "13",
-   "awayScore": "10",
-   "venue": "Highmark Stadium",
-   "tv": "NBC",
-   "weather": {
-    "roof": "open",
-    "temp": 33.5,
-    "precip": 100,
-    "code": 75,
-    "wind": 13.8,
-    "night": true
-   }
-  },
-  {
-   "id": "401873083",
-   "kickoff": "2026-11-27T20:00Z",
-   "state": "post",
-   "home": "PIT",
-   "away": "DEN",
-   "homeScore": "27",
-   "awayScore": "5",
-   "venue": "Acrisure Stadium",
-   "tv": "Prime Video",
-   "weather": {
-    "roof": "open",
-    "temp": 38.0,
-    "precip": 52,
-    "code": 53,
-    "wind": 12.8,
-    "night": false
-   }
-  },
-  {
-   "id": "401873094",
-   "kickoff": "2026-12-01T01:15Z",
-   "state": "pre",
-   "home": "TB",
-   "away": "CAR",
-   "homeScore": "0",
-   "awayScore": "0",
-   "venue": "Raymond James Stadium",
-   "tv": "ESPN",
-   "details": "TB -3",
-   "total": 43.5,
-   "fav": "TB",
-   "spread": 3.0,
-   "homeML": null,
-   "awayML": null,
-   "homeImplied": 23.2,
-   "awayImplied": 20.2,
-   "weather": {
-    "roof": "open",
-    "temp": 62.8,
-    "precip": 6,
-    "code": 3,
-    "wind": 5.3,
+    "temp": 47.4,
+    "precip": 46,
+    "code": 51,
+    "wind": 6.5,
     "night": true
    }
   }
@@ -2154,57 +2114,57 @@
    "opp": "SF"
   },
   "11583": {
-   "half": 2.69,
-   "ppr": 3.06,
-   "std": 2.32,
+   "half": 2.68,
+   "ppr": 3.05,
+   "std": 2.31,
    "opp": "TB"
   },
   "12526": {
-   "half": 11.66,
-   "ppr": 14.12,
-   "std": 9.2,
+   "half": 11.62,
+   "ppr": 14.08,
+   "std": 9.16,
    "opp": "TB"
   },
   "2505": {
-   "half": 6.87,
-   "ppr": 8.32,
-   "std": 5.43,
+   "half": 6.84,
+   "ppr": 8.28,
+   "std": 5.4,
    "opp": "TB"
   },
   "4037": {
    "half": 6.39,
-   "ppr": 8.27,
-   "std": 4.52,
+   "ppr": 8.26,
+   "std": 4.51,
    "opp": "CAR"
   },
   "9506": {
-   "half": 1.32,
-   "ppr": 1.37,
+   "half": 1.33,
+   "ppr": 1.38,
    "std": 1.28,
    "opp": "CAR"
   },
   "11646": {
-   "half": 9.3,
-   "ppr": 11.2,
-   "std": 7.4,
+   "half": 9.26,
+   "ppr": 11.16,
+   "std": 7.36,
    "opp": "TB"
   },
   "7694": {
-   "half": 4.26,
-   "ppr": 5.38,
-   "std": 3.14,
+   "half": 4.24,
+   "ppr": 5.36,
+   "std": 3.12,
    "opp": "TB"
   },
   "12531": {
    "half": 0.63,
-   "ppr": 0.72,
+   "ppr": 0.71,
    "std": 0.55,
    "opp": "TB"
   },
   "7567": {
-   "half": 5.36,
-   "ppr": 6.16,
-   "std": 4.57,
+   "half": 5.38,
+   "ppr": 6.17,
+   "std": 4.59,
    "opp": "CAR"
   },
   "11618": {
@@ -2214,57 +2174,57 @@
    "opp": "CAR"
   },
   "11626": {
-   "half": 1.92,
-   "ppr": 2.29,
-   "std": 1.55,
+   "half": 1.91,
+   "ppr": 2.28,
+   "std": 1.54,
    "opp": "TB"
   },
   "4892": {
-   "half": 15.43,
-   "ppr": 15.43,
-   "std": 15.43,
+   "half": 15.49,
+   "ppr": 15.49,
+   "std": 15.49,
    "opp": "CAR"
   },
   "8111": {
-   "half": 4.72,
-   "ppr": 6.19,
+   "half": 4.71,
+   "ppr": 6.18,
    "std": 3.25,
    "opp": "CAR"
   },
   "8147": {
-   "half": 2.79,
-   "ppr": 3.48,
-   "std": 2.1,
+   "half": 2.78,
+   "ppr": 3.47,
+   "std": 2.09,
    "opp": "TB"
   },
   "13317": {
    "half": 1.87,
    "ppr": 2.22,
-   "std": 1.52,
+   "std": 1.53,
    "opp": "CAR"
   },
   "7594": {
-   "half": 14.05,
-   "ppr": 15.54,
-   "std": 12.56,
+   "half": 13.98,
+   "ppr": 15.47,
+   "std": 12.49,
    "opp": "TB"
   },
   "9228": {
-   "half": 15.23,
-   "ppr": 15.23,
-   "std": 15.23,
+   "half": 15.13,
+   "ppr": 15.13,
+   "std": 15.13,
    "opp": "TB"
   },
   "11584": {
-   "half": 19.16,
-   "ppr": 20.63,
-   "std": 17.68,
+   "half": 19.26,
+   "ppr": 20.73,
+   "std": 17.79,
    "opp": "CAR"
   },
   "12473": {
    "half": 2.55,
-   "ppr": 3.26,
-   "std": 1.85,
+   "ppr": 3.25,
+   "std": 1.84,
    "opp": "TB"
   },
   "12485": {
@@ -2276,8 +2236,14 @@
   "12514": {
    "half": 7.7,
    "ppr": 9.51,
-   "std": 5.88,
+   "std": 5.89,
    "opp": "CAR"
   }
- }
+ },
+ "errors": [
+  "weather TB: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "weather DAL: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "weather BUF: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "weather PIT: <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ]
 }
