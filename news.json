@@ -520,11 +520,12 @@
     {
       "sleeperId": "5872",
       "name": "Deebo Samuel Sr.",
-      "note": "Brock Purdy (ankle) is out for Sunday's Week 12 game vs. Seattle, so Mac Jones starts. Mike Evans is still questionable (Achilles tendinitis) on Sleeper as of the morning of Nov 29, which could add targets for Samuel but at lower QB quality.",
-      "tag": "role_down",
+      "note": "Sleeper now lists him questionable (shoulder) as of 1:53 AM PT Nov 30. Earlier: Brock Purdy (ankle) is out for Sunday's Week 12 game vs. Seattle, so Mac Jones starts. Mike Evans is still questionable (Achilles tendinitis) on Sleeper as of the morning of Nov 29, which could add targets for Samuel but at lower QB quality.",
+      "tag": "injury",
       "redraftAdj": 0.95,
       "dynastyAdj": 1.0,
-      "status": ""
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "11646",
@@ -1105,7 +1106,17 @@
       "dynastyAdj": 1.0,
       "status": "Questionable",
       "auto": true
+    },
+    {
+      "sleeperId": "4017",
+      "name": "Deshaun Watson",
+      "note": "Sleeper now lists him questionable (undisclosed) as of 1:53 AM PT Nov 30.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "4:18 PM PT Nov 29"
+  "statusChecked": "1:53 AM PT Nov 30"
 }
