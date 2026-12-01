@@ -311,16 +311,6 @@
   },
   "12474": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Woody Marks",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:41 PM PT Nov 27. Earlier: Marks (concussion) is still listed questionable on Sleeper heading into Sunday vs. Baltimore. Nov. 24 reports had him trending toward playing, but he still has to clear the protocol.",
-    "redraftAdj": 1.0,
-    "sleeperId": "12474",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "HOU"
@@ -363,16 +353,6 @@
   },
   "12490": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 0.99,
-    "name": "Bhayshul Tuten",
-    "note": "Sleeper now lists him out (ankle) as of 6:41 PM PT Nov 27. Earlier: Tuten (ankle) is still listed questionable on Sleeper as of Nov. 26, ahead of Sunday's game vs. Tennessee. Jacksonville may be cautious after he re-aggravated the injury.",
-    "redraftAdj": 0.9,
-    "sleeperId": "12490",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "JAX"
@@ -577,10 +557,19 @@
    "t": "LAR"
   },
   "12773": {
-   "changed": null,
-   "entry": null,
+   "changed": "2026-12-01T16:07:32.344440+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.95,
+    "name": "DJ Uiagalelei",
+    "note": "Sleeper's depth chart now has him as LAC's backup QB as of 8:07 AM PT Dec 1.",
+    "redraftAdj": 0.8,
+    "sleeperId": "12773",
+    "status": "",
+    "tag": "role_down"
+   },
    "i": null,
-   "qb1": true,
+   "qb1": false,
    "t": "LAC"
   },
   "13268": {
@@ -613,19 +602,19 @@
    "t": "LAR"
   },
   "13272": {
-   "changed": "2026-11-28T02:41:35.898291+00:00",
+   "changed": "2026-12-01T16:07:32.344440+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.95,
+    "dynastyAdj": 1.05,
     "name": "Carson Beck",
-    "note": "Sleeper's depth chart now has him as ARI's backup QB as of 6:41 PM PT Nov 27.",
-    "redraftAdj": 0.8,
+    "note": "Sleeper's depth chart now has him as ARI's starting QB as of 8:07 AM PT Dec 1.",
+    "redraftAdj": 1.2,
     "sleeperId": "13272",
     "status": "Out",
-    "tag": "role_down"
+    "tag": "role_up"
    },
    "i": "Out",
-   "qb1": false,
+   "qb1": true,
    "t": "ARI"
   },
   "13274": {
@@ -1026,16 +1015,6 @@
   },
   "3198": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Derrick Henry",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:41 PM PT Nov 27. Earlier: Henry (concussion) upgraded from limited to a full practice on Nov. 26, and Baltimore expects him to play Sunday at Houston, though he hasn't been announced as cleared from the protocol.",
-    "redraftAdj": 1.0,
-    "sleeperId": "3198",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "BAL"
@@ -1073,19 +1052,19 @@
    "t": "CHI"
   },
   "4017": {
-   "changed": "2026-11-30T23:25:19.726738+00:00",
+   "changed": "2026-12-01T16:07:32.344440+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.9,
+    "dynastyAdj": 0.95,
     "name": "Deshaun Watson",
-    "note": "Sleeper now lists him out (knee) as of 3:25 PM PT Nov 30. Earlier: He was carted off late in the fourth quarter of Sunday night's Nov. 29 loss to the Raiders with a left knee injury that Todd Monken called 'significant'; he was hospitalized, the Browns fear a torn ACL, and he is expected to miss the rest of the season.",
-    "redraftAdj": 0.1,
+    "note": "Sleeper's depth chart now has him as CLE's backup QB as of 8:07 AM PT Dec 1.",
+    "redraftAdj": 0.8,
     "sleeperId": "4017",
     "status": "Out",
-    "tag": "injury"
+    "tag": "role_down"
    },
    "i": "Out",
-   "qb1": true,
+   "qb1": false,
    "t": "CLE"
   },
   "4034": {
@@ -1191,16 +1170,6 @@
   },
   "5001": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Dalton Schultz",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:41 PM PT Nov 27. Earlier: Schultz was a new addition to the Texans' injury report on Thursday, Nov 26, when he was limited with an illness. A full practice Friday would likely clear him for Sunday against the Ravens.",
-    "redraftAdj": 1.0,
-    "sleeperId": "5001",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "HOU"
@@ -1239,16 +1208,6 @@
   },
   "5849": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Kyler Murray",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:41 PM PT Nov 27. Earlier: He was limited in practice on Thursday, Nov. 26 after missing Wednesday with his Grade 2 hamstring strain. Minnesota is targeting a return for the Nov. 29 game vs. Atlanta.",
-    "redraftAdj": 1.0,
-    "sleeperId": "5849",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": false,
    "t": "MIN"
@@ -1311,16 +1270,6 @@
   },
   "5947": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Jakobi Meyers",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:41 PM PT Nov 27. Earlier: He was limited again at practice Nov 25 with the ankle injury he has played through for weeks. He is questionable for Week 12.",
-    "redraftAdj": 1.0,
-    "sleeperId": "5947",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "JAX"
@@ -1381,19 +1330,19 @@
    "t": "MIN"
   },
   "6797": {
-   "changed": "2026-11-28T02:41:35.898291+00:00",
+   "changed": "2026-12-01T16:07:32.344440+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.98,
+    "dynastyAdj": 1.05,
     "name": "Justin Herbert",
-    "note": "Sleeper now lists him out (concussion) as of 6:41 PM PT Nov 27. Earlier: He did not practice Thursday, Nov. 26 and remains in the concussion protocol. If he doesn't practice Friday, he is likely to miss the Nov. 29 game vs. New England, and DJ Uiagalelei would start.",
-    "redraftAdj": 0.55,
+    "note": "Sleeper's depth chart now has him as LAC's starting QB as of 8:07 AM PT Dec 1.",
+    "redraftAdj": 1.2,
     "sleeperId": "6797",
     "status": "Out",
-    "tag": "injury"
+    "tag": "role_up"
    },
    "i": "Out",
-   "qb1": false,
+   "qb1": true,
    "t": "LAC"
   },
   "6801": {
@@ -1487,10 +1436,19 @@
    "t": "DEN"
   },
   "7527": {
-   "changed": null,
-   "entry": null,
+   "changed": "2026-12-01T16:07:32.344440+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.95,
+    "name": "Mac Jones",
+    "note": "Sleeper's depth chart now has him as SF's backup QB as of 8:07 AM PT Dec 1.",
+    "redraftAdj": 0.8,
+    "sleeperId": "7527",
+    "status": "",
+    "tag": "role_down"
+   },
    "i": null,
-   "qb1": true,
+   "qb1": false,
    "t": "SF"
   },
   "7528": {
@@ -1525,8 +1483,18 @@
    "t": "CIN"
   },
   "7567": {
-   "changed": "2026-11-05T20:58:53.319090+00:00",
-   "i": null,
+   "changed": "2026-12-01T16:07:32.344440+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.99,
+    "name": "Kenny Gainwell",
+    "note": "Sleeper now lists him questionable (shoulder) as of 8:07 AM PT Dec 1. Earlier: Gainwell had no carries and 4 catches for 23 yards on Monday night (Nov. 30) at Carolina, and Sleeper now lists him questionable with a shoulder injury as of Dec. 1.",
+    "redraftAdj": 0.88,
+    "sleeperId": "7567",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "TB"
   },
@@ -1622,16 +1590,6 @@
   },
   "8131": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Isaiah Likely",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:41 PM PT Nov 27. Earlier: Likely (groin) was limited for the second straight day on Thursday, Nov 26. Friday's report will decide his designation for Sunday at Indianapolis, and Theo Johnson would step in if he sits.",
-    "redraftAdj": 1.0,
-    "sleeperId": "8131",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "NYG"
@@ -1694,8 +1652,18 @@
    "t": "DET"
   },
   "8150": {
-   "changed": "2026-11-25T14:25:45.783978+00:00",
-   "i": null,
+   "changed": "2026-12-01T16:07:32.344440+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.95,
+    "name": "Kyren Williams",
+    "note": "Sleeper now lists him questionable (toe) as of 8:07 AM PT Dec 1. Earlier: Sleeper newly lists Williams questionable with a toe injury as of Dec. 1. That's on top of being out-carried 32-12 by Blake Corum on Nov. 25 vs. Green Bay.",
+    "redraftAdj": 0.82,
+    "sleeperId": "8150",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "LAR"
   },
@@ -1730,19 +1698,19 @@
    "t": "GB"
   },
   "8183": {
-   "changed": "2026-11-28T02:41:35.898291+00:00",
+   "changed": "2026-12-01T16:07:32.344440+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.99,
+    "dynastyAdj": 1.05,
     "name": "Brock Purdy",
-    "note": "Sleeper now lists him out (ankle) as of 6:41 PM PT Nov 27. Earlier: He missed practice again on Thursday, Nov. 26 with an ankle injury. Kyle Shanahan said it isn't a high ankle sprain but there's a 'possibility' Purdy sits Nov. 29 at Seattle, with Mac Jones starting if he does.",
-    "redraftAdj": 0.7,
+    "note": "Sleeper's depth chart now has him as SF's starting QB as of 8:07 AM PT Dec 1.",
+    "redraftAdj": 1.2,
     "sleeperId": "8183",
     "status": "Out",
-    "tag": "injury"
+    "tag": "role_up"
    },
    "i": "Out",
-   "qb1": false,
+   "qb1": true,
    "t": "SF"
   },
   "8210": {
@@ -1843,16 +1811,6 @@
   },
   "9488": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Jaxon Smith-Njigba",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:41 PM PT Nov 27. Earlier: He was limited at practice Nov 25 with an ankle injury from Week 10, the first time a health issue (not rest) has cut his reps this season. Friday's report will show whether he carries a designation for Week 12 at San Francisco.",
-    "redraftAdj": 1.0,
-    "sleeperId": "9488",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "SEA"
@@ -1884,16 +1842,6 @@
   },
   "9511": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Keaton Mitchell",
-    "note": "Sleeper now lists him out (knee) as of 6:41 PM PT Nov 27.",
-    "redraftAdj": 0.9,
-    "sleeperId": "9511",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "LAC"
@@ -1916,16 +1864,6 @@
   },
   "9756": {
    "changed": "2026-11-28T02:41:35.898291+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Jordan Addison",
-    "note": "Sleeper now lists him out (thumb) as of 6:41 PM PT Nov 27. Earlier: Addison (thumb, post-surgery) is still listed doubtful for Sunday's Week 12 game vs. Atlanta on Sleeper as of Nov 27, after missing Week 11.",
-    "redraftAdj": 0.9,
-    "sleeperId": "9756",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "MIN"
