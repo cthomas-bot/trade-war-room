@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026",
+ "updated": "Dec 2, 2026",
  "players": {
   "12522": {
    "name": "Cam Ward",
@@ -33,16 +33,16 @@
   },
   "6797": {
    "name": "Justin Herbert",
-   "headline": "Missed loss to Patriots; Week 13 status depends on protocol",
-   "news": "Herbert sat out the Nov. 29 game against New England while in the concussion protocol, and the Chargers lost 35-10 with DJ Uiagalelei making his first career start, going 15 of 34 for 180 yards with no TDs and an INT, plus multiple lost fumbles. Herbert was hurt in the Nov. 22 loss to the Jets, where he went 15 of 21 for 131 yards and 2 TDs and ran 8 times for 32 yards and a TD (22.4 half-PPR, per Sleeper). We found no update on his Week 13 status as of Dec. 1. A social media claim that he's out for the season remains unconfirmed.",
-   "take": "His Week 13 availability hinges on clearing the protocol, so the redraft contender should line up a backup plan and treat him as a sit until he is cleared. The Uiagalelei game showed how much the offense depends on him, and his recent fantasy output has leaned on rushing touchdowns. In superflex dynasty he's 28 and the franchise QB; his value is temporarily down, and the 2-9 rebuild should hold rather than sell low.",
+   "headline": "Still in concussion protocol; trending toward missing Tampa Bay game",
+   "news": "Herbert missed the Nov. 29 loss to New England, a 35-10 defeat in which DJ Uiagalelei went 15 of 34 for 180 yards with an INT in his first career start. Jim Harbaugh said Nov. 30 that Herbert remains in the concussion protocol, and reports say he is trending toward missing the Week 13 game at Tampa Bay, with Uiagalelei starting again if he isn't cleared. Sleeper lists him questionable (concussion) as of Dec. 2. His last game was Nov. 22 at the Jets, where he threw for 131 yards and 2 TDs and ran for a score (22.4 half-PPR, per Sleeper); for the season Sleeper has him at 1,851 passing yards, 8 TDs and 11 INTs in 10 games.",
+   "take": "Until he clears the protocol, treat him as out; the redraft contender should line up another quarterback for Week 13. Even when healthy, his passing output has been modest this year, and his rushing has done much of the fantasy work. In superflex dynasty he's 28 and the franchise QB, so his value is only temporarily down, and the 2-9 rebuild shouldn't sell low on a concussion.",
    "dynasty": "HOLD",
    "redraft": "SIT",
    "points": [
-    "Missed Wk 12 (concussion); LAC lost 35-10",
-    "Wk 11 at NYJ: 131 yds, 2 TD + rush TD (22.4)",
-    "No Week 13 update as of Dec. 1",
-    "Season-ending claim is unverified"
+    "In concussion protocol (Harbaugh, Nov. 30)",
+    "Trending toward missing Wk 13 at TB",
+    "Uiagalelei: 180 yds, 0 TD in Wk 12 loss",
+    "Season: 1,851 yds, 8 TD, 11 INT (Sleeper)"
    ],
    "handcuff": "",
    "sources": [
@@ -57,9 +57,13 @@
     {
      "title": "Sleeper API: 2026 Week 11 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/11"
+    },
+    {
+     "title": "Sleeper API: NFL players (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "12533": {
    "name": "Jacory Croskey-Merritt",
@@ -123,21 +127,21 @@
   },
   "13301": {
    "name": "Antonio Williams",
-   "headline": "Questionable with knee injury after 4-32 at Arizona",
-   "news": "Williams played through a knee injury in the Nov. 29 game at Arizona and caught all 4 of his targets for 32 yards on 43 of 61 snaps (5.2 half-PPR, per Sleeper). The week before, he had 9 catches for 122 yards on 11 targets against Cincinnati. As of Dec. 1, Sleeper lists him as questionable (knee). We saw a report of upcoming meniscus surgery but couldn't confirm it, so Washington's Week 13 practice reports, ahead of the game at Tennessee, are the thing to watch. Through 11 games the rookie has 41 catches for 480 yards and 2 TDs on 56 targets.",
-   "take": "Even before the knee issue, his targets dropped from 11 to 4 a week after his breakout, and he has 4 or fewer targets in seven of 11 games. With his knee status unclear, he's a bench WR4 for the contending redraft team until he practices fully. In dynasty he's a 22-year-old rookie who has been getting steady snaps with Terry McLaurin out, which fits a rebuild. Hold him, but watch for news on whether the knee needs surgery.",
+   "headline": "Doubtful for Week 13, facing meniscus surgery",
+   "news": "Williams played through a knee injury at Arizona on Nov. 29 and caught all 4 of his targets for 32 yards (5.2 half-PPR, per Sleeper), a week after 9-122 on 11 targets against Cincinnati (16.7). On Nov. 30, Ian Rapoport reported that he will have meniscus surgery, and as of Dec. 2 Sleeper lists him as doubtful (knee, meniscus surgery) for Week 13. Washington reportedly hopes the absence will be short, but no timeline has been given. Through 11 games the rookie has 41 catches for 480 yards and 2 TDs on 56 targets.",
+   "take": "Recovery time for meniscus surgery depends on whether the meniscus is trimmed or repaired, and until Washington gives a timeline it's safest to assume he misses at least Week 13 and possibly more. The contending redraft team can't afford to wait on a low-volume WR4, so he can go to the bench or be cut if the roster spot is needed for the playoff push. In dynasty he's a 22-year-old rookie who showed a 9-122 ceiling, which is exactly the kind of player a 2-9 rebuild should keep. Hold him and let him heal on the bench.",
    "dynasty": "HOLD",
    "redraft": "SIT",
    "points": [
     "Wk 12 at ARI: 4-32 on 4 targets (5.2)",
-    "Questionable (knee) as of Dec. 1",
-    "Surgery report unconfirmed",
+    "Doubtful (knee, meniscus surgery) per Sleeper, Dec. 2",
+    "Rapoport (Nov. 30): surgery coming, short absence hoped",
     "Season: 41-480-2 on 56 targets"
    ],
    "handcuff": "",
    "sources": [
     {
-     "title": "Sleeper API: 2026 Week 12 stats",
+     "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
     },
     {
@@ -149,7 +153,7 @@
      "url": "https://www.commanders.com/news/commanders-antonio-williams-bigger-role-terry-mclaurin-injury"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "13269": {
    "name": "Fernando Mendoza",
@@ -333,16 +337,16 @@
   },
   "6801": {
    "name": "Tee Higgins",
-   "headline": "Missed Week 12 with hamstring; no return timeline yet",
-   "news": "Higgins was questionable with a hamstring injury and ended up missing Cincinnati's Nov. 29 game against New Orleans. He's still listed out on Sleeper as of Dec. 1, and no Week 13 return timeline has been reported. Andrei Iosivas went to IR with a thumb injury on Nov. 27, so Cincinnati's receiver group is thin. In his last game, Nov. 23 at Washington, Higgins caught 2 of 3 targets for 43 yards and a TD. Per Sleeper he has 55 catches for 867 yards and 7 TDs on 76 targets in 10 games; the Bengals play at Cleveland on Dec. 6.",
-   "take": "Hamstring injuries can linger, and he went from questionable to out, so the redraft contender should plan to start someone else until he practices fully. When healthy he's been productive enough to be a WR2/WR3. In dynasty he's 27 and still has trade value, but with the deadline passed the rebuild should hold and shop him in the offseason.",
+   "headline": "Upgraded to questionable; Week 13 depends on practice",
+   "news": "Sleeper upgraded Higgins from out to questionable (hamstring) as of Dec. 2, after he missed the Nov. 29 game against New Orleans. We couldn't confirm any practice participation yet. Andrei Iosivas went on IR with a thumb injury on Nov. 27, so Cincinnati's receiver group is thin. In his last game, Nov. 23 at Washington, Higgins caught 2 of 3 targets for 43 yards and a TD. He has 55 catches for 867 yards and 7 TDs on 76 targets in 10 games, per Sleeper; the Bengals play at Cleveland on Dec. 6.",
+   "take": "The upgrade is a good sign, but hamstrings can linger and he hasn't been reported practicing, so the redraft contender should wait for this week's practice reports. If he's a full participant by Friday, he goes back in the lineup as a WR2/WR3; if he's limited all week, start someone safer. In dynasty he's 27 with real trade value, and since the deadline has passed, the rebuild should hold and shop him in the offseason.",
    "dynasty": "HOLD",
-   "redraft": "SIT",
+   "redraft": "HOLD",
    "points": [
-    "Out Wk 12 vs NO (hamstring)",
-    "Still listed out on Sleeper Dec 1; no timeline",
+    "Upgraded to questionable (hamstring) Dec. 2",
+    "Missed Wk 12 vs NO; no practice status yet",
     "Season: 55-867-7 on 76 targets in 10 games",
-    "Wk 13 at CLE; watch practice reports"
+    "Wk 13 at CLE, Dec. 6"
    ],
    "handcuff": "",
    "sources": [
@@ -357,25 +361,33 @@
     {
      "title": "Bengals.com: Bengals-Commanders final score and recap",
      "url": "https://www.bengals.com/news/bengals-commanders-recap-postgame-notes-quotes-stats-week-11-2026-monday-night-football"
+    },
+    {
+     "title": "Sleeper: 2026 NFL regular-season schedule",
+     "url": "https://api.sleeper.app/schedule/nfl/regular/2026"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "12490": {
    "name": "Bhayshul Tuten",
-   "headline": "Ankle/foot injury could cost multiple weeks; Rodriguez thrives",
-   "news": "Tuten (foot/ankle) was ruled out on Nov. 27 and missed the Nov. 29 game against Tennessee after the Jaguars stopped playing him through injuries that had lingered for nearly a month. In his absence, Chris Rodriguez Jr. ran 12 times for 38 yards and three touchdowns. NFL Network's Ian Rapoport said he would not be surprised if Tuten misses multiple weeks, and he's still listed out with no Week 13 timeline before the Dec. 6 game at Chicago. His last game was Nov. 22 at the Giants (10-33, 3-20; 6.8 half-PPR, per Sleeper).",
-   "take": "Plan on him missing Week 13; the redraft contender shouldn't count on him for the fantasy playoff push until he practices fully. Rodriguez's goal-line role is the immediate replacement. In dynasty he's a young back with a starting role, which is what a rebuild wants, and an ankle/foot issue that ends with rest shouldn't change his long-term outlook, so hold.",
+   "headline": "Upgraded to questionable, pointing toward a possible Week 13 return",
+   "news": "Tuten (ankle) was upgraded from out to questionable on Sleeper on Dec. 2 after missing the Nov. 29 win over Tennessee, when Jacksonville ruled him out on Nov. 27 with a foot/ankle issue that had lingered for weeks. Ian Rapoport had said Nov. 29 that he would not be surprised if Tuten missed multiple weeks, so the upgrade is a better sign than expected. We found no Jaguars practice report yet for the Dec. 6 game at Chicago. Per Sleeper he has 642 rushing yards, 21 catches and 8 total TDs in 10 games; his last game was Week 11 (10-33 rushing, 3-20 receiving, 6.8 points).",
+   "take": "The questionable tag suggests he's close, but the first injury report of the week will tell us more; watch whether he practices on Wednesday and Thursday. If he plays, Chris Rodriguez Jr. probably keeps some goal-line work, which caps Tuten's touchdown upside in his first game back. The redraft contender should keep him on the bench until he logs a full practice, then start him as an RB2 for the playoff stretch. In dynasty he's a 23-year-old starter, exactly the type a rebuild wants, so hold.",
    "dynasty": "HOLD",
-   "redraft": "SIT",
+   "redraft": "HOLD",
    "points": [
-    "Out Wk 12; no Wk 13 timeline",
-    "Rapoport: could miss multiple weeks",
-    "Rodriguez scored 3 TDs in his place",
-    "Wk 13 at CHI (Dec. 6)"
+    "Upgraded out -> questionable (ankle) Dec. 2",
+    "Missed Wk 12; Rodriguez scored 3 TDs",
+    "Season: 642 rush yds, 8 total TDs in 10 games",
+    "Wk 13 at CHI, Dec. 6"
    ],
-   "handcuff": "Chris Rodriguez Jr.; he scored three times in Week 12 and handles goal-line work while Tuten is out.",
+   "handcuff": "Chris Rodriguez Jr.; he scored three times in Week 12 and handles goal-line work when Tuten is out.",
    "sources": [
+    {
+     "title": "Sleeper API: NFL players (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
+    },
     {
      "title": "NBC Sports: Tuten and Washington could miss 'multiple weeks'",
      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/tuten-and-washington-could-miss-multiple-weeks"
@@ -385,15 +397,11 @@
      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-27/jaguars-rule-out-bhayshul-tuten-foot-ankle"
     },
     {
-     "title": "Week 12 fantasy takeaways: Rodriguez breaks out",
-     "url": "https://www.newsminimalist.com/articles/week-12-fantasy-football-takeaways-jaguars-chris-rodriguez-jr-breaks-out-titans-cam-ward-stays-hot-fffee29f"
-    },
-    {
-     "title": "Sleeper API: 2026 Week 11 stats",
+     "title": "Sleeper API: 2026 Week 11 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/11"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "13287": {
    "name": "Jeremiyah Love",
@@ -427,15 +435,15 @@
   },
   "13311": {
    "name": "Chris Bell",
-   "headline": "52 snaps but just 3-24; still behind Douglas",
-   "news": "Bell caught 3 of 5 targets for 24 yards (3.9 half-PPR, per Sleeper) against the Jets on Nov. 29, playing 52 of 73 offensive snaps. That's up from 36 snaps and a 1-8 line at Buffalo in Week 11, when he played through a chest injury. Per our league notes, Malik Washington is listed out with a knee injury from the same game, which could open targets. Bell has 16 catches for 180 yards and no TDs on 36 targets in 10 games, and we found no new injury designation for him.",
-   "take": "The snap count rising is the only good sign; he hasn't topped 8.7 half-PPR points in any game, and Douglas gets more targets. Even with Washington out, he's at best the second option in a weak passing game, so he shouldn't be in a 12-team redraft lineup at Denver. In dynasty he's a 22-year-old rookie with almost no market value, so our 2-9 rebuild can keep him as a free 2027 stash but shouldn't pay anything for him.",
+   "headline": "Malik Washington's ACL tear opens a steady role",
+   "news": "Malik Washington is now on injured reserve with a torn ACL, per Sleeper's Dec. 2 designation; we found no separate news report on the injury. Bell caught 3 of 5 targets for 24 yards (3.9 half-PPR, per Sleeper) against the Jets on Nov. 29 while playing 52 of 73 snaps. In Week 11 at Buffalo he caught 1 of 4 targets for 8 yards. He has 16 catches for 180 yards and no TDs on 36 targets in 10 games, and he carries no injury designation. Miami plays at Denver on Dec. 6.",
+   "take": "Washington's season-ending injury should keep Bell on the field for most snaps the rest of the year, but more snaps haven't turned into production: his best game is 8.7 half-PPR points, and Caleb Douglas gets more targets. Denver is a tough road matchup, so he shouldn't be in a 12-team redraft lineup. In dynasty, a full-time role over the last five games gives the 22-year-old rookie a free audition for 2027, which suits the 2-9 rebuild, but don't pay anything to get him.",
    "dynasty": "HOLD",
    "redraft": "SIT",
    "points": [
+    "M. Washington on IR (torn ACL) per Sleeper Dec. 2",
     "Wk 12 vs NYJ: 3-24 on 5 targets, 52/73 snaps",
     "Season: 16-180-0 on 36 targets",
-    "M. Washington (knee) listed out per league notes",
     "No game over 8.7 half-PPR points"
    ],
    "handcuff": "",
@@ -449,11 +457,15 @@
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/11"
     },
     {
-     "title": "Fantasy Footballers: Malik Washington limited to begin week (Oct.)",
-     "url": "https://www.thefantasyfootballers.com/news/644797/malik-washington-limited-to-begin-week/"
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
+    },
+    {
+     "title": "Sleeper: 2026 NFL regular-season schedule",
+     "url": "https://api.sleeper.app/schedule/nfl/regular/2026"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "7564": {
    "name": "Ja'Marr Chase",
@@ -705,18 +717,18 @@
   },
   "13337": {
    "name": "Emmett Johnson",
-   "headline": "Still KC's lead back with Walker listed out",
-   "news": "With Kenneth Walker III (groin) ruled out, Johnson ran 17 times for 72 yards and a TD and caught all 4 targets for 24 yards in Kansas City's 13-10 Thanksgiving loss at Buffalo on Nov. 26 (17.6 half-PPR, per Sleeper). He had 23-105-1 rushing and 4-38 receiving against Arizona the week before (22.3), and he has now led the backfield in three straight games. Walker was still listed out as of Nov. 30; he first missed practice with the groin issue Nov. 13. We found no Week 13 practice update yet.",
-   "take": "Three straight games with 17-plus carries, steady catches and a touchdown each week make him a reliable RB2 for as long as Walker is out. Walker's injury has now lingered for weeks, which helps Johnson's short-term outlook, but expect a split once Walker is cleared. The redraft contender should keep starting him and check Walker's practice status. For the 2-9 dynasty rebuild, a 23-year-old rookie producing like this is a core piece; hold unless a contender pays a first-round price in the offseason.",
+   "headline": "Walker cleared, likely ending Johnson's run as lead back",
+   "news": "Johnson ran 17 times for 72 yards and a TD and caught all 4 targets for 24 yards in the 13-10 Thanksgiving loss at Buffalo on Nov. 26 (17.6 half-PPR, per Sleeper), following 23-105-1 rushing and 4-38 receiving against Arizona in Week 11 (22.3). He led the backfield for three straight games while Kenneth Walker III sat with a groin injury that first kept him out of practice on Nov. 13. As of Dec. 2, Walker no longer has an injury designation on Sleeper, which points to his return as soon as Thursday's game at the Rams. Kansas City hasn't said how it will split the work.",
+   "take": "Johnson's stretch was real production, with 17-plus carries and a TD in each of his last three games, but it came with the starter sidelined. With Walker cleared, expect Johnson to drop to a change-of-pace role, which makes him a risky flex in a Thursday road game against the Rams. The contending redraft team should sit him in Week 13 and only start him if Walker is ruled out again. In dynasty, a 23-year-old rookie who has shown he can handle starter's work is worth more to a 2-9 rebuild than any price a contender would pay now, so hold him.",
    "dynasty": "HOLD",
-   "redraft": "START",
+   "redraft": "SIT",
    "points": [
     "Wk 12 at BUF: 17-72-1, 4-24 (17.6)",
     "Wk 11 vs ARI: 23-105-1, 4-38 (22.3)",
-    "Walker (groin) listed out as of Nov. 30",
-    "RB2 while Walker sits"
+    "Walker (groin) cleared Sleeper's injury report Dec. 2",
+    "Week 13 at LAR on Thursday: flex at best"
    ],
-   "handcuff": "Kenneth Walker III is the starter when healthy but has been out with a groin injury; once back he would take most of the work if Johnson were hurt.",
+   "handcuff": "Kenneth Walker III is now healthy and likely retakes the lead role; if Johnson is rostered for the dynasty rebuild, Walker is the player whose health decides Johnson's value.",
    "sources": [
     {
      "title": "ESPN: Bills edge Chiefs with last-second field goal on Thanksgiving",
@@ -729,9 +741,13 @@
     {
      "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    },
+    {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "11604": {
    "name": "Brock Bowers",
@@ -1047,37 +1063,37 @@
   },
   "8183": {
    "name": "Brock Purdy",
-   "headline": "Week 13 at Giants uncertain; Wednesday practice is key",
-   "news": "Purdy missed the 49ers' 20-17 win at Seattle on Nov. 29 with a left ankle sprain, and Mac Jones threw two second-half TD passes in his place. Reports describe it as a mid-ankle sprain, not a high-ankle sprain, and Kyle Shanahan has said he doesn't need surgery. As of Nov. 29-30, ESPN's Adam Schefter and NBC Sports reported that he's not guaranteed to play at the Giants on Dec. 6. Shanahan said Purdy will get a chance to practice on Wednesday, and the team will decide based on how he responds. Before the injury he scored 22.2 half-PPR points against Minnesota in Week 11 (255 yards, 3 TDs, per Sleeper).",
-   "take": "This is a true day-to-day situation, so a redraft contender should have a backup QB ready and check Wednesday's and Friday's injury reports before starting him. If he's cleared, he's a solid start against the Giants, given his three straight 22-plus-point games before the injury. Don't drop him; the injury doesn't need surgery and the fantasy playoffs are still ahead. In superflex dynasty he's a 26-year-old starter in a strong offense, and a one- or two-week absence isn't a reason to sell.",
+   "headline": "Shanahan says he has a chance to play at Giants",
+   "news": "Purdy missed the 49ers' 20-17 win at Seattle on Nov. 29 with what ESPN's Adam Schefter called a mid-ankle sprain, and Mac Jones started in his place. Kyle Shanahan said Dec. 1 that Purdy has a chance to play Week 13 at the Giants on Dec. 6 and that the injury isn't expected to be a long-term issue. Sleeper lists him questionable (ankle) as of Dec. 2. We couldn't confirm any practice participation yet. Before the injury he scored 22.2 half-PPR points against Minnesota in Week 11 (255 yards, 3 TDs, per Sleeper).",
+   "take": "The outlook improved from early in the week, but he's still day to day, so the redraft contender should keep a backup QB ready and check Thursday's and Friday's practice reports. If he plays, he's a solid start against the Giants; he scored at least 14 half-PPR points in all 10 games he played and topped 22 in three straight before the injury. Don't drop or bench him for the fantasy playoffs because of this. In superflex dynasty he's a 26-year-old starter in a strong offense, and a short-term ankle injury isn't a reason to sell.",
    "dynasty": "HOLD",
    "redraft": "HOLD",
    "points": [
-    "Missed Wk 12 at SEA (left ankle sprain)",
-    "Mid-ankle sprain; no surgery",
-    "Not guaranteed for Wk 13 at NYG; practice Wednesday",
-    "Mac Jones won 20-17 in his place"
+    "Missed Wk 12 at SEA (mid-ankle sprain)",
+    "Shanahan Dec. 1: chance to play Wk 13, not long-term",
+    "Questionable on Sleeper Dec. 2",
+    "Season: 2,624 yds, 23 TD in 10 games"
    ],
    "handcuff": "",
    "sources": [
-    {
-     "title": "NBC Sports: Purdy (ankle) not guaranteed to play in Week 13",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/purdy-ankle-not-guarnateed-to-play-in-week-13"
-    },
     {
      "title": "NBC Sports Bay Area: Purdy reportedly sidelined with mid-ankle sprain",
      "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/report-brock-purdy-ankle-injury-update/1983666/"
     },
     {
-     "title": "Yahoo Sports: 7 crucial injury updates entering Week 13",
-     "url": "https://sports.yahoo.com/nfl/articles/7-crucial-injury-updates-entering-132300979.html"
+     "title": "NBC Sports: Purdy (ankle) not guaranteed to play in Week 13",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/purdy-ankle-not-guarnateed-to-play-in-week-13"
     },
     {
      "title": "Sleeper API: 2026 Week 11 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/11"
+    },
+    {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "4881": {
    "name": "Lamar Jackson",
@@ -1491,16 +1507,16 @@
   },
   "9487": {
    "name": "Parker Washington",
-   "headline": "Still out with shoulder injury; Week 13 at Chicago uncertain",
-   "news": "Washington missed Jacksonville's Nov. 29 game against Tennessee with a shoulder injury and is still listed out on Sleeper as of Dec. 1. Our searches found no 2026 report on how severe the injury is or a return timeline. Before getting hurt he drew 17 targets for 8 catches and 103 yards at the Giants on Nov. 22, and the week before he had 7-152-1 against Tennessee. Per Sleeper he has 44 catches for 748 yards and 6 TDs on 81 targets in 10 games. Jacksonville plays at Chicago on Dec. 6, so this week's practice reports will be the first real clue.",
-   "take": "Until he practices, the redraft contender should plan around him for Week 13 and line up a replacement. His recent target volume makes him a WR2 when healthy, so keep him rostered unless there's word of a multi-week absence. In dynasty he's 24 and producing like a lead receiver, which fits a rebuild; a shoulder injury of unknown length doesn't change that.",
+   "headline": "Upgraded to questionable; big role waiting if healthy",
+   "news": "Sleeper upgraded Washington from out to questionable (shoulder) as of Dec. 2, after he missed Jacksonville's Nov. 29 game against Tennessee. We found no report on the injury's severity or on his practice participation. In his last game, Nov. 22 at the Giants, he caught 8 of 17 targets for 103 yards. He has 44 catches for 748 yards and 6 TDs on 81 targets in 10 games, per Sleeper. Jacksonville plays at Chicago on Dec. 6.",
+   "take": "The upgrade suggests he's trending toward playing, and the 17 targets in his last game show how big his role is when healthy. The redraft contender should check Jacksonville's practice reports: if he practices fully by Friday, he's a WR2 start; if not, use a replacement. In dynasty he's 24 and producing like a lead receiver, which fits the rebuild, and a short shoulder injury doesn't change that.",
    "dynasty": "HOLD",
-   "redraft": "SIT",
+   "redraft": "HOLD",
    "points": [
-    "Out Wk 12 vs TEN (shoulder)",
-    "Still listed out on Sleeper Dec 1",
+    "Upgraded to questionable (shoulder) Dec. 2",
+    "Missed Wk 12 vs TEN",
     "Wk 11 at NYG: 8-103 on 17 targets",
-    "Watch practice reports before Wk 13 at CHI"
+    "Wk 13 at CHI, Dec. 6"
    ],
    "handcuff": "",
    "sources": [
@@ -1515,9 +1531,13 @@
     {
      "title": "Jaguars.com: Game report, Jaguars 40, Titans 23",
      "url": "https://www.jaguars.com/news/game-report-2026-week-10-jaguars-40-titans-23"
+    },
+    {
+     "title": "Sleeper: 2026 NFL regular-season schedule",
+     "url": "https://api.sleeper.app/schedule/nfl/regular/2026"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "9758": {
    "name": "C.J. Stroud",
@@ -1619,18 +1639,18 @@
   },
   "5850": {
    "name": "Josh Jacobs",
-   "headline": "Still out after finger surgery; Week 13 at Saints in doubt",
-   "news": "Jacobs fractured his right ring finger in the Nov. 8 win over New England and had surgery the following week, with a projected recovery of two to three weeks; Green Bay did not place him on IR. He missed the Nov. 25 game at the Rams, where Kaleb Johnson started and managed 8 carries for 13 yards plus 1 catch for 19 yards on 24 of 46 snaps (3.7 half-PPR, per Sleeper). Sleeper still lists Jacobs out as of Nov. 30. The Packers play at New Orleans on Dec. 6, and we found no practice report yet for this week.",
-   "take": "Skipping IR and the short timeline both point to a return soon, and Johnson's 21 yards from scrimmage give the Packers every reason to reinstate Jacobs as the lead back once he's cleared. A repaired finger could limit his receiving work at first. The contending redraft team should hold him and start him once he practices fully. For the 2-9 dynasty rebuild, a 28-year-old back is a sell, but realistically that's an offseason trade once he's healthy.",
+   "headline": "Upgraded to questionable after finger surgery; return looks near",
+   "news": "Sleeper upgraded Jacobs from out to questionable (finger, surgery) on Dec. 2, after he missed the Nov. 25 game at the Rams. He fractured his right ring finger in the Nov. 8 win over New England and had surgery the following week with a projected two-to-three-week recovery, and Green Bay did not place him on IR. We have not found team confirmation of his Week 13 status or a practice report yet. In his absence Kaleb Johnson managed 8 carries for 13 yards and 1 catch for 19 yards (3.7 half-PPR, per Sleeper). The Packers play at New Orleans on Dec. 6.",
+   "take": "The upgrade lines up with the original timeline, and Johnson's poor showing gives Green Bay every reason to put Jacobs back in front once he's cleared. A repaired finger could limit his receiving work at first. The redraft contender should check this week's practice reports and start him as an RB2 if he's off the injury report or a full participant; until then, have a backup ready. For the 2-9 dynasty rebuild a 28-year-old back is a sell, though that trade realistically waits until the offseason.",
    "dynasty": "SELL",
    "redraft": "HOLD",
    "points": [
-    "Missed Wk 12 after finger surgery",
-    "Not on IR; 2-3 week estimate",
-    "Wk 13 at NO, Dec. 6, in doubt",
+    "Upgraded out -> questionable Dec. 2",
+    "Finger surgery mid-Nov.; not placed on IR",
+    "No team confirmation yet for Wk 13",
     "K. Johnson: 8-13 rushing in his place"
    ],
-   "handcuff": "Kaleb Johnson started in Jacobs' place in Week 12 but ran for only 13 yards; Chris Brooks handled passing downs (4 catches for 22 yards).",
+   "handcuff": "Kaleb Johnson started in Jacobs' place in Week 12 but ran for only 13 yards; Chris Brooks handled passing downs.",
    "sources": [
     {
      "title": "4for4: Jacobs could return in two to three weeks",
@@ -1641,15 +1661,15 @@
      "url": "https://www.thefantasyfootballers.com/news/647692/josh-jacobs-undergoes-finger-surgery/"
     },
     {
-     "title": "Sleeper API: 2026 Week 12 stats",
-     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+     "title": "Sleeper API: NFL players (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     },
     {
-     "title": "Sleeper API: 2026 regular-season schedule",
-     "url": "https://api.sleeper.app/schedule/nfl/regular/2026"
+     "title": "Sleeper API: 2026 Week 12 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "7543": {
    "name": "Travis Etienne Jr.",
@@ -1845,37 +1865,37 @@
   },
   "8151": {
    "name": "Kenneth Walker III",
-   "headline": "Groin keeps him out; short week before Thursday at Rams",
-   "news": "Walker (groin) was ruled out of the Chiefs' Thanksgiving game at Buffalo on Nov. 26 despite a limited practice on Nov. 24, per CBS Sports, and Sleeper still lists him out as of Nov. 30. Rookie Emmett Johnson led the backfield again with 17 carries for 72 yards and a TD plus 4 catches for 24 yards (17.6 half-PPR, per Sleeper) on 51 of 53 snaps. Walker's last game was Week 9 (34.3 points); per Sleeper he has 872 rushing yards and 11 total TDs in eight games. Kansas City plays at the Rams on Thursday, Dec. 3, which leaves little practice time this week.",
-   "take": "Johnson has played nearly every snap while Walker has been out and has produced, so expect a split when Walker returns rather than an immediate return to his early-season workload. The Thursday game makes a Week 13 return less likely in our view, though no ruling has been made. The contending redraft team should hold him for the playoff weeks and keep him benched until he's off the injury report. For the 2-9 dynasty rebuild he remains an offseason sell once healthy, accepting that Johnson's emergence trims the return.",
+   "headline": "Off injury report, on track to return Thursday at Rams",
+   "news": "Sleeper removed Walker's groin designation as of Dec. 2 after a groin injury kept him out since Week 9, including the Nov. 26 Thanksgiving loss at Buffalo, putting him on track to play Thursday, Dec. 3, at the Rams. We found no team statement confirming his workload. Rookie Emmett Johnson led the backfield in his absence, with 17 carries for 72 yards and a TD plus 4 catches for 24 yards (17.6 half-PPR) on 51 of 53 snaps against Buffalo. Per Sleeper Walker has 872 rushing yards and 11 total TDs in eight games; his last game was Week 9 (34.3 points).",
+   "take": "Walker was a top-tier fantasy back before the injury, but Johnson has earned work, so expect a split in his first game back, especially on a short week. For the redraft contender he's a borderline RB2 start this week if he's active, with upside if the Chiefs lean on him. Check inactives Thursday evening before kickoff. For the 2-9 dynasty rebuild he's still an offseason sell once healthy, since he's 26 and Johnson's emergence limits his long-term hold on the job.",
    "dynasty": "SELL",
-   "redraft": "HOLD",
+   "redraft": "START",
    "points": [
-    "Out Wk 12 at BUF (groin); last played Wk 9",
-    "E. Johnson Wk 12: 17-72-1, 4-24 on 51/53 snaps",
+    "Off injury report (groin) Dec. 2",
+    "Last played Wk 9 (34.3 pts)",
     "Season: 872 rush yds, 11 total TD in 8 games",
-    "Wk 13: at LAR, Thursday Dec. 3"
+    "Wk 13 at LAR, Thursday Dec. 3"
    ],
-   "handcuff": "Emmett Johnson has led Kansas City's backfield in every game Walker has missed and would keep the lead role if Walker stays out.",
+   "handcuff": "Emmett Johnson led Kansas City's backfield in every game Walker missed and would keep the lead role if Walker sat again.",
    "sources": [
     {
      "title": "CBS Sports: Thanksgiving injury report, Kenneth Walker III out",
      "url": "https://www.cbssports.com/nfl/news/nfl-thanksgiving-injury-report-micah-parsons-cleared-kenneth-walker-iii-practices/"
     },
     {
-     "title": "Chiefs.com: Chiefs fall to Bills, 13-10, on Thanksgiving",
-     "url": "https://www.chiefs.com/news/chiefs-fall-to-bills-13-10-on-thanksgiving"
+     "title": "KCTV5: Chiefs rule Walker out against Falcons with groin injury",
+     "url": "https://www.kctv5.com/2026/11/14/chiefs-rule-kenneth-walker-out-against-falcons-with-groin-injury/"
     },
     {
-     "title": "Sleeper API: 2026 Week 12 stats",
+     "title": "Sleeper API: NFL players (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
+    },
+    {
+     "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
-    },
-    {
-     "title": "Sleeper API: 2026 regular-season schedule",
-     "url": "https://api.sleeper.app/schedule/nfl/regular/2026"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "10229": {
    "name": "Rashee Rice",
@@ -2259,23 +2279,19 @@
   },
   "8150": {
    "name": "Kyren Williams",
-   "headline": "Limited with turf toe after Corum's 32-carry game; plays Thursday",
-   "news": "Williams was a limited participant in the Rams' Monday, Nov. 30 practice and is listed questionable (toe) on Sleeper as of Dec. 1; reports say he is still expected to play Thursday, Dec. 3 against Kansas City. Tom Pelissero reported on Nov. 25 that Williams has been playing through turf toe for about a month. In the Nov. 25 win over Green Bay he had 12 carries for 46 yards and a TD plus 4 catches for 19 yards (14.5 half-PPR, per Sleeper), while Blake Corum ran 32 times for 184 yards. Coverage notes Williams has had only about 27% of the backfield carries over his last two games but still runs most of the passing-down routes.",
-   "take": "The touchdown saved his Week 12 line; the carry share is what matters, and Corum has clearly taken the early-down job while Williams plays hurt. His passing-down role gives him a PPR floor, but on a short week with a lingering toe injury he's a touchdown-dependent flex, not an RB2. The redraft contender should bench him if it has a comparable option. In dynasty he's 26, banged up and losing work to a teammate, so the rebuild should move him in the offseason rather than wait for a rebound.",
+   "headline": "Questionable for Thursday with turf toe; Corum leads carries",
+   "news": "Williams is listed questionable (toe) on Sleeper as of Dec. 2 ahead of Thursday's Dec. 3 home game against Kansas City; we couldn't confirm a practice status for this week. Tom Pelissero reported on Nov. 25 that he has been playing through turf toe for about a month. In the Nov. 25 win over Green Bay he ran 12 times for 46 yards and a TD and caught 4 of 5 targets for 19 yards (14.5 half-PPR, per Sleeper), while Blake Corum carried 32 times. Williams has 151 carries for 662 yards, 7 rushing TDs and 42 catches in 11 games, per Sleeper.",
+   "take": "Corum has taken over early downs, and Williams' passing-down work plus goal-line chances are what's keeping his fantasy floor up. On a short week with a lingering toe injury, he's a touchdown-dependent flex rather than an RB2, and a Thursday kickoff means the redraft contender has to decide before most injury news. Bench him if you have a comparable option. In dynasty he's 26, banged up and losing work to a teammate, so the rebuild should plan to sell in the offseason.",
    "dynasty": "SELL",
    "redraft": "SIT",
    "points": [
+    "Questionable (toe) on Sleeper Dec. 2",
     "Wk 12 vs GB: 12-46-1, 4-19 (14.5)",
-    "Limited practice Nov. 30 (turf toe)",
-    "Corum: 32-184 in same game",
-    "Wk 13 vs KC on Thursday, Dec. 3"
+    "Out-carried 32-12 by Corum",
+    "Wk 13 vs KC, Thursday Dec. 3"
    ],
-   "handcuff": "Blake Corum: already the lead runner (32-184 in Week 12) and would take nearly all the work if Williams' toe kept him out.",
+   "handcuff": "Blake Corum is already the lead runner and would take a full workload if Williams sits.",
    "sources": [
-    {
-     "title": "NBC Sports: Kyren Williams limited on Monday's practice report",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/kyren-williams-limited-on-mondays-practice-report"
-    },
     {
      "title": "NBC Sports: Pelissero: Kyren Williams dealing with turf toe",
      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-25/pelissero-kyren-williams-dealing-with-turf-toe"
@@ -2287,9 +2303,13 @@
     {
      "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    },
+    {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "12517": {
    "name": "Colston Loveland",
@@ -2447,33 +2467,33 @@
   },
   "12495": {
    "name": "Ollie Gordon II",
-   "headline": "Questionable (knee) but trending toward playing at Denver",
-   "news": "Gordon hurt his knee in the second half of Miami's Nov. 29 loss to the Jets, was listed questionable to return, and came back in the fourth quarter. He finished with 16 carries for 65 yards and 7 catches on 7 targets for 48 yards (14.8 half-PPR, per Sleeper), while Jaylen Wright had 2 carries and 1 catch. Sleeper lists him questionable (knee) as of Dec. 1; Fantasy Points said on Nov. 30 that he is leaning toward playing in Week 13, but no practice report has come out yet. Miami plays at Denver on Dec. 6, and De'Von Achane remains on IR with a torn ACL.",
-   "take": "Coming back in the same game is a good sign, so treat him as likely to play until Wednesday's practice report says otherwise. The seven catches matter: with the passing-down work added to his early-down role, he's a usable RB2/flex for the redraft contender, though Denver is a tough road matchup. In dynasty he's a 22-year-old who has earned a role, but Achane returns in 2027 and will take the lead job back; hold him and reassess his trade value in the offseason.",
+   "headline": "Knee designation cleared; lead back heads to Denver",
+   "news": "Sleeper removed Gordon's questionable (knee) tag as of Dec. 2, after he hurt the knee in the second half of the Nov. 29 loss to the Jets and returned in the fourth quarter. He finished with 16 carries for 65 yards and 7 catches on 7 targets for 48 yards (14.8 half-PPR, per Sleeper), while Jaylen Wright had 2 carries and 1 catch. De'Von Achane remains on IR with a torn ACL. Miami plays at Denver on Dec. 6; per Sleeper Gordon has 673 rushing yards and 4 TDs on 154 carries this season.",
+   "take": "With the injury tag gone and Wright barely used, Gordon has the backfield to himself, and the seven catches in Week 12 show his role is growing beyond early downs. He hasn't scored since Week 7, so his weekly output depends on volume; a road game in Denver isn't an easy matchup. For the redraft contender he's a solid RB2/flex start. In dynasty he's 22 and productive, but Achane returns in 2027, so hold now and judge his market in the offseason.",
    "dynasty": "HOLD",
    "redraft": "START",
    "points": [
     "Wk 12 vs NYJ: 16-65, 7-48 on 7 targets (14.8)",
-    "Knee: returned in 4th quarter; questionable",
-    "Wk 13 at DEN, Dec. 6",
-    "Achane (ACL) on IR"
+    "Off injury report (knee) Dec. 2",
+    "No TD since Week 7",
+    "Wk 13 at DEN, Dec. 6"
    ],
-   "handcuff": "Jaylen Wright is next up (2 carries, 1 catch in Week 12) and would take the early-down work if Gordon sat.",
+   "handcuff": "Jaylen Wright is next up (2 carries, 1 catch in Week 12) and would take the early-down work if Gordon missed time.",
    "sources": [
     {
      "title": "Yahoo Sports: Ollie Gordon returns to field vs. Jets",
      "url": "https://sports.yahoo.com/nfl/articles/ollie-gordon-injury-dolphins-rb-203806251.html"
     },
     {
-     "title": "Fantasy Points: 2026 Week 13 NFL injury report",
-     "url": "https://www.fantasypoints.com/nfl/articles/2026/week-13-nfl-fantasy-football-injury-report"
-    },
-    {
      "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    },
+    {
+     "title": "Sleeper API: NFL players (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "10236": {
    "name": "Dalton Kincaid",
@@ -2879,23 +2899,19 @@
   },
   "6770": {
    "name": "Joe Burrow",
-   "headline": "Rushing TD rescues low-yardage day; ankle soreness to monitor",
-   "news": "Burrow went 11 of 19 for 141 yards and a TD and added 8 carries for 35 yards and a rushing TD in Cincinnati's 19-9 win over New Orleans in the rain on Nov. 29 (19.1 half-PPR, per Sleeper). He limped late with a left ankle injury but did not miss a snap; Zac Taylor called it soreness, and we found no new update as of Dec. 1. That followed 300 yards and 2 TDs in Week 11 (19.9). The Bengals are 8-3 and face Cleveland in Week 13.",
-   "take": "He has scored about 19-20 points in back-to-back weeks, though Week 12 leaned on a rushing TD in poor weather. The ankle appears minor, but check this week's practice reports before lineups lock. He's a must-start QB1 for the redraft contender against Cleveland. In superflex dynasty he's an elite passer in his prime; the 2-9 rebuild can't trade him until the offseason anyway, so hold.",
+   "headline": "Sprained ankle, but still expected to play at Cleveland",
+   "news": "Ian Rapoport reported Dec. 1 that Burrow sprained his ankle in the Nov. 29 win over New Orleans but is still expected to play Week 13 at Cleveland on Dec. 6. Zac Taylor called him 'pretty sore' and said the team will watch his practice reps; Sleeper lists him questionable (ankle) as of Dec. 2. Against the Saints he threw for 141 yards and a TD and ran 8 times for 35 yards and a TD (19.1 half-PPR, per Sleeper). He has 3,236 passing yards, 30 TD passes and 4 rushing TDs in 11 games.",
+   "take": "The injury report adds some risk, but every report points to him playing, and he has scored at least 19 half-PPR points in nine straight games. Start him for the redraft contender unless he's ruled out; a sore ankle could limit his scrambling, so his ceiling may be a little lower than usual. In superflex dynasty he's 29 and an elite passer, and with the deadline passed the rebuild can't move him until the offseason, so hold.",
    "dynasty": "HOLD",
    "redraft": "START",
    "points": [
+    "Sprained ankle; expected to play (Rapoport, Dec. 1)",
+    "Questionable on Sleeper Dec. 2",
     "Wk 12 vs NO: 141 yds, 1 TD + rush TD (19.1)",
-    "Left ankle soreness; played every snap",
-    "Wk 11: 300 yds, 2 TD (19.9)",
-    "Wk 13 vs CLE"
+    "Season: 3,236 yds, 30 TD in 11 games"
    ],
    "handcuff": "",
    "sources": [
-    {
-     "title": "Yahoo Sports: Week 13 fantasy PPR rankings, Gibbs and Burrow lead",
-     "url": "https://sports.yahoo.com/fantasy/articles/week-13-fantasy-football-ppr-123842764.html"
-    },
     {
      "title": "Yardbarker: Bengals make big goal-line stops in win over Saints",
      "url": "https://www.yardbarker.com/nfl/articles/bengals_make_big_goal_line_stops_in_win_over_saints/s1_17049_44637800"
@@ -2903,9 +2919,17 @@
     {
      "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    },
+    {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
+    },
+    {
+     "title": "Sleeper: 2026 NFL regular-season schedule",
+     "url": "https://api.sleeper.app/schedule/nfl/regular/2026"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "11584": {
    "name": "Bucky Irving",
@@ -2973,15 +2997,15 @@
   },
   "12512": {
    "name": "Quinshon Judkins",
-   "headline": "Leads backfield as Shedeur Sanders takes over at quarterback",
-   "news": "Judkins ran 12 times for 42 yards and caught 2 passes for 24 yards (7.6 half-PPR, per Sleeper) in the 16-13 loss to Las Vegas on Nov. 29, while Dylan Sampson had 3 carries. Deshaun Watson is out for the season and will have surgery on a fractured left tibial plateau, and Todd Monken named Shedeur Sanders the starter for Week 13 at home against Cincinnati. Sanders' only previous start was Week 9 at New Orleans (19-of-31, 297 yards, 2 TDs). We found no injury news on Judkins.",
-   "take": "He won the carry split back from Sampson in Week 12, but at 3.5 yards per carry and with a backup QB now starting, scoring chances could be scarce. The matchup helps: Cincinnati is 8-3 but has had trouble against physical runners. He's a flex/RB3 for the redraft contender, worth starting only in a pinch. In dynasty he's 23 on a rookie deal and fits the rebuild, so hold.",
+   "headline": "Leads carries, but Watson's IR leaves Sanders under center",
+   "news": "Judkins ran 12 times for 42 yards and caught 2 passes for 24 yards (7.6 half-PPR, per Sleeper) in the 16-13 loss to Las Vegas on Nov. 29, out-carrying Dylan Sampson 12-3. As of Dec. 2 Sleeper lists Deshaun Watson on IR (knee); earlier reports described a season-ending fractured tibial plateau, and Todd Monken named Shedeur Sanders the Week 13 starter against Cincinnati. Per Sleeper Judkins has 465 rushing yards (3.4 per carry), 27 catches and 4 TDs in 10 games. We found no injury news on Judkins himself.",
+   "take": "He has the early-down job, but low efficiency and a backup quarterback make touchdowns hard to count on; he has only one game above 15 points since Week 4. Cincinnati is a matchup where Cleveland may lean on the run, which helps his volume. For the redraft contender he's a flex/RB3, playable only if you're short. In dynasty he's a 23-year-old on a rookie deal, a fit for the rebuild, so hold rather than sell at a low point.",
    "dynasty": "HOLD",
    "redraft": "HOLD",
    "points": [
     "Wk 12 vs LV: 12-42, 2-24 (7.6)",
     "Out-carried Sampson 12-3",
-    "Watson out for season; Sanders starts",
+    "Watson on IR; Shedeur Sanders starts",
     "Wk 13 vs CIN"
    ],
    "handcuff": "Dylan Sampson: the passing-down back (3 carries, 3 catches in Week 12), who would take over the lead role if Judkins missed time.",
@@ -2997,9 +3021,13 @@
     {
      "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    },
+    {
+     "title": "Sleeper API: NFL players (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "8131": {
    "name": "Isaiah Likely",
@@ -3191,21 +3219,21 @@
   },
   "11586": {
    "name": "Blake Corum",
-   "headline": "184-yard breakout; Kyren Williams' turf toe opens lead role",
-   "news": "Corum ran 32 times for 184 yards and a TD and caught 2 of 3 targets for 21 yards (27.5 half-PPR, per Sleeper) in the Rams' 26-13 win over Green Bay on Nov. 25. Kyren Williams, who had 12 carries for 46 yards and a TD, was reported by Tom Pelissero to be dealing with turf toe. Williams was limited on Monday's estimated practice report and is listed questionable as of Dec. 1. The Rams host Kansas City in Week 13.",
-   "take": "Thirty-two carries is a true workhorse load, and Williams' toe makes it more likely Corum leads the backfield again in Week 13 even if Williams plays. Kansas City isn't an easy matchup, but volume like this makes him a strong RB2 start with RB1 upside in redraft. In dynasty he's young and cheap, which fits a rebuild; his value just jumped, so if you have him, hold, and target him in the offseason only if the price is still reasonable.",
+   "headline": "Projects as lead back Thursday with Williams questionable",
+   "news": "Corum ran 32 times for 184 yards and a TD and caught 2 of 3 targets for 21 yards (27.5 half-PPR, per Sleeper) in the Rams' Nov. 25 win over Green Bay. Kyren Williams (toe) is listed questionable on Sleeper as of Dec. 2 ahead of Thursday's Dec. 3 home game against Kansas City, and Tom Pelissero has reported he's been playing through turf toe. Corum has no injury designation. He has 135 carries for 731 yards and 6 rushing TDs in 11 games, and he has scored at least 11.8 half-PPR points in six straight games, per Sleeper.",
+   "take": "He's been the more efficient runner for weeks, and Williams' toe makes it likely he leads the backfield again even if Williams plays. Kansas City isn't an easy matchup, but at this volume he's a strong RB2 start with RB1 upside for the redraft contender. In dynasty he's in line for a bigger 2027 role, which fits the rebuild; if you have him, hold, and look into buying him only if his manager still prices him as a backup.",
    "dynasty": "BUY",
    "redraft": "START",
    "points": [
     "Wk 12 vs GB: 32-184-1, 2-21 (27.5)",
-    "Williams: turf toe, questionable",
-    "Out-carried Williams 32-12",
-    "Wk 13 vs Kansas City"
+    "Williams (toe) questionable on Sleeper Dec. 2",
+    "6 straight games of 11.8+ points",
+    "Wk 13 vs KC, Thursday Dec. 3"
    ],
-   "handcuff": "Kyren Williams; he's still involved and scoring, and would reclaim lead duties if Corum missed time.",
+   "handcuff": "Kyren Williams; he's still getting passing-down and goal-line work and would reclaim the lead role if Corum missed time.",
    "sources": [
     {
-     "title": "Sleeper API: 2026 Week 12 stats",
+     "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
     },
     {
@@ -3213,30 +3241,30 @@
      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-25/pelissero-kyren-williams-dealing-with-turf-toe"
     },
     {
-     "title": "NBC Sports: Kyren Williams limited on Monday's practice report",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/kyren-williams-limited-on-mondays-practice-report"
-    },
-    {
      "title": "Yahoo Sports: Blake Corum runs wild in Week 12",
      "url": "https://sports.yahoo.com/nfl/articles/blake-corum-runs-wild-week-044309759.html"
+    },
+    {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "13345": {
    "name": "Jonah Coleman",
-   "headline": "Held to 26 rushing yards, but 10 targets kept his floor",
-   "news": "With J.K. Dobbins serving a one-game team suspension, Coleman led Denver's backfield at Pittsburgh on Nov. 27, running 15 times for 26 yards and catching 8 of 10 targets for 46 yards in the 27-5 loss (11.2 half-PPR, per Sleeper). He played 47 of 71 snaps as the Broncos fell behind early and had to pass. A week earlier he had 24 carries for 111 yards and 3 TDs against Las Vegas (32.9). Per Sleeper he has 86 carries for 328 yards and 6 TDs plus 25 catches in seven games. Dobbins is eligible to return for the Dec. 6 home game against Miami, and RJ Harvey (knee) remains on IR.",
-   "take": "The 10 targets are the encouraging sign: they show a passing-down role that props up his floor even when the run game stalls. Dobbins' return will likely take a share of the carries, so treat Coleman as a mid-range RB2 or flex in 12-team redraft; a home game against Miami is a reasonable spot. In dynasty he's a 23-year-old with a three-down skill set, and the 2-9 rebuild should keep buying, ideally from a manager put off by the Pittsburgh box score.",
+   "headline": "Dobbins returns, but Coleman's receiving role keeps him the lead",
+   "news": "Coleman led Denver at Pittsburgh on Nov. 27 with 15 carries for 26 yards and 8 catches on 10 targets for 46 yards in the 27-5 loss (11.2 half-PPR, per Sleeper), playing 47 of 71 snaps. A week earlier he ran 24 times for 111 yards and 3 TDs against Las Vegas (32.9). J.K. Dobbins is no longer listed as suspended on Sleeper as of Dec. 2 and should be back for the Dec. 6 home game against Miami. Per Sleeper Coleman has 328 rushing yards, 25 catches and 6 TDs in seven games, and RJ Harvey (knee) remains on IR.",
+   "take": "Dobbins' return may cost him a few carries, but Dobbins had only five carries across Weeks 9-11, so Coleman should stay the lead back and keep the passing-down work. That target share sets a solid floor even when the run game stalls, as it did in Pittsburgh. Start him as an RB2 for the redraft contender against Miami at home. In dynasty he's a 23-year-old three-down back, so the rebuild should keep buying.",
    "dynasty": "BUY",
    "redraft": "START",
    "points": [
     "Wk 12 at PIT: 15-26, 8-46 on 10 targets (11.2)",
     "Wk 11 vs LV: 24-111-3 (32.9)",
-    "Dobbins eligible to return Wk 13",
-    "Wk 13: vs. MIA, Dec. 6"
+    "Dobbins back from suspension",
+    "Wk 13 vs MIA, Dec. 6"
    ],
-   "handcuff": "J.K. Dobbins is the main backup and rotation partner once back from his one-game suspension; RJ Harvey (knee, IR) is the long-term stash.",
+   "handcuff": "J.K. Dobbins is the backup and change-of-pace option now that his one-game suspension is over; RJ Harvey (knee, IR) is the long-term stash.",
    "sources": [
     {
      "title": "Yahoo Sports: Broncos' winners and losers in 27-5 loss to Steelers",
@@ -3247,15 +3275,15 @@
      "url": "https://www.foxsports.com/stories/nfl/broncos-suspend-rb-j-k-dobbins-one-game-conduct-detrimental-team"
     },
     {
-     "title": "Sleeper API: 2026 Week 12 stats",
+     "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
     },
     {
-     "title": "Sleeper API: 2026 regular-season schedule",
-     "url": "https://api.sleeper.app/schedule/nfl/regular/2026"
+     "title": "Sleeper API: 2026 Week 11 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/11"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "2449": {
    "name": "Stefon Diggs",
@@ -3601,33 +3629,37 @@
   },
   "12504": {
    "name": "Kaleb Johnson",
-   "headline": "Would start again if Jacobs sits, but managed 8-13 last time",
-   "news": "With Josh Jacobs (finger) inactive for the Nov. 25 game at the Rams, Johnson ran 8 times for 13 yards and caught 1 of 2 targets for 19 yards (3.7 half-PPR, per Sleeper) on 24 of Green Bay's 46 offensive snaps. Jacobs had surgery on a fractured right ring finger in mid-November, and we couldn't confirm his status for Week 13. If Jacobs sits again, Johnson is in line to start. Through 9 games Johnson has 60 carries for 227 yards (3.8 per carry), 1 TD and 2 catches, per Sleeper.",
-   "take": "He got a starting role and averaged 1.6 yards per carry, with almost no part in the passing game. His only useful week was Week 9 (14-68-1); otherwise he hasn't scored more than 4.2 half-PPR points in a game. Even if Jacobs misses Week 13, he's a low-floor flex at best for the contending redraft team, and he should be benched or dropped once Jacobs returns. In dynasty he's 23 and cheap, so the rebuilding team can hold him, but his trade value is low and he shouldn't be treated as a future starter.",
+   "headline": "Jacobs upgraded to questionable; Johnson's start at risk",
+   "news": "Sleeper upgraded Josh Jacobs (finger) to questionable as of Dec. 2; he had surgery on a fractured right ring finger in early November and missed the Nov. 25 game at the Rams. Filling in, Johnson ran 8 times for 13 yards and caught 1 of 2 targets for 19 yards (3.7 half-PPR, per Sleeper). Johnson has no injury designation of his own. Through 9 games he has 60 carries for 227 yards (3.8 per carry), 1 TD and 2 catches for 29 yards, per Sleeper. Green Bay plays at New Orleans on Dec. 6.",
+   "take": "Jacobs moving off the out list is the key change: if he plays, Johnson goes back to a small backup role, and even as the starter he averaged 1.6 yards per carry last week. He has topped 4.2 half-PPR points once all season (12.8 in Week 9). The redraft contender shouldn't start him in Week 13 even if Jacobs sits, since a fill-in role with no receiving work is a very low floor. In dynasty he's 23 and costs nothing to keep, so the 2-9 rebuild can hold him as a cheap lottery ticket, but he hasn't played like a future starter.",
    "dynasty": "HOLD",
    "redraft": "SIT",
    "points": [
-    "Wk 12 at LAR: 8-13, 1-19 (3.7) on 24/46 snaps",
-    "Jacobs (finger) Week 13 status unconfirmed",
-    "Season: 60-227 (3.8 ypc), 1 TD",
-    "Only one game above 4.2 points"
+    "Jacobs (finger) upgraded to questionable Dec. 2",
+    "Wk 12 at LAR: 8-13, 1-19 (3.7)",
+    "Season: 60-227 (3.8 ypc), 1 TD in 9 games",
+    "Wk 13 at NO, Dec. 6"
    ],
-   "handcuff": "Chris Brooks has handled passing downs when Jacobs is out and would share the work; Jacobs is the clear starter once healthy.",
+   "handcuff": "Josh Jacobs is the starter he backs up; if Jacobs plays, Johnson's touches shrink, and if Jacobs sits, Chris Brooks has handled passing downs and would share work.",
    "sources": [
     {
-     "title": "Sleeper API: 2026 Week 12 stats",
+     "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
     },
     {
-     "title": "Fantasy Footballers: Josh Jacobs could be back for Week 12",
-     "url": "https://www.thefantasyfootballers.com/news/648321/josh-jacobs-could-be-back-for-week-12/"
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     },
     {
      "title": "Fantasy Footballers: Josh Jacobs undergoes finger surgery",
      "url": "https://www.thefantasyfootballers.com/news/647692/josh-jacobs-undergoes-finger-surgery/"
+    },
+    {
+     "title": "The Sun Papers: Jacobs to have finger surgery, out up to three weeks",
+     "url": "https://thesunpapers.com/2026/11/09/packers-running-back-josh-jacobs-to-have-finger-surgery-out-up-to-three-weeks/"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "5872": {
    "name": "Deebo Samuel Sr.",
@@ -3725,16 +3757,16 @@
   },
   "13296": {
    "name": "Caleb Douglas",
-   "headline": "Nine more targets; Washington's knee injury could add volume",
-   "news": "Douglas caught 3 of 9 targets for 49 yards (6.4 half-PPR, per Sleeper) in the Nov. 29 home game against the Jets, and he played 63 of 73 offensive snaps. That's four straight games with at least 8 targets (35 total), but he has caught only 14 of them. Per our league notes, Malik Washington is listed out after hurting his knee in the same game; we could not find independent reports on the severity. Douglas has 27 catches for 446 yards and 2 TDs on 54 targets in eight games, and Miami plays at Denver on Dec. 6.",
-   "take": "The volume is real: he's playing nearly every snap and drawing lead-receiver targets as a rookie. The 40% catch rate over the last four weeks keeps his floor low, and a road game at Denver doesn't help. If Washington misses time, Douglas becomes a reasonable flex for the redraft contender in deeper weeks, but he's still a risky start rather than a locked-in one. In dynasty, our 2-9 rebuild should try to buy him now, while poor box scores keep his price down.",
+   "headline": "Lead target with Malik Washington on IR",
+   "news": "Malik Washington is now on injured reserve with a torn ACL, per Sleeper's Dec. 2 designation, which leaves more targets in Miami's receiver room; we found no separate news report on the injury. Douglas caught 3 of 9 targets for 49 yards (6.4 half-PPR, per Sleeper) against the Jets on Nov. 29, playing 63 of 73 snaps. That makes four straight games with 8 or more targets (35 total) but only 14 catches. He has 27 catches for 446 yards and 2 TDs on 54 targets in eight games, and Miami plays at Denver on Dec. 6.",
+   "take": "He's already getting lead-receiver volume, and Washington's absence should keep it there for the rest of the season. The 40% catch rate over the last four weeks keeps his weekly floor low, and Denver is a tough road matchup, so he's a risky flex for the redraft contender rather than a locked-in starter. In dynasty he's 23 with a clear path to targets, and the weak box scores keep his price down, so the rebuild should try to buy him.",
    "dynasty": "BUY",
    "redraft": "HOLD",
    "points": [
+    "M. Washington on IR (torn ACL) per Sleeper Dec. 2",
     "Wk 12 vs NYJ: 3-49 on 9 targets, 63/73 snaps",
     "35 targets, 14 catches over last four games",
-    "M. Washington (knee) listed out per league notes",
-    "Week 13: at Denver, Dec. 6"
+    "Wk 13 at DEN, Dec. 6"
    ],
    "handcuff": "",
    "sources": [
@@ -3747,30 +3779,38 @@
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/11"
     },
     {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
+    },
+    {
      "title": "Sleeper: 2026 NFL regular-season schedule",
      "url": "https://api.sleeper.app/schedule/nfl/regular/2026"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "12494": {
    "name": "Kyle McCord",
-   "headline": "Two picks vs. Jets; starting only until Willis returns",
-   "news": "McCord went 27 of 40 for 218 yards, 1 TD and 2 INTs and ran once for 11 yards in Miami's 23-12 home loss to the Jets on Nov. 29 (11.8 half-PPR, per Sleeper). He was sacked five times, and his late TD to Greg Dulcich was Miami's first touchdown in 26 possessions. A week earlier he was 12 of 33 for 102 yards and an INT (4.0). The Dolphins are 1-10, and Malik Willis remains on IR with an estimated return around Dec. 13, so McCord is only keeping the job warm.",
-   "take": "He improved on his Week 11 disaster, but turnovers and constant pressure cap his output in a broken offense. He'll probably start Week 13 and could lose the job as soon as Willis is activated. He has no place in a 12-team 1QB lineup. In superflex dynasty he's an emergency fill-in with no trade value and no clear 2027 role, so he's only worth holding if the roster spot isn't needed for a younger upside player.",
+   "headline": "Likely Miami's starter for weeks as Willis surgery looms",
+   "news": "McCord went 27 of 40 for 218 yards, 1 TD and 2 INTs and ran once for 11 yards in the 23-12 home loss to the Jets on Nov. 29 (11.8 half-PPR, per Sleeper), after a 12-of-33, 102-yard, 1-INT outing in Week 11 (4.0). Malik Willis has been on IR since early November with a core-muscle injury; coach Jeff Hafley said Willis would have surgery if needed, and reports say a season-ending procedure hasn't been ruled out. As of Dec. 2, reports suggest McCord is likely to keep the job past Week 13. Miami also lost WR Malik Washington to IR this week, thinning his receiving corps.",
+   "take": "The job security is better than it was a week ago, but the production isn't: he has three INTs over two starts and has been under constant pressure on a 1-10 team. Even with a clear path to starts, he's a low-end QB2 in superflex and unplayable in 12-team 1QB. In the 2-9 dynasty rebuild, a 24-year-old with a few more starts can't hurt as a QB3/QB4, but there's no sign he's part of Miami's 2027 plans. Hold only if the roster spot isn't needed.",
    "dynasty": "HOLD",
    "redraft": "SIT",
    "points": [
     "Wk 12 vs NYJ: 27/40, 218 yds, 1 TD, 2 INT (11.8)",
     "Wk 11: 12/33, 102 yds, 1 INT (4.0)",
-    "Willis (IR) estimated back around Dec. 13",
-    "Emergency superflex fill-in only"
+    "Willis (core muscle) on IR; season-ending surgery not ruled out",
+    "Superflex fill-in only; bench in 1QB"
    ],
    "handcuff": "",
    "sources": [
     {
-     "title": "ESPN: Jets 23-12 Dolphins recap",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873089"
+     "title": "Fantasy Footballers: Malik Willis surgery not ruled out",
+     "url": "https://www.thefantasyfootballers.com/news/647154/malik-willis-surgery-not-ruled-out/"
+    },
+    {
+     "title": "CBS12: Willis to IR, McCord to start at QB",
+     "url": "https://cbs12.com/sports/content/dolphins-qb-malik-willis-to-ir-as-groin-injury-worsens-kyle-mccord-to-start-at-qb-miami-dolphins-malik-willis-malik-willis-injury-groin-injury-core-muscle-injury-injured-reserve-dolphins-quarterback-miami-dolphins-quarterback-nfl-nfl-news"
     },
     {
      "title": "NBC Sports: McCord has two picks, five sacks in loss to Jets",
@@ -3781,7 +3821,7 @@
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "6819": {
    "name": "Michael Pittman Jr.",
@@ -3849,18 +3889,18 @@
   },
   "10219": {
    "name": "Chris Rodriguez Jr.",
-   "headline": "Three-TD game keeps him lead back while Tuten sits",
-   "news": "With Bhayshul Tuten (ankle) still listed out, Rodriguez remains Jacksonville's lead back after running 12 times for 38 yards and 3 touchdowns, with no catches on 1 target, in the Nov. 29 win over Tennessee (21.8 half-PPR, per Sleeper). FantasyPros' Week 12 takeaways credited him with roughly a 63% early-down share. RotoBaller ranked him the top running back waiver add for Week 13 while Tuten is out. In Week 11 he had just 4 carries for 28 yards and 1 catch for 13 yards (4.6).",
-   "take": "The three scores made the week, but 3.2 yards per carry and no receiving role show how touchdown-dependent this is. While Tuten is out, he's a volume-based flex with goal-line value for the redraft contender and worth starting in deeper lineups. Once Tuten returns, he drops back to a minor role. In dynasty he's a short-yardage backup with little long-term value for a 2-9 rebuild; if a contender overpays off this game, take it.",
+   "headline": "Three TDs, but Tuten's upgrade to questionable clouds Week 13",
+   "news": "Rodriguez ran 12 times for 38 yards and 3 touchdowns, with no catches on 1 target, in the Nov. 29 win over Tennessee (21.8 half-PPR, per Sleeper). FantasyPros' Week 12 takeaways credited him with roughly a 63% early-down share, and RotoBaller ranked him the top RB waiver add for Week 13. On Dec. 2 Sleeper upgraded Bhayshul Tuten (ankle) from out to questionable, so Tuten could return for the Dec. 6 game at Chicago. Per Sleeper, Rodriguez has 7 rushing TDs on 75 carries this season but has topped 12 carries only once.",
+   "take": "Week 12 was almost all touchdowns: 3.2 yards per carry and no receiving role. If Tuten plays, Rodriguez likely goes back to a goal-line and early-down complement with a TD-or-bust floor. For the redraft contender he's a flex only if Tuten is ruled out; otherwise sit him. In dynasty he's a 27-year-old short-yardage back with little value for a rebuild, so sell if anyone bites on the three-score game.",
    "dynasty": "SELL",
-   "redraft": "START",
+   "redraft": "HOLD",
    "points": [
     "Wk 12 vs TEN: 12-38-3, 0 catches (21.8)",
-    "~63% early-down share with Tuten out",
-    "Tuten (ankle) still listed out",
-    "Value ends when Tuten returns"
+    "Tuten upgraded to questionable Dec. 2",
+    "7 rush TDs on 75 carries this season",
+    "Wk 13 at CHI, Dec. 6"
    ],
-   "handcuff": "Bhayshul Tuten (ankle) is the starter when healthy and would take the job back; we found no verified third back with a defined role.",
+   "handcuff": "Bhayshul Tuten (ankle, questionable) is the starter when healthy and would take the lead role back; we found no verified third back with a defined role.",
    "sources": [
     {
      "title": "Sleeper API: 2026 Week 12 player stats",
@@ -3873,9 +3913,13 @@
     {
      "title": "RotoBaller: RB waiver wire pickups, Week 13",
      "url": "https://www.rotoballer.com/running-back-waiver-wire-pickups-fantasy-football-week-13-2026/2002173"
+    },
+    {
+     "title": "Sleeper API: NFL players (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "4147": {
    "name": "Samaje Perine",
@@ -4153,16 +4197,16 @@
   },
   "7527": {
    "name": "Mac Jones",
-   "headline": "Led comeback at Seattle; may start at Giants if Purdy sits",
-   "news": "Jones rallied San Francisco from 17-3 down at halftime to a 20-17 win at Seattle on Nov. 29, going 18 of 35 for 225 yards, 2 TDs and 1 INT with 6 carries for 18 yards (17.8 half-PPR, per Sleeper). Brock Purdy has an ankle sprain that won't need surgery; Kyle Shanahan said he was pretty optimistic, but Adam Schefter reported Nov. 29 that a return for the Dec. 6 game at the Giants isn't guaranteed and will depend on practice this week. We found no new Purdy update as of Dec. 1.",
-   "take": "He moved the offense well in the second half, and the Giants are a decent matchup if he starts, but a 51% completion rate keeps his floor low and Purdy could be back. For the redraft contender he's only a fallback streamer if Purdy is ruled out and you need a QB. In superflex dynasty he's a useful backup but not a long-term piece for a rebuild, so hold him as depth.",
+   "headline": "Starts again at Giants if Purdy's ankle keeps him out",
+   "news": "Jones rallied San Francisco from 17-3 down at halftime to a 20-17 win at Seattle on Nov. 29, going 18 of 35 for 225 yards, 2 TDs and 1 INT with 6 carries for 18 yards (17.8 half-PPR, per Sleeper). Brock Purdy has an ankle sprain that won't need surgery; Kyle Shanahan was optimistic, but Adam Schefter reported Nov. 29 that a return for the Dec. 6 game at the Giants isn't guaranteed and depends on practice this week. We found no newer Purdy update as of Dec. 2.",
+   "take": "If Purdy can't go, the Giants are a decent matchup and Jones showed he can run this offense, but a 51% completion rate keeps his floor low. For the redraft contender he's a fallback streamer only if Purdy is ruled out and you need a QB. In superflex dynasty he's useful backup depth but not a long-term piece for a rebuild, so hold.",
    "dynasty": "HOLD",
    "redraft": "SIT",
    "points": [
     "Wk 12 at SEA: 225 yds, 2 TD, 1 INT (17.8)",
-    "Purdy's Wk 13 status depends on practice",
+    "Purdy (ankle) status depends on practice",
     "Wk 13 at NYG if he starts",
-    "Fallback streamer only"
+    "Streamer only if Purdy is ruled out"
    ],
    "handcuff": "",
    "sources": [
@@ -4179,7 +4223,7 @@
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "7021": {
    "name": "Rico Dowdle",
@@ -4307,18 +4351,18 @@
   },
   "8132": {
    "name": "Tyler Allgeier",
-   "headline": "Lead back again with Knight likely out against Philadelphia",
-   "news": "Allgeier ran a season-high 21 times for 83 yards and caught his only target for a 13-yard TD (16.1 half-PPR, per Sleeper) in the Nov. 29 game against Washington. On Nov. 30, coach Mike LaFleur said Zonovan Knight (back) will 'most likely' miss Week 13, and Sleeper lists Knight out as of Dec. 1. Jeremiyah Love (ankle) is on IR, and reports conflict on whether he's close to returning. Arizona hosts Philadelphia on Dec. 6, with Evan Hull behind Allgeier.",
-   "take": "With Knight out, 20-plus carries is a realistic workload again, which is RB2 volume even at about 4 yards per carry. The problem is that he has topped 12 points only twice this season, both times as the clear lead back, and Philadelphia is a tough matchup. He's a one-week flex play for the redraft contender, and his role shrinks once Love or Knight returns. In dynasty he's a 26-year-old fill-in with little value to the rebuild; hold only because nobody will pay for him.",
+   "headline": "Lead back again with Knight doubtful against Philadelphia",
+   "news": "Allgeier ran a season-high 21 times for 83 yards and caught his only target for a 13-yard TD (16.1 half-PPR, per Sleeper) on Nov. 29 against Washington. Zonovan Knight (back) is listed doubtful on Sleeper as of Dec. 2, after coach Mike LaFleur said Nov. 30 he would most likely miss Week 13. Jeremiyah Love (ankle) is on injured reserve. Arizona hosts Philadelphia on Dec. 6. Allgeier has 122 carries for 489 yards (4.0 per carry) and 4 total TDs in 12 games, per Sleeper.",
+   "take": "With Knight doubtful and Love on IR, another 20-carry workload is realistic, which is RB2 volume even at about 4 yards per carry. He has topped 12 half-PPR points only twice this season, both as the clear lead back, and Philadelphia is a tough matchup, so treat him as a volume flex for the redraft contender this week. His role shrinks once Knight or Love returns. In dynasty he's a 26-year-old fill-in with little value to the rebuild; hold only because nobody will pay for him.",
    "dynasty": "HOLD",
    "redraft": "START",
    "points": [
     "Wk 12 vs WAS: 21-83, 1-13-1 rec (16.1)",
-    "Knight 'most likely' out (back)",
-    "Love on IR; return timing unclear",
+    "Knight (back) doubtful on Sleeper Dec. 2",
+    "Love on IR",
     "Wk 13 vs PHI, Dec. 6"
    ],
-   "handcuff": "Evan Hull is next up with Knight out and Love on IR, but he had just 2 carries in Week 12 and would likely share work rather than take a full load.",
+   "handcuff": "Evan Hull is next up with Knight doubtful and Love on IR, but he had just 2 carries in Week 12 and would likely share work rather than take a full load.",
    "sources": [
     {
      "title": "NBC Sports: Bam Knight 'most likely' out for Week 13",
@@ -4331,9 +4375,13 @@
     {
      "title": "Sleeper API: 2026 Week 12 player stats",
      "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    },
+    {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
     }
    ],
-   "updated": "Dec 1"
+   "updated": "Dec 2"
   },
   "13285": {
    "name": "Malachi Fields",
@@ -4428,6 +4476,262 @@
     }
    ],
    "updated": "Dec 1"
+  },
+  "11562": {
+   "name": "Spencer Rattler",
+   "headline": "Starting vs. Packers with Shough out indefinitely",
+   "news": "Tyler Shough sprained the AC joint in his throwing shoulder in the Week 12 loss to Cincinnati, and Dec. 1-2 reports (AP, CBS Sports, Pro Football Rumors) say he's out indefinitely, with some suggesting he could miss the rest of the season. Rattler is slated to start Week 13 against Green Bay. He played only 7 snaps in Week 12 and threw one incomplete pass, which Sleeper shows as his only attempt of the season. CBS Sports notes he has a 1-13 record as New Orleans' starter, and Zach Wilson is the other QB on the roster.",
+   "take": "Rattler gets a real chance to start for several weeks, but his earlier starts produced little, and he opens against a Packers defense in a low-scoring setup. He's a low-end superflex QB2 for as long as he starts and shouldn't be used in 12-team 1QB. For the 2-9 dynasty team he's a cheap 26-year-old to stash for bye or injury cover, but a few starts are unlikely to change his long-term outlook as a backup. Add him if you need a body; don't spend on him.",
+   "dynasty": "HOLD",
+   "redraft": "SIT",
+   "points": [
+    "Starts Wk 13 vs GB; Shough (AC joint) out indefinitely",
+    "Wk 12: 7 snaps, 0/1 passing",
+    "1-13 as a starter (CBS)",
+    "Superflex fill-in; Zach Wilson is the backup"
+   ],
+   "handcuff": "",
+   "sources": [
+    {
+     "title": "CBS Sports: Shough out indefinitely, Rattler to start",
+     "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/"
+    },
+    {
+     "title": "Pro Football Rumors: Shoulder injury to shut down Tyler Shough",
+     "url": "https://www.profootballrumors.com/2026/12/shoulder-injury-to-shut-down-saints-tyler-shough"
+    },
+    {
+     "title": "Fox Sports: Shough shoulder sprain could sideline him multiple games",
+     "url": "https://www.foxsports.com/articles/nfl/saints-qb-tyler-shough-has-a-shoulder-sprain-that-could-sideline-him-multiple-games-ap-source-says"
+    },
+    {
+     "title": "Sleeper API: 2026 Week 12 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    }
+   ],
+   "updated": "Dec 2"
+  },
+  "12524": {
+   "name": "Shedeur Sanders",
+   "headline": "Named Browns starter for final six games",
+   "news": "Deshaun Watson suffered a season-ending knee injury in Cleveland's 16-13 Week 12 loss to the Raiders; CBS Sports and Yahoo report a fractured tibial plateau with ligament damage that will need multiple surgeries, and he has been placed on IR. On Nov. 30, coach Todd Monken named Sanders the starter for the remaining six regular-season games, starting with Cincinnati in Week 13. Sanders played one snap in Week 12 (one incomplete pass, per Sleeper). He started earlier this season in Week 9 against New Orleans while Watson was in the concussion protocol.",
+   "take": "Six guaranteed starts make him a usable superflex QB2, and the Week 13 matchup with Cincinnati is a decent one, though Cleveland's offense has struggled to score. He isn't a safe 1QB starter for the contending redraft team, but he's a reasonable bye-week fallback. For the rebuilding dynasty team this is the most important stretch for his value: a 24-year-old getting a six-game audition could become a 2027 starter or a buy-low trade chip. Hold him, start him in superflex, and reassess after the season.",
+   "dynasty": "HOLD",
+   "redraft": "SIT",
+   "points": [
+    "Starter for Browns' final 6 games (Monken)",
+    "Watson out for year: fractured tibial plateau, ligament damage",
+    "Wk 12: 1 snap, 0/1 passing",
+    "Wk 13 vs CIN: superflex QB2"
+   ],
+   "handcuff": "",
+   "sources": [
+    {
+     "title": "Yahoo Sports: Browns name Shedeur Sanders starter after Watson knee injury",
+     "url": "https://sports.yahoo.com/nfl/articles/browns-name-shedeur-sanders-starter-185820545.html"
+    },
+    {
+     "title": "CBS Sports: Deshaun Watson out for season, requires multiple surgeries",
+     "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/"
+    },
+    {
+     "title": "Clevelandbrowns.com: Sanders to start Week 9 against the Saints",
+     "url": "https://www.clevelandbrowns.com/news/shedeur-sanders-to-start-week-9-against-the-saints"
+    },
+    {
+     "title": "Sleeper API: 2026 Week 12 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    }
+   ],
+   "updated": "Dec 2"
+  },
+  "12718": {
+   "name": "Konata Mumpfield",
+   "headline": "Full-time Rams receiver while Puka Nacua is on IR",
+   "news": "Mumpfield played 70 of 78 snaps in Week 12 and caught 4 of 5 targets for 69 yards (8.9 half-PPR, per Sleeper). He has had a larger role since Puka Nacua went on IR before Week 10 with PCL and MCL sprains plus turf toe; reports put Nacua's earliest return at Dec. 20 against Dallas. In Week 10 he caught 3 of 4 targets for 81 yards against Arizona. The Rams host the Chiefs on Thursday, Dec. 3, and Mumpfield has no injury designation on Sleeper.",
+   "take": "Playing about 90% of snaps is a strong sign, but five or fewer targets a game in an offense with other options leaves him without a high floor. He's a flex option or WR4 for the contending redraft team in Week 13 and could lose snaps once Nacua returns around Dec. 20. In dynasty, a 24-year-old second-year receiver earning full-time snaps is worth holding through the rebuild, though he projects as a depth piece rather than a core starter.",
+   "dynasty": "HOLD",
+   "redraft": "HOLD",
+   "points": [
+    "Wk 12: 70/78 snaps, 4-69 on 5 targets (8.9)",
+    "Nacua (knee) on IR; earliest return Dec. 20",
+    "Wk 13 vs KC Thursday: flex/WR4",
+    "Role likely shrinks when Nacua returns"
+   ],
+   "handcuff": "",
+   "sources": [
+    {
+     "title": "Fantasy Footballers: Puka Nacua has expected return date of mid-December",
+     "url": "https://www.thefantasyfootballers.com/news/647814/puka-nacua-has-expected-return-date-of-mid-december/"
+    },
+    {
+     "title": "Fantasy Footballers: Konata Mumpfield taking on larger role",
+     "url": "https://www.thefantasyfootballers.com/news/647548/konata-mumpfield-taking-on-larger-role/"
+    },
+    {
+     "title": "Sleeper API: 2026 Week 12 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    }
+   ],
+   "updated": "Dec 2"
+  },
+  "13322": {
+   "name": "Sam Roush",
+   "headline": "Lead Bears tight end with Kmet and Loveland out",
+   "news": "Roush played 68 of 75 snaps in Week 12 and caught all 5 of his targets for 31 yards (5.6 half-PPR, per Sleeper), after 1 catch for 19 yards in Week 11. Cole Kmet is on season-ending IR, and Colston Loveland (MCL) is likely out for the Dec. 6 game against Jacksonville, which leaves Roush as Chicago's lead tight end. The Bears opened Hayden Large's practice window on Dec. 1, so another tight end could return to the rotation. We couldn't find independent reporting on these moves beyond the team context, so watch the week's injury report.",
+   "take": "Playing nearly every snap gives the rookie a floor, but his 6.2 yards per catch in Week 12 shows he's being used as a short-area option rather than a downfield threat. He's a streaming TE2 for the contending redraft team, playable only if your starter is out. In dynasty he's a 23-year-old rookie getting a real audition, worth holding on the rebuild's taxi squad or bench, but Loveland's return will push him back to a backup role.",
+   "dynasty": "HOLD",
+   "redraft": "SIT",
+   "points": [
+    "Wk 12: 68/75 snaps, 5-31 on 5 targets (5.6)",
+    "Kmet on season-ending IR; Loveland (MCL) likely out Wk 13",
+    "Hayden Large's practice window opened Dec. 1",
+    "Streaming TE only vs JAX"
+   ],
+   "handcuff": "",
+   "sources": [
+    {
+     "title": "Sleeper API: 2026 Week 12 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    },
+    {
+     "title": "Sleeper API: 2026 Week 11 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/11"
+    },
+    {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
+    }
+   ],
+   "updated": "Dec 2"
+  },
+  "13338": {
+   "name": "Kevin Coleman Jr.",
+   "headline": "Snaps jump with Malik Washington on IR",
+   "news": "After Malik Washington got hurt on Nov. 29 against the Jets, Coleman played 47 of 73 snaps, up from 12 in Week 11. He caught only 1 of 4 targets for no yards and ran twice for 1 yard (0.6 half-PPR, per Sleeper). As of Dec. 2, Sleeper shows Washington on IR, so Coleman should keep a starter-level snap share. He'll be catching passes from Kyle McCord, who has thrown three INTs in two starts.",
+   "take": "More snaps help, but his first big-snap game produced almost nothing, and Miami's passing game has been one of the league's worst under McCord. He shouldn't be in a contending redraft lineup and isn't worth a waiver claim over proven depth. In dynasty, a 23-year-old rookie getting a late-season look is a free roll for the rebuild, so hold him if he's already rostered, but don't expect a breakout.",
+   "dynasty": "HOLD",
+   "redraft": "SIT",
+   "points": [
+    "Wk 12: 47/73 snaps, 1-0 on 4 targets (0.6)",
+    "Week 11: 12 snaps, 0 catches on 1 target",
+    "Malik Washington on IR (Sleeper, Dec. 2)",
+    "Weak QB play limits his upside"
+   ],
+   "handcuff": "",
+   "sources": [
+    {
+     "title": "Sleeper API: 2026 Week 12 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    },
+    {
+     "title": "Sleeper API: 2026 Week 11 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/11"
+    },
+    {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
+    }
+   ],
+   "updated": "Dec 2"
+  },
+  "13380": {
+   "name": "Brenen Thompson",
+   "headline": "Upgraded to questionable after five-game hamstring absence",
+   "news": "As of Dec. 2, Sleeper has moved Thompson from out to questionable with a hamstring injury after he missed five straight games, which suggests a Week 13 return is possible but not confirmed. He has no stats in Weeks 11 or 12 per Sleeper. The rookie has been banged up all year: he was limited with a hip injury before Week 1 and missed Weeks 3 and 4 with a quad injury. We found no Chargers practice report on the hamstring yet.",
+   "take": "He's a speed-first rookie in Mike McDaniel's offense, but the run of injuries means he hasn't had a chance to build a role, and a first game back from a hamstring injury usually comes with limited snaps. Don't use him in the contending redraft team's lineup until he gets through a full practice week and a game. In dynasty, a 23-year-old with field-stretching speed is a reasonable bench stash for the rebuild, but the injury history is a real concern, so hold him rather than buy.",
+   "dynasty": "HOLD",
+   "redraft": "SIT",
+   "points": [
+    "Upgraded to questionable (hamstring), Dec. 2",
+    "Missed five straight games",
+    "Earlier hip and quad injuries this season",
+    "Watch Chargers practice reports"
+   ],
+   "handcuff": "",
+   "sources": [
+    {
+     "title": "Sleeper API: NFL player database (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
+    },
+    {
+     "title": "NBC Sports: Brenen Thompson (quad) won't play in Week 4",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-10-02/brenen-thompson-quad-wont-play-in-week-4"
+    },
+    {
+     "title": "Chargers.com: Brenen Thompson and Mike McDaniel",
+     "url": "https://www.chargers.com/news/brenen-thompson-mike-mcdaniel-fantasy-2026"
+    }
+   ],
+   "updated": "Dec 2"
+  },
+  "4943": {
+   "name": "Sam Darnold",
+   "headline": "Starting job secure after Lock lands on IR",
+   "news": "Darnold returned from injury on Nov. 29 and went 19 of 27 for 211 yards, 2 TDs and 2 INTs with 26 rushing yards in a 20-17 loss to San Francisco (17.0 half-PPR, per Sleeper), struggling in the second half and taking nine sacks. On Nov. 30, coach Mike Macdonald said Darnold would remain the starter, and on Dec. 1 Seattle placed backup Drew Lock on IR with a right-elbow injury, leaving second-year QB Jalen Milroe as the backup. Adam Schefter also reported that Seattle has no intention of benching Darnold. He starts Week 13 against Dallas.",
+   "take": "With Lock out at least four games, Darnold has no real threat to his job for the rest of the fantasy season. The 17-point outing came despite heavy pressure, and Dallas is a matchup he can produce in, which makes him a viable QB1/QB2 streamer for the contending redraft team. In dynasty he's 29, and for a 2-9 rebuild an aging starter is worth more to a contender in the offseason than to you, but with the deadline passed, hold him for now and look to sell in the offseason if a superflex team needs a starter.",
+   "dynasty": "HOLD",
+   "redraft": "START",
+   "points": [
+    "Wk 12 vs SF: 19/27, 211 yds, 2 TD, 2 INT, 26 rush yds (17.0)",
+    "Drew Lock (elbow) to IR Dec. 1; Milroe now backup",
+    "Macdonald: Darnold remains the starter",
+    "Wk 13 vs DAL: viable streamer"
+   ],
+   "handcuff": "",
+   "sources": [
+    {
+     "title": "NFL.com: Seahawks place backup QB Drew Lock (elbow) on injured reserve",
+     "url": "https://www.nfl.com/news/seahawks-place-backup-qb-drew-lock-elbow-on-injured-reserve"
+    },
+    {
+     "title": "CBS Sports: Drew Lock placed on IR after pushing Darnold for QB1 job",
+     "url": "https://www.cbssports.com/nfl/news/drew-lock-injury-sam-darnold-seahawks-starting-qb/"
+    },
+    {
+     "title": "NBC Sports: Drew Lock (elbow) placed on injured reserve",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/drew-lock-elbow-placed-on-injured-reserve"
+    },
+    {
+     "title": "Sleeper API: 2026 Week 12 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    }
+   ],
+   "updated": "Dec 2"
+  },
+  "6806": {
+   "name": "J.K. Dobbins",
+   "headline": "Suspension over, but Coleman's workload threatens his share",
+   "news": "Denver suspended Dobbins for one game for conduct detrimental to the team, and he sat out the Nov. 27 loss at Pittsburgh. As of Dec. 2 Sleeper no longer lists him as suspended and shows no injury designation, so he should be available for the Dec. 6 home game against Miami. Rookie Jonah Coleman handled 23 touches in his place (15 carries for 26 yards, 8 catches for 46 yards). Dobbins' role had already been shrinking: per Sleeper he had 7 carries for 13 yards in Week 8, 4 for 18 in Week 9 and a single carry in Week 11, and he has 324 rushing yards and 3 TDs on 99 carries over 10 games.",
+   "take": "He was losing the job before the suspension, and Coleman's passing-down work makes him the clear lead back. Expect Dobbins to come back as a change-of-pace runner at best, at 3.3 yards per carry this year. For the redraft contender he's bench depth, not a Week 13 start. For a 2-9 dynasty rebuild a 27-year-old backup has almost no value; move him for any small return or cut him if you need the roster spot.",
+   "dynasty": "SELL",
+   "redraft": "SIT",
+   "points": [
+    "Served one-game team suspension Nov. 27",
+    "Only 5 carries total in Weeks 9-11",
+    "Season: 99-324-3 (3.3 YPC) per Sleeper",
+    "Coleman had 23 touches in his place"
+   ],
+   "handcuff": "Jonah Coleman is the lead back; Dobbins is his backup rather than the reverse, and RJ Harvey (knee) remains on IR.",
+   "sources": [
+    {
+     "title": "Fox Sports: Broncos suspend RB J.K. Dobbins one game",
+     "url": "https://www.foxsports.com/stories/nfl/broncos-suspend-rb-j-k-dobbins-one-game-conduct-detrimental-team"
+    },
+    {
+     "title": "Yahoo Sports: Broncos' winners and losers in 27-5 loss to Steelers",
+     "url": "https://sports.yahoo.com/nfl/articles/broncos-biggest-winners-losers-humbling-035051149.html"
+    },
+    {
+     "title": "Sleeper API: 2026 Week 12 player stats",
+     "url": "https://api.sleeper.app/v1/stats/nfl/regular/2026/12"
+    },
+    {
+     "title": "Sleeper API: NFL players (injury designations)",
+     "url": "https://api.sleeper.app/v1/players/nfl"
+    }
+   ],
+   "updated": "Dec 2"
   }
  }
 }
