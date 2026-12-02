@@ -4,30 +4,32 @@
     {
       "sleeperId": "4017",
       "name": "Deshaun Watson",
-      "tag": "role_down",
-      "redraftAdj": 0.8,
+      "note": "Sleeper now lists him on injured reserve (knee - acl) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.7,
       "dynastyAdj": 0.95,
-      "status": "Out",
-      "auto": true,
-      "note": "Sleeper's depth chart now has him as CLE's backup QB as of 8:07 AM PT Dec 1."
+      "status": "IR",
+      "auto": true
     },
     {
       "sleeperId": "13306",
       "name": "Taylen Green",
-      "note": "He was inactive (coach's decision) on Nov. 29, and Shedeur Sanders is expected to start for Cleveland after Deshaun Watson's knee injury, leaving Green as a backup.",
-      "tag": "role_down",
-      "redraftAdj": 0.6,
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 5:53 AM PT Dec 2. Earlier: He was inactive (coach's decision) on Nov. 29, and Shedeur Sanders is expected to start for Cleveland after Deshaun Watson's knee injury, leaving Green as a backup.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
       "dynastyAdj": 0.97,
-      "status": "Out"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "12545",
       "name": "Tyler Shough",
-      "note": "Kellen Moore said Monday, Nov. 30 that Shough's right shoulder is still being evaluated ('we should know in the next day or so') and would not guarantee he plays Week 13 vs. Green Bay; Spencer Rattler would start if he can't.",
+      "note": "Sleeper now lists him out (shoulder - ac joint) as of 5:53 AM PT Dec 2. Earlier: Kellen Moore said Monday, Nov. 30 that Shough's right shoulder is still being evaluated ('we should know in the next day or so') and would not guarantee he plays Week 13 vs. Green Bay; Spencer Rattler would start if he can't.",
       "tag": "injury",
       "redraftAdj": 0.8,
       "dynastyAdj": 0.99,
-      "status": "Questionable"
+      "status": "Out",
+      "auto": true
     },
     {
       "sleeperId": "6770",
@@ -41,12 +43,12 @@
     {
       "sleeperId": "8183",
       "name": "Brock Purdy",
-      "tag": "role_up",
-      "redraftAdj": 1.2,
-      "dynastyAdj": 1.05,
-      "status": "Out",
-      "auto": true,
-      "note": "Sleeper's depth chart now has him as SF's starting QB as of 8:07 AM PT Dec 1."
+      "note": "Sleeper now lists him questionable (ankle) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "7527",
@@ -178,12 +180,12 @@
     {
       "sleeperId": "6797",
       "name": "Justin Herbert",
-      "tag": "role_up",
-      "redraftAdj": 1.2,
-      "dynastyAdj": 1.05,
-      "status": "Out",
-      "auto": true,
-      "note": "Sleeper's depth chart now has him as LAC's starting QB as of 8:07 AM PT Dec 1."
+      "note": "Sleeper now lists him questionable (concussion) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "12773",
@@ -198,12 +200,12 @@
     {
       "sleeperId": "13272",
       "name": "Carson Beck",
-      "tag": "role_up",
-      "redraftAdj": 1.2,
-      "dynastyAdj": 1.05,
-      "status": "Out",
-      "auto": true,
-      "note": "Sleeper's depth chart now has him as ARI's starting QB as of 8:07 AM PT Dec 1."
+      "note": "Sleeper now lists him questionable (back) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "4972",
@@ -291,11 +293,12 @@
     {
       "sleeperId": "8151",
       "name": "Kenneth Walker III",
-      "note": "Walker (groin) is still listed out on Sleeper as of Nov. 30 after missing two straight games. Emmett Johnson (17 carries, 72 yards, TD on Nov. 26) has run well in his place.",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 5:53 AM PT Dec 2. Earlier: Walker (groin) is still listed out on Sleeper as of Nov. 30 after missing two straight games. Emmett Johnson (17 carries, 72 yards, TD on Nov. 26) has run well in his place.",
       "tag": "injury",
-      "redraftAdj": 0.85,
+      "redraftAdj": 0.98,
       "dynastyAdj": 0.98,
-      "status": "Out"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "13337",
@@ -309,11 +312,12 @@
     {
       "sleeperId": "5850",
       "name": "Josh Jacobs",
-      "note": "Jacobs (fractured finger, surgery) is still listed out on Sleeper as of Nov. 30 after missing the Nov. 25 game, with a two-to-three-week timeline that puts Week 13 in doubt.",
+      "note": "Sleeper now lists him questionable (finger) as of 5:53 AM PT Dec 2. Earlier: Jacobs (fractured finger, surgery) is still listed out on Sleeper as of Nov. 30 after missing the Nov. 25 game, with a two-to-three-week timeline that puts Week 13 in doubt.",
       "tag": "injury",
-      "redraftAdj": 0.88,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": "Out"
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "12504",
@@ -345,29 +349,32 @@
     {
       "sleeperId": "9753",
       "name": "Zach Charbonnet",
-      "note": "Charbonnet (shoulder) remains listed questionable after hurting it on Nov. 29 at San Francisco, though he returned and finished with 15 carries for 58 yards and 3 catches.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 5:53 AM PT Dec 2. Earlier: Charbonnet (shoulder) remains listed questionable after hurting it on Nov. 29 at San Francisco, though he returned and finished with 15 carries for 58 yards and 3 catches.",
       "tag": "injury",
-      "redraftAdj": 0.93,
+      "redraftAdj": 1.0,
       "dynastyAdj": 0.99,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "12495",
       "name": "Ollie Gordon II",
-      "note": "Gordon (knee) is listed questionable after a brief fourth-quarter exit on Nov. 29. He returned to finish with 16 carries for 65 yards and 7 catches for 48 yards as Miami's lead back.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 5:53 AM PT Dec 2. Earlier: Gordon (knee) is listed questionable after a brief fourth-quarter exit on Nov. 29. He returned to finish with 16 carries for 65 yards and 7 catches for 48 yards as Miami's lead back.",
       "tag": "injury",
-      "redraftAdj": 0.97,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "12490",
       "name": "Bhayshul Tuten",
-      "note": "Tuten (ankle) is still listed out after missing Nov. 29 vs. Tennessee, when Chris Rodriguez Jr. scored 3 TDs. There's no Week 13 timeline.",
+      "note": "Sleeper now lists him questionable (ankle) as of 5:53 AM PT Dec 2. Earlier: Tuten (ankle) is still listed out after missing Nov. 29 vs. Tennessee, when Chris Rodriguez Jr. scored 3 TDs. There's no Week 13 timeline.",
       "tag": "injury",
-      "redraftAdj": 0.85,
-      "dynastyAdj": 0.99,
-      "status": "Out"
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "10219",
@@ -453,11 +460,12 @@
     {
       "sleeperId": "8122",
       "name": "Zonovan Knight",
-      "note": "Knight (back) is listed out on Sleeper as of Dec. 1 after 8 carries for 54 yards in Week 12, leaving Tyler Allgeier as Arizona's lead back.",
+      "note": "Sleeper now lists him doubtful (back) as of 5:53 AM PT Dec 2. Earlier: Knight (back) is listed out on Sleeper as of Dec. 1 after 8 carries for 54 yards in Week 12, leaving Tyler Allgeier as Arizona's lead back.",
       "tag": "injury",
-      "redraftAdj": 0.85,
-      "dynastyAdj": 0.99,
-      "status": "Out"
+      "redraftAdj": 0.93,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
     },
     {
       "sleeperId": "13287",
@@ -534,11 +542,12 @@
     {
       "sleeperId": "6806",
       "name": "J.K. Dobbins",
-      "note": "Dobbins served a one-game team suspension on Nov. 27 (Sleeper still shows him suspended as of Nov. 28), and Jonah Coleman handled 23 touches in his place. His Week 13 role may shrink.",
-      "tag": "suspension",
-      "redraftAdj": 0.75,
+      "note": "Cleared: no longer on Sleeper's injury report (was suspended) as of 5:53 AM PT Dec 2. Earlier: Dobbins served a one-game team suspension on Nov. 27 (Sleeper still shows him suspended as of Nov. 28), and Jonah Coleman handled 23 touches in his place. His Week 13 role may shrink.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
       "dynastyAdj": 0.93,
-      "status": ""
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "12507",
@@ -588,11 +597,12 @@
     {
       "sleeperId": "13301",
       "name": "Antonio Williams",
-      "note": "He played through a knee injury on Nov. 29 (4-32 on 4 targets) and is listed questionable on Sleeper as of Dec. 1. A report of upcoming meniscus surgery could not be confirmed in our searches, so watch Washington's Week 13 practice reports.",
+      "note": "Sleeper now lists him doubtful (knee - meniscus) as of 5:53 AM PT Dec 2. Earlier: He played through a knee injury on Nov. 29 (4-32 on 4 targets) and is listed questionable on Sleeper as of Dec. 1. A report of upcoming meniscus surgery could not be confirmed in our searches, so watch Washington's Week 13 practice reports.",
       "tag": "injury",
       "redraftAdj": 0.85,
       "dynastyAdj": 0.98,
-      "status": "Questionable"
+      "status": "Out",
+      "auto": true
     },
     {
       "sleeperId": "6803",
@@ -633,20 +643,22 @@
     {
       "sleeperId": "8167",
       "name": "Christian Watson",
-      "note": "Matt LaFleur said on Nov 30 that he remains in the concussion protocol, with no guarantee he is cleared by Sunday. He was injured in the Nov 25 game vs. the Rams.",
+      "note": "Sleeper now lists him questionable (concussion) as of 5:53 AM PT Dec 2. Earlier: Matt LaFleur said on Nov 30 that he remains in the concussion protocol, with no guarantee he is cleared by Sunday. He was injured in the Nov 25 game vs. the Rams.",
       "tag": "injury",
-      "redraftAdj": 0.85,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": "Out"
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "9756",
       "name": "Jordan Addison",
-      "note": "He missed his second straight game on Nov 29 (thumb, post-surgery, no IR). Sleeper still lists him out, though some Nov 30 injury trackers list him questionable for Week 13.",
+      "note": "Sleeper now lists him questionable (thumb) as of 5:53 AM PT Dec 2. Earlier: He missed his second straight game on Nov 29 (thumb, post-surgery, no IR). Sleeper still lists him out, though some Nov 30 injury trackers list him questionable for Week 13.",
       "tag": "injury",
-      "redraftAdj": 0.9,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": "Out"
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "7525",
@@ -660,11 +672,12 @@
     {
       "sleeperId": "13346",
       "name": "Denzel Boston",
-      "note": "He is still listed out (quadriceps) after missing the Nov 29 loss to the Raiders. When he returns, Shedeur Sanders is expected to start at QB with Deshaun Watson's feared torn ACL.",
+      "note": "Sleeper now lists him questionable (quadriceps) as of 5:53 AM PT Dec 2. Earlier: He is still listed out (quadriceps) after missing the Nov 29 loss to the Raiders. When he returns, Shedeur Sanders is expected to start at QB with Deshaun Watson's feared torn ACL.",
       "tag": "injury",
-      "redraftAdj": 0.88,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": "Out"
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "6783",
@@ -678,11 +691,12 @@
     {
       "sleeperId": "13380",
       "name": "Brenen Thompson",
-      "note": "He remains out (hamstring) as of Dec 1 after missing his fifth straight game on Nov 29.",
+      "note": "Sleeper now lists him questionable (hamstring) as of 5:53 AM PT Dec 2. Earlier: He remains out (hamstring) as of Dec 1 after missing his fifth straight game on Nov 29.",
       "tag": "injury",
-      "redraftAdj": 0.88,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": "Out"
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "13268",
@@ -714,11 +728,12 @@
     {
       "sleeperId": "7049",
       "name": "Jauan Jennings",
-      "note": "Even with Jordan Addison out, he drew only one target (1-10) vs. Atlanta on Nov 29, continuing a run of minimal usage in Minnesota.",
-      "tag": "role_down",
-      "redraftAdj": 0.9,
-      "dynastyAdj": 0.97,
-      "status": ""
+      "tag": "rumor",
+      "redraftAdj": 1,
+      "dynastyAdj": 1,
+      "status": "",
+      "auto": true,
+      "note": "Sleeper shows he was released by MIN as of 5:53 AM PT Dec 2; check his new role."
     },
     {
       "sleeperId": "11618",
@@ -777,29 +792,32 @@
     {
       "sleeperId": "11610",
       "name": "Malik Washington",
-      "note": "Sleeper moved him to out (knee) after he got hurt on Nov. 29 (2-13 on 2 targets). A torn-ACL report could not be confirmed in our searches as of Dec. 1; no official diagnosis yet.",
+      "note": "Sleeper now lists him on injured reserve (knee - acl) as of 5:53 AM PT Dec 2. Earlier: Sleeper moved him to out (knee) after he got hurt on Nov. 29 (2-13 on 2 targets). A torn-ACL report could not be confirmed in our searches as of Dec. 1; no official diagnosis yet.",
       "tag": "injury",
-      "redraftAdj": 0.85,
-      "dynastyAdj": 0.99,
-      "status": "Out"
+      "redraftAdj": 0.7,
+      "dynastyAdj": 0.97,
+      "status": "IR",
+      "auto": true
     },
     {
       "sleeperId": "6801",
       "name": "Tee Higgins",
-      "note": "Still listed out (hamstring) on Sleeper as of Dec 1 after missing Week 12 on Nov 29. No Week 13 return timeline has been reported yet.",
+      "note": "Sleeper now lists him questionable (hamstring) as of 5:53 AM PT Dec 2. Earlier: Still listed out (hamstring) on Sleeper as of Dec 1 after missing Week 12 on Nov 29. No Week 13 return timeline has been reported yet.",
       "tag": "injury",
-      "redraftAdj": 0.9,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": "Out"
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "9487",
       "name": "Parker Washington",
-      "note": "Still listed out (shoulder) on Sleeper as of Dec 1 after missing Week 12 on Nov 29. Watch Jacksonville's Week 13 practice reports.",
+      "note": "Sleeper now lists him questionable (shoulder) as of 5:53 AM PT Dec 2. Earlier: Still listed out (shoulder) on Sleeper as of Dec 1 after missing Week 12 on Nov 29. Watch Jacksonville's Week 13 practice reports.",
       "tag": "injury",
-      "redraftAdj": 0.9,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": "Out"
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "13394",
@@ -822,20 +840,22 @@
     {
       "sleeperId": "13320",
       "name": "Zachariah Branch",
-      "note": "Has missed four straight games with the hamstring injury he suffered in Week 8, and is still listed out on Sleeper as of Dec 1.",
+      "note": "Sleeper now lists him questionable (hamstring) as of 5:53 AM PT Dec 2. Earlier: Has missed four straight games with the hamstring injury he suffered in Week 8, and is still listed out on Sleeper as of Dec 1.",
       "tag": "injury",
-      "redraftAdj": 0.88,
-      "dynastyAdj": 0.99,
-      "status": "Out"
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "13402",
       "name": "Skyler Bell",
-      "note": "Was a healthy scratch (coach's decision) again in Week 12 on Nov 26 and is still listed out on Sleeper as of Dec 1.",
-      "tag": "role_down",
-      "redraftAdj": 0.88,
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 5:53 AM PT Dec 2. Earlier: Was a healthy scratch (coach's decision) again in Week 12 on Nov 26 and is still listed out on Sleeper as of Dec 1.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
       "dynastyAdj": 0.97,
-      "status": "Out"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "8121",
@@ -984,11 +1004,12 @@
     {
       "sleeperId": "9480",
       "name": "Brenton Strange",
-      "note": "Strange caught 5 of 5 targets for 58 yards on 34 snaps in the Nov 29 win over Tennessee, then left in the fourth quarter with a head injury. He has to clear the concussion protocol this week to play Dec 6 against Chicago. No update had come out as of Dec 1.",
+      "note": "Sleeper now lists him questionable (concussion) as of 5:53 AM PT Dec 2. Earlier: Strange caught 5 of 5 targets for 58 yards on 34 snaps in the Nov 29 win over Tennessee, then left in the fourth quarter with a head injury. He has to clear the concussion protocol this week to play Dec 6 against Chicago. No update had come out as of Dec 1.",
       "tag": "injury",
-      "redraftAdj": 0.85,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": "Out"
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "11604",
@@ -1020,11 +1041,12 @@
     {
       "sleeperId": "5022",
       "name": "Dallas Goedert",
-      "note": "Goedert (right shoulder) left the Nov 26 Thanksgiving game after 9 snaps and was seen in a sling. He is in jeopardy for Dec 6 at Arizona, and no test results had been reported as of Dec 1.",
+      "note": "Sleeper now lists him questionable (shoulder) as of 5:53 AM PT Dec 2. Earlier: Goedert (right shoulder) left the Nov 26 Thanksgiving game after 9 snaps and was seen in a sling. He is in jeopardy for Dec 6 at Arizona, and no test results had been reported as of Dec 1.",
       "tag": "injury",
-      "redraftAdj": 0.6,
-      "dynastyAdj": 0.97,
-      "status": "Out"
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "13349",
@@ -1047,11 +1069,12 @@
     {
       "sleeperId": "7002",
       "name": "Juwan Johnson",
-      "note": "Johnson (hamstring/wrist) missed the Nov 29 game at Cincinnati. As of Dec 1 there was no update on his availability for Week 13.",
+      "note": "Sleeper now lists him questionable (hamstring) as of 5:53 AM PT Dec 2. Earlier: Johnson (hamstring/wrist) missed the Nov 29 game at Cincinnati. As of Dec 1 there was no update on his availability for Week 13.",
       "tag": "injury",
-      "redraftAdj": 0.8,
-      "dynastyAdj": 0.99,
-      "status": "Out"
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "12487",
@@ -1063,34 +1086,34 @@
       "status": "IR"
     },
     {
-      "auto": true,
-      "dynastyAdj": 1.0,
-      "name": "Emanuel Wilson",
-      "note": "Sleeper now lists him out (coach's decision) as of 4:18 PM PT Nov 29.",
-      "redraftAdj": 0.9,
       "sleeperId": "11435",
-      "status": "Out",
-      "tag": "injury"
-    },
-    {
-      "auto": true,
-      "dynastyAdj": 1.0,
-      "name": "Kimani Vidal",
-      "note": "Sleeper now lists him questionable (knee) as of 4:18 PM PT Nov 29.",
+      "name": "Emanuel Wilson",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
       "redraftAdj": 0.98,
-      "sleeperId": "11647",
-      "status": "Questionable",
-      "tag": "injury"
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
     },
     {
-      "auto": true,
+      "sleeperId": "11647",
+      "name": "Kimani Vidal",
+      "note": "Sleeper now lists him doubtful (knee) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.93,
       "dynastyAdj": 1.0,
-      "name": "Jalen Milroe",
-      "note": "Sleeper now lists him out (coach's decision) as of 4:18 PM PT Nov 29.",
-      "redraftAdj": 0.9,
-      "sleeperId": "12510",
       "status": "Out",
-      "tag": "injury"
+      "auto": true
+    },
+    {
+      "sleeperId": "12510",
+      "name": "Jalen Milroe",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
     },
     {
       "auto": true,
@@ -1113,14 +1136,14 @@
       "tag": "injury"
     },
     {
-      "auto": true,
-      "dynastyAdj": 1.0,
-      "name": "Jack Strand",
-      "note": "Sleeper now lists him out (coach's decision) as of 9:52 AM PT Nov 29.",
-      "redraftAdj": 0.9,
       "sleeperId": "13602",
-      "status": "Out",
-      "tag": "injury"
+      "name": "Jack Strand",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
     },
     {
       "auto": true,
@@ -1141,7 +1164,57 @@
       "sleeperId": "7571",
       "status": "Questionable",
       "tag": "injury"
+    },
+    {
+      "sleeperId": "13275",
+      "name": "Ty Simpson",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
+    },
+    {
+      "sleeperId": "13289",
+      "name": "Drew Allar",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
+    },
+    {
+      "sleeperId": "2306",
+      "name": "Jameis Winston",
+      "note": "Sleeper now lists him questionable (hamstring) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "8110",
+      "name": "Jake Ferguson",
+      "note": "Sleeper now lists him questionable (knee) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "9511",
+      "name": "Keaton Mitchell",
+      "note": "Sleeper now lists him questionable (knee) as of 5:53 AM PT Dec 2.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "8:07 AM PT Dec 1"
+  "statusChecked": "5:53 AM PT Dec 2"
 }
