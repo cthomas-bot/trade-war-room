@@ -79,12 +79,24 @@
    "t": "ATL"
   },
   "11560": {
-   "changed": "2026-11-27T02:11:04.120406+00:00",
-   "i": "Questionable",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Caleb Williams",
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 8:35 AM PT Dec 3. Earlier: Sleeper no longer lists an injury designation for him as of Dec. 3 after his Nov. 26 midsection bruise (345 yards, 2 TD, 25.3 half-PPR points that day), so he looks on track for Week 13.",
+    "redraftAdj": 1.0,
+    "sleeperId": "11560",
+    "status": null,
+    "tag": "injury"
+   },
+   "i": null,
    "qb1": true,
    "t": "CHI"
   },
   "11562": {
+   "changed": null,
+   "entry": null,
    "i": null,
    "qb1": true,
    "t": "NO"
@@ -121,7 +133,18 @@
    "t": "NYJ"
   },
   "11577": {
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Will Shipley",
+    "note": "Sleeper now lists him questionable (foot) as of 8:35 AM PT Dec 3. Earlier: Shipley (foot) is listed questionable on Sleeper as of Dec. 3 while Saquon Barkley (stinger) is also questionable, clouding who leads Philadelphia's backfield in Week 13; Shipley had 10 carries for 46 yards on Nov. 26.",
+    "redraftAdj": 0.95,
+    "sleeperId": "11577",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "PHI"
   },
@@ -132,9 +155,18 @@
    "t": "GB"
   },
   "11583": {
-   "changed": null,
-   "entry": null,
-   "i": "IR",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Jonathon Brooks",
+    "note": "Cleared: no longer on Sleeper's injury report (was on injured reserve) as of 8:35 AM PT Dec 3. Earlier: Brooks (abdomen, surgery) is now listed active with no injury designation on Sleeper as of Dec. 3, suggesting he has come off IR, though the activation is unconfirmed; Chuba Hubbard just ran for 198 yards and 3 TDs on Nov. 30.",
+    "redraftAdj": 0.98,
+    "sleeperId": "11583",
+    "status": null,
+    "tag": "injury"
+   },
+   "i": null,
    "qb1": null,
    "t": "CAR"
   },
@@ -151,18 +183,13 @@
    "qb1": null,
    "t": "LAR"
   },
+  "11603": {
+   "i": null,
+   "qb1": null,
+   "t": "SEA"
+  },
   "11604": {
    "changed": "2026-11-30T00:18:55.984482+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Brock Bowers",
-    "note": "Sleeper now lists him out (ankle) as of 4:18 PM PT Nov 29. Earlier: Bowers (ankle/quad) is questionable for Sunday night's game at Cleveland on Nov 29. He did not practice Friday after two limited sessions, and on Saturday, Nov 28, the Raiders elevated TE Carter Runyon from the practice squad. With a bye next week, several outlets lean toward him sitting, so check inactives before the night game.",
-    "redraftAdj": 0.85,
-    "sleeperId": "11604",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "LV"
@@ -210,8 +237,18 @@
    "t": "NYJ"
   },
   "11628": {
-   "changed": "2026-11-27T02:11:04.120406+00:00",
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Marvin Harrison Jr.",
+    "note": "Sleeper now lists him questionable (hamstring) as of 8:35 AM PT Dec 3. Earlier: Sleeper lists him questionable (hamstring) again as of Dec 3, after he returned from the injury on Nov 29 and caught 4 of 4 targets for 63 yards and a TD on 52 snaps. Whether he aggravated the hamstring is unconfirmed.",
+    "redraftAdj": 0.93,
+    "sleeperId": "11628",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "HOU"
   },
@@ -229,8 +266,18 @@
    "t": "JAX"
   },
   "11632": {
-   "changed": "2026-11-06T21:51:30.270478+00:00",
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Malik Nabers",
+    "note": "Sleeper now lists him questionable (heel) as of 8:35 AM PT Dec 3. Earlier: Sleeper lists him questionable with a heel injury as of Dec 3, after he caught 4 of 6 targets for 77 yards on 43 snaps in Week 12, down from 53 snaps in Week 11. Details on the heel and his Wednesday practice status are unconfirmed.",
+    "redraftAdj": 0.93,
+    "sleeperId": "11632",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "NYG"
   },
@@ -274,6 +321,11 @@
    "i": "Doubtful",
    "qb1": null,
    "t": "LAC"
+  },
+  "11648": {
+   "i": null,
+   "qb1": true,
+   "t": "ARI"
   },
   "11655": {
    "changed": "2026-10-27T21:46:10.022646+00:00",
@@ -321,16 +373,6 @@
   },
   "12481": {
    "changed": "2026-11-30T00:18:55.984482+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Cam Skattebo",
-    "note": "Sleeper now lists him questionable (calf) as of 4:18 PM PT Nov 29.",
-    "redraftAdj": 0.98,
-    "sleeperId": "12481",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": null,
    "t": "NYG"
@@ -386,18 +428,18 @@
    "t": "MIA"
   },
   "12495": {
-   "changed": "2026-12-02T13:53:54.859629+00:00",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.99,
     "name": "Ollie Gordon II",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 5:53 AM PT Dec 2. Earlier: Gordon (knee) is listed questionable after a brief fourth-quarter exit on Nov. 29. He returned to finish with 16 carries for 65 yards and 7 catches for 48 yards as Miami's lead back.",
-    "redraftAdj": 1.0,
+    "note": "Sleeper now lists him questionable (ankle) as of 8:35 AM PT Dec 3. Earlier: Gordon is back on Sleeper's injury report as questionable with an ankle injury as of Dec. 3 after 16 carries for 65 yards and 7 catches as Miami's lead back on Nov. 29; practice details are unconfirmed.",
+    "redraftAdj": 0.9,
     "sleeperId": "12495",
-    "status": null,
+    "status": "Questionable",
     "tag": "injury"
    },
-   "i": null,
+   "i": "Questionable",
    "qb1": null,
    "t": "MIA"
   },
@@ -409,8 +451,18 @@
    "t": "JAX"
   },
   "12501": {
-   "changed": "2026-10-29T23:48:15.777594+00:00",
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Matthew Golden",
+    "note": "Sleeper now lists him questionable (ankle) as of 8:35 AM PT Dec 3. Earlier: Sleeper lists him questionable (ankle) as of Dec 3, after he caught 1 of 5 targets for 39 yards on 38 snaps in Week 12. Practice participation is unconfirmed.",
+    "redraftAdj": 0.93,
+    "sleeperId": "12501",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "GB"
   },
@@ -429,8 +481,18 @@
    "t": "GB"
   },
   "12506": {
-   "changed": "2026-11-27T02:11:04.120406+00:00",
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Harold Fannin Jr.",
+    "note": "Sleeper now lists him questionable (concussion) as of 8:35 AM PT Dec 3. Earlier: Fannin is in the concussion protocol and did not practice Wednesday, Dec 2. He must clear it before Dec 6 vs. Cincinnati after catching 6 of 7 targets for 52 yards in Week 12.",
+    "redraftAdj": 0.85,
+    "sleeperId": "12506",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "CLE"
   },
@@ -448,8 +510,18 @@
    "t": "NYG"
   },
   "12509": {
-   "changed": "2026-11-14T01:27:19.760674+00:00",
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Tre' Harris",
+    "note": "Sleeper now lists him questionable (arm) as of 8:35 AM PT Dec 3. Earlier: Sleeper lists him questionable with an arm injury as of Dec 3, after a 6-catch, 57-yard game on 8 targets (48 snaps) in Week 12. Details on the arm injury are unconfirmed.",
+    "redraftAdj": 0.93,
+    "sleeperId": "12509",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "LAC"
   },
@@ -507,6 +579,8 @@
    "t": "TEN"
   },
   "12524": {
+   "changed": null,
+   "entry": null,
    "i": null,
    "qb1": true,
    "t": "CLE"
@@ -543,7 +617,18 @@
    "t": "CHI"
   },
   "12540": {
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.99,
+    "name": "Chimere Dike",
+    "note": "Sleeper now lists him questionable (shoulder) as of 8:35 AM PT Dec 3. Earlier: He missed practice Wednesday, Dec 2, with a shoulder injury and is questionable per Sleeper. He had 6-27 on 8 targets on Nov 29.",
+    "redraftAdj": 0.85,
+    "sleeperId": "12540",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "TEN"
   },
@@ -572,16 +657,6 @@
   },
   "13268": {
    "changed": "2026-11-29T17:52:50.533509+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Elijah Sarratt",
-    "note": "Sleeper now lists him out (coach's decision) as of 9:52 AM PT Nov 29.",
-    "redraftAdj": 0.9,
-    "sleeperId": "13268",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "BAL"
@@ -600,19 +675,19 @@
    "t": "LAR"
   },
   "13272": {
-   "changed": "2026-12-02T13:53:54.859629+00:00",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.98,
     "name": "Carson Beck",
-    "note": "Sleeper now lists him questionable (back) as of 5:53 AM PT Dec 2.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him doubtful (back) as of 8:35 AM PT Dec 3. Earlier: His back injury has him listed doubtful on Sleeper for Week 13 vs. Philadelphia after he was ruled out in Week 12, and Mike LaFleur said Kedon Slovis starts if Beck is not healthy.",
+    "redraftAdj": 0.5,
     "sleeperId": "13272",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
-   "qb1": true,
+   "i": "Doubtful",
+   "qb1": false,
    "t": "ARI"
   },
   "13274": {
@@ -651,8 +726,18 @@
    "t": "LAR"
   },
   "13279": {
-   "changed": "2026-11-22T21:47:11.637778+00:00",
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Carnell Tate",
+    "note": "Sleeper now lists him questionable (shoulder) as of 8:35 AM PT Dec 3. Earlier: He was limited in practice Wednesday, Dec 2, with a shoulder injury, and Tennessee added a neck issue to his report. Sleeper lists him questionable, coming off an 8-141 game on Nov 29.",
+    "redraftAdj": 0.95,
+    "sleeperId": "13279",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "TEN"
   },
@@ -663,6 +748,8 @@
    "t": "NO"
   },
   "13282": {
+   "changed": null,
+   "entry": null,
    "i": null,
    "qb1": null,
    "t": "CIN"
@@ -727,39 +814,39 @@
    "t": "MIA"
   },
   "13298": {
-   "changed": "2026-11-11T09:06:37.549130+00:00",
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "KC Concepcion Jr.",
+    "note": "Sleeper now lists him questionable (hamstring) as of 8:35 AM PT Dec 3. Earlier: Sleeper lists him questionable with a hamstring injury as of Dec 3, after he caught 5 of 8 targets for 62 yards on 56 snaps in Week 12. No practice report on the injury was found, so it is unconfirmed.",
+    "redraftAdj": 0.92,
+    "sleeperId": "13298",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "CLE"
   },
   "13301": {
-   "changed": "2026-12-02T13:53:54.859629+00:00",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.98,
+    "dynastyAdj": 0.97,
     "name": "Antonio Williams",
-    "note": "Sleeper now lists him doubtful (knee - meniscus) as of 5:53 AM PT Dec 2. Earlier: He played through a knee injury on Nov. 29 (4-32 on 4 targets) and is listed questionable on Sleeper as of Dec. 1. A report of upcoming meniscus surgery could not be confirmed in our searches, so watch Washington's Week 13 practice reports.",
-    "redraftAdj": 0.85,
+    "note": "Sleeper now lists him out (knee - meniscus) as of 8:35 AM PT Dec 3. Earlier: Sleeper now lists him out (knee) as of Dec 3 ahead of right-knee meniscus surgery, first reported by Ian Rapoport on Nov 30. Washington hopes he misses only a few weeks, and an MRI showed no ACL damage.",
+    "redraftAdj": 0.45,
     "sleeperId": "13301",
     "status": "Out",
     "tag": "injury"
    },
-   "i": "Doubtful",
+   "i": "Out",
    "qb1": null,
    "t": "WAS"
   },
   "13302": {
    "changed": "2026-11-29T17:52:50.533509+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Adam Randall",
-    "note": "Sleeper now lists him out (coach's decision) as of 9:52 AM PT Nov 29.",
-    "redraftAdj": 0.9,
-    "sleeperId": "13302",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "BAL"
@@ -807,22 +894,24 @@
    "t": "TB"
   },
   "13320": {
-   "changed": "2026-12-02T13:53:54.859629+00:00",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Zachariah Branch",
-    "note": "Sleeper now lists him questionable (hamstring) as of 5:53 AM PT Dec 2. Earlier: Has missed four straight games with the hamstring injury he suffered in Week 8, and is still listed out on Sleeper as of Dec 1.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 8:35 AM PT Dec 3. Earlier: Sleeper has removed his injury designation as of Dec 3 (he was questionable with a hamstring on Dec 2) after he missed four straight games. Reports of a full practice return are unconfirmed, but he appears on track to play in Week 13.",
+    "redraftAdj": 1.0,
     "sleeperId": "13320",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "ATL"
   },
   "13322": {
+   "changed": null,
+   "entry": null,
    "i": null,
    "qb1": null,
    "t": "CHI"
@@ -1021,18 +1110,18 @@
    "t": "LAR"
   },
   "2216": {
-   "changed": "2026-11-30T00:18:55.984482+00:00",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 0.99,
     "name": "Mike Evans",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 4:18 PM PT Nov 29. Earlier: Evans (Achilles tendinitis) is still listed questionable on Sleeper as of Sunday morning Nov 29, with no Saturday downgrade reported, so check inactives before kickoff. He had 6-109-1 on just 23 snaps on Nov 22.",
-    "redraftAdj": 1.0,
+    "note": "Sleeper now lists him questionable (achilles) as of 8:35 AM PT Dec 3. Earlier: Listed questionable (Achilles) on Sleeper after catching 2 of 8 targets for 39 yards on 43 snaps on Nov 29. He has managed Achilles tendinitis since October; his Week 13 practice status is unconfirmed.",
+    "redraftAdj": 0.94,
     "sleeperId": "2216",
-    "status": null,
+    "status": "Questionable",
     "tag": "injury"
    },
-   "i": null,
+   "i": "Questionable",
    "qb1": null,
    "t": "SF"
   },
@@ -1057,13 +1146,6 @@
    "i": null,
    "qb1": null,
    "t": "WAS"
-  },
-  "2505": {
-   "changed": null,
-   "entry": null,
-   "i": null,
-   "qb1": null,
-   "t": "CAR"
   },
   "3163": {
    "changed": "2026-11-12T21:56:55.729955+00:00",
@@ -1108,22 +1190,6 @@
    "i": null,
    "qb1": null,
    "t": "CHI"
-  },
-  "4017": {
-   "changed": "2026-12-02T13:53:54.859629+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 0.95,
-    "name": "Deshaun Watson",
-    "note": "Sleeper now lists him on injured reserve (knee - acl) as of 5:53 AM PT Dec 2.",
-    "redraftAdj": 0.7,
-    "sleeperId": "4017",
-    "status": "IR",
-    "tag": "injury"
-   },
-   "i": "IR",
-   "qb1": false,
-   "t": "CLE"
   },
   "4034": {
    "changed": "2026-11-06T22:52:08.974311+00:00",
@@ -1240,18 +1306,18 @@
    "t": "BAL"
   },
   "5022": {
-   "changed": "2026-12-02T13:53:54.859629+00:00",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.98,
     "name": "Dallas Goedert",
-    "note": "Sleeper now lists him questionable (shoulder) as of 5:53 AM PT Dec 2. Earlier: Goedert (right shoulder) left the Nov 26 Thanksgiving game after 9 snaps and was seen in a sling. He is in jeopardy for Dec 6 at Arizona, and no test results had been reported as of Dec 1.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him doubtful (shoulder) as of 8:35 AM PT Dec 3. Earlier: Goedert (shoulder, in a sling since the Nov 26 game) did not practice Wednesday, Dec 2, and NFL Network reported he will miss Dec 6 at Arizona. He is considered week-to-week, and the Eagles could still move him to IR, which would cost him at least four games.",
+    "redraftAdj": 0.6,
     "sleeperId": "5022",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "Doubtful",
    "qb1": null,
    "t": "PHI"
   },
@@ -1310,23 +1376,23 @@
   },
   "5872": {
    "changed": "2026-11-30T09:53:19.141110+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Deebo Samuel Sr.",
-    "note": "Sleeper now lists him questionable (shoulder) as of 1:53 AM PT Nov 30. Earlier: Brock Purdy (ankle) is out for Sunday's Week 12 game vs. Seattle, so Mac Jones starts. Mike Evans is still questionable (Achilles tendinitis) on Sleeper as of the morning of Nov 29, which could add targets for Samuel but at lower QB quality.",
-    "redraftAdj": 0.95,
-    "sleeperId": "5872",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": null,
    "t": "SF"
   },
   "5892": {
-   "changed": "2026-11-18T11:44:20.156777+00:00",
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.97,
+    "name": "David Montgomery",
+    "note": "Sleeper now lists him questionable (foot) as of 8:35 AM PT Dec 3. Earlier: Montgomery was added to Sleeper's injury report as questionable with a foot injury as of Dec. 3, on top of a renewed committee with Woody Marks (13 carries, 35 yards on Nov. 29); details of the injury are unconfirmed.",
+    "redraftAdj": 0.82,
+    "sleeperId": "5892",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "HOU"
   },
@@ -1337,8 +1403,18 @@
    "t": "WAS"
   },
   "5947": {
-   "changed": "2026-11-28T02:41:35.898291+00:00",
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Jakobi Meyers",
+    "note": "Sleeper now lists him questionable (ankle) as of 8:35 AM PT Dec 3. Earlier: Sleeper added a questionable tag (ankle) as of Dec 3. His Week 13 practice participation is unconfirmed; he went 6-60 on 8 targets in Week 12.",
+    "redraftAdj": 0.95,
+    "sleeperId": "5947",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "JAX"
   },
@@ -1357,24 +1433,23 @@
   },
   "6770": {
    "changed": "2026-11-30T00:18:55.984482+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Joe Burrow",
-    "note": "Sleeper now lists him questionable (ankle) as of 4:18 PM PT Nov 29.",
-    "redraftAdj": 0.98,
-    "sleeperId": "6770",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": true,
    "t": "CIN"
   },
   "6783": {
-   "changed": null,
-   "entry": null,
-   "i": null,
+   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.99,
+    "name": "Jerry Jeudy",
+    "note": "Sleeper now lists him questionable (hip) as of 8:35 AM PT Dec 3. Earlier: He was limited in practice Wednesday, Dec 2, with a hip injury and is questionable for Sunday vs. Cincinnati. Shedeur Sanders starts with Deshaun Watson on IR.",
+    "redraftAdj": 0.93,
+    "sleeperId": "6783",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "CLE"
   },
@@ -1534,18 +1609,18 @@
    "t": "DEN"
   },
   "7527": {
-   "changed": "2026-12-01T16:07:32.344440+00:00",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.95,
+    "dynastyAdj": 1.0,
     "name": "Mac Jones",
-    "note": "Sleeper's depth chart now has him as SF's backup QB as of 8:07 AM PT Dec 1.",
-    "redraftAdj": 0.8,
+    "note": "Sleeper now lists him questionable (ankle) as of 8:35 AM PT Dec 3. Earlier: He went for 225 yards and 2 TD (17.8 half-PPR points) in the Nov. 29 win over Seattle and would start again Week 13 if Brock Purdy (ankle) can't go; Sleeper also lists Jones questionable with an ankle issue (unconfirmed by reports).",
+    "redraftAdj": 0.98,
     "sleeperId": "7527",
-    "status": "",
-    "tag": "role_down"
+    "status": "Questionable",
+    "tag": "injury"
    },
-   "i": null,
+   "i": "Questionable",
    "qb1": false,
    "t": "SF"
   },
@@ -1581,18 +1656,18 @@
    "t": "CIN"
   },
   "7567": {
-   "changed": "2026-12-01T16:07:32.344440+00:00",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.99,
+    "dynastyAdj": 0.97,
     "name": "Kenny Gainwell",
-    "note": "Sleeper now lists him questionable (shoulder) as of 8:07 AM PT Dec 1. Earlier: Gainwell had no carries and 4 catches for 23 yards on Monday night (Nov. 30) at Carolina, and Sleeper now lists him questionable with a shoulder injury as of Dec. 1.",
-    "redraftAdj": 0.88,
+    "note": "Sleeper now lists him on injured reserve (shoulder) as of 8:35 AM PT Dec 3. Earlier: Gainwell (shoulder) was moved to injured reserve per Sleeper as of Dec. 3 after getting no carries and 4 catches for 23 yards on Nov. 30; the IR move was not confirmed in a second source.",
+    "redraftAdj": 0.7,
     "sleeperId": "7567",
-    "status": "Questionable",
+    "status": "IR",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "IR",
    "qb1": null,
    "t": "TB"
   },
@@ -1605,16 +1680,6 @@
   },
   "7571": {
    "changed": "2026-11-30T00:18:55.984482+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Rashod Bateman",
-    "note": "Sleeper now lists him questionable (undisclosed) as of 4:18 PM PT Nov 29.",
-    "redraftAdj": 0.98,
-    "sleeperId": "7571",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": null,
    "t": "BAL"
@@ -1760,18 +1825,18 @@
    "t": "DET"
   },
   "8150": {
-   "changed": "2026-12-01T16:07:32.344440+00:00",
+   "changed": "2026-12-03T16:35:42.876937+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.95,
+    "dynastyAdj": 0.96,
     "name": "Kyren Williams",
-    "note": "Sleeper now lists him questionable (toe) as of 8:07 AM PT Dec 1. Earlier: Sleeper newly lists Williams questionable with a toe injury as of Dec. 1. That's on top of being out-carried 32-12 by Blake Corum on Nov. 25 vs. Green Bay.",
-    "redraftAdj": 0.82,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 8:35 AM PT Dec 3. Earlier: Williams (toe) is off Sleeper's injury report as of Dec. 3 ahead of Thursday's game vs. Kansas City; no Rams practice detail could be confirmed. Blake Corum out-carried him 32-12 on Nov. 25.",
+    "redraftAdj": 1.0,
     "sleeperId": "8150",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "LAR"
   },
@@ -1873,6 +1938,11 @@
    "i": null,
    "qb1": null,
    "t": "CIN"
+  },
+  "9225": {
+   "i": "IR",
+   "qb1": null,
+   "t": "PHI"
   },
   "9226": {
    "changed": null,
