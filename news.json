@@ -41,11 +41,12 @@
     {
       "sleeperId": "6770",
       "name": "Joe Burrow",
-      "note": "He sprained his ankle in the Nov. 29 win over New Orleans, but Zac Taylor said he is in line to face Cleveland in Week 13 while the team manages his practice reps.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:10 AM PT Dec 4. Earlier: He sprained his ankle in the Nov. 29 win over New Orleans, but Zac Taylor said he is in line to face Cleveland in Week 13 while the team manages his practice reps.",
       "tag": "injury",
-      "redraftAdj": 0.95,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "6797",
@@ -407,21 +408,22 @@
     {
       "sleeperId": "12495",
       "name": "Ollie Gordon II",
-      "note": "Sleeper now lists him questionable (ankle) as of 8:35 AM PT Dec 3. Earlier: Gordon is back on Sleeper's injury report as questionable with an ankle injury as of Dec. 3 after 16 carries for 65 yards and 7 catches as Miami's lead back on Nov. 29; practice details are unconfirmed.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:10 AM PT Dec 4.",
       "tag": "injury",
-      "redraftAdj": 0.9,
+      "redraftAdj": 1.0,
       "dynastyAdj": 0.99,
-      "status": "Questionable",
+      "status": null,
       "auto": true
     },
     {
       "sleeperId": "6806",
       "name": "J.K. Dobbins",
-      "note": "Dobbins is back from his one-game team suspension (served Nov. 27) for Week 13, but rookie Jonah Coleman's 23 touches in his place could cut into his role.",
-      "tag": "return",
-      "redraftAdj": 0.98,
-      "dynastyAdj": 0.93,
-      "status": ""
+      "tag": "rumor",
+      "redraftAdj": 1,
+      "dynastyAdj": 1,
+      "status": "",
+      "auto": true,
+      "note": "Sleeper shows he was released by DEN as of 1:10 AM PT Dec 4; check his new role."
     },
     {
       "sleeperId": "13345",
@@ -828,11 +830,11 @@
     {
       "sleeperId": "13320",
       "name": "Zachariah Branch",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 8:35 AM PT Dec 3. Earlier: Sleeper has removed his injury designation as of Dec 3 (he was questionable with a hamstring on Dec 2) after he missed four straight games. Reports of a full practice return are unconfirmed, but he appears on track to play in Week 13.",
+      "note": "Sleeper now lists him questionable (hamstring) as of 1:10 AM PT Dec 4.",
       "tag": "injury",
-      "redraftAdj": 1.0,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": null,
+      "status": "Questionable",
       "auto": true
     },
     {
@@ -1033,11 +1035,12 @@
     {
       "sleeperId": "6819",
       "name": "Michael Pittman Jr.",
-      "note": "Returned from IR (foot) on Nov 27 but played only 18 of 48 snaps (1 catch for 7 yards on 2 targets). He has no injury designation on Sleeper as of Dec 3, so his workload should grow in Week 13.",
-      "tag": "return",
+      "note": "Sleeper now lists him questionable (foot) as of 1:10 AM PT Dec 4. Earlier: Returned from IR (foot) on Nov 27 but played only 18 of 48 snaps (1 catch for 7 yards on 2 targets). He has no injury designation on Sleeper as of Dec 3, so his workload should grow in Week 13.",
+      "tag": "injury",
       "redraftAdj": 0.97,
       "dynastyAdj": 0.99,
-      "status": ""
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "5022",
@@ -1161,14 +1164,14 @@
       "tag": "injury"
     },
     {
-      "auto": true,
-      "dynastyAdj": 1.0,
-      "name": "Ty Simpson",
-      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 5:53 AM PT Dec 2.",
-      "redraftAdj": 0.98,
       "sleeperId": "13275",
-      "status": null,
-      "tag": "injury"
+      "name": "Ty Simpson",
+      "note": "Sleeper now lists him out (coach's decision) as of 1:10 AM PT Dec 4.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
     },
     {
       "auto": true,
@@ -1249,7 +1252,57 @@
       "sleeperId": "9753",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "13286",
+      "name": "Jadarian Price",
+      "note": "Sleeper now lists him questionable (knee) as of 1:10 AM PT Dec 4.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "421",
+      "name": "Matthew Stafford",
+      "note": "Sleeper now lists him questionable (shoulder) as of 1:10 AM PT Dec 4.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "5846",
+      "name": "DK Metcalf",
+      "note": "Sleeper now lists him questionable (groin) as of 1:10 AM PT Dec 4.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "7600",
+      "name": "Pat Freiermuth",
+      "note": "Sleeper now lists him questionable (illness) as of 1:10 AM PT Dec 4.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "8138",
+      "name": "James Cook III",
+      "note": "Sleeper now lists him questionable (illness) as of 1:10 AM PT Dec 4.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "8:35 AM PT Dec 3"
+  "statusChecked": "1:10 AM PT Dec 4"
 }
