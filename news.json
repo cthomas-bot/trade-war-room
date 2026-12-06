@@ -211,11 +211,12 @@
     {
       "sleeperId": "12489",
       "name": "RJ Harvey",
-      "note": "Harvey (knee) is still on IR per Sleeper as of Dec. 5; one injury roundup says he practiced fully and is expected to be activated for the Dec. 6 game vs. Miami, which is unconfirmed.",
-      "tag": "return",
-      "redraftAdj": 1.1,
-      "dynastyAdj": 1.02,
-      "status": "IR"
+      "note": "Sleeper now lists him questionable (knee) as of 4:06 PM PT Dec 5. Earlier: Harvey (knee) is still on IR per Sleeper as of Dec. 5; one injury roundup says he practiced fully and is expected to be activated for the Dec. 6 game vs. Miami, which is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "13345",
@@ -328,11 +329,12 @@
     {
       "sleeperId": "13286",
       "name": "Jadarian Price",
-      "note": "Price (knee) is questionable for Seattle's Week 13 game per Sleeper; details of the injury are unconfirmed.",
+      "note": "Sleeper now lists him out (knee - acl) as of 4:06 PM PT Dec 5. Earlier: Price (knee) is questionable for Seattle's Week 13 game per Sleeper; details of the injury are unconfirmed.",
       "tag": "injury",
-      "redraftAdj": 0.92,
+      "redraftAdj": 0.9,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": "Out",
+      "auto": true
     },
     {
       "sleeperId": "5892",
@@ -481,11 +483,12 @@
     {
       "sleeperId": "13380",
       "name": "Brenen Thompson",
-      "note": "Sleeper lists him out (hamstring) for Week 13 as of Dec 5, so his absence stretches to a sixth straight game.",
+      "note": "Sleeper now lists him on injured reserve (hamstring) as of 4:06 PM PT Dec 5. Earlier: Sleeper lists him out (hamstring) for Week 13 as of Dec 5, so his absence stretches to a sixth straight game.",
       "tag": "injury",
-      "redraftAdj": 0.85,
-      "dynastyAdj": 1.0,
-      "status": "Out"
+      "redraftAdj": 0.7,
+      "dynastyAdj": 0.97,
+      "status": "IR",
+      "auto": true
     },
     {
       "sleeperId": "13296",
@@ -517,11 +520,12 @@
     {
       "sleeperId": "12540",
       "name": "Chimere Dike",
-      "note": "Sleeper lists him out (shoulder) for Sunday vs. Washington as of Dec 5 after he missed practice Wednesday, Dec 2.",
+      "note": "Sleeper now lists him on injured reserve (shoulder) as of 4:06 PM PT Dec 5. Earlier: Sleeper lists him out (shoulder) for Sunday vs. Washington as of Dec 5 after he missed practice Wednesday, Dec 2.",
       "tag": "injury",
-      "redraftAdj": 0.85,
-      "dynastyAdj": 0.99,
-      "status": "Out"
+      "redraftAdj": 0.7,
+      "dynastyAdj": 0.97,
+      "status": "IR",
+      "auto": true
     },
     {
       "sleeperId": "8167",
@@ -598,11 +602,12 @@
     {
       "sleeperId": "11618",
       "name": "Jalen McMillan",
-      "note": "He remains on IR (knee PCL sprain) as of Dec 5, with no activation news.",
+      "note": "Sleeper now lists him questionable (knee - pcl) as of 4:06 PM PT Dec 5. Earlier: He remains on IR (knee PCL sprain) as of Dec 5, with no activation news.",
       "tag": "injury",
-      "redraftAdj": 0.6,
-      "dynastyAdj": 0.98,
-      "status": "IR"
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "7049",
@@ -796,11 +801,12 @@
     {
       "sleeperId": "8121",
       "name": "Romeo Doubs",
-      "note": "Still on IR (shoulder) on Sleeper as of Dec 5. He has been eligible to return since Week 12 but has not been activated.",
+      "note": "Sleeper now lists him questionable (shoulder) as of 4:06 PM PT Dec 5. Earlier: Still on IR (shoulder) on Sleeper as of Dec 5. He has been eligible to return since Week 12 but has not been activated.",
       "tag": "injury",
-      "redraftAdj": 0.95,
-      "dynastyAdj": 0.99,
-      "status": "IR"
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "13276",
@@ -832,11 +838,12 @@
     {
       "sleeperId": "12506",
       "name": "Harold Fannin Jr.",
-      "note": "Fannin (concussion) is officially questionable for Dec 6 vs. Cincinnati after he missed Wednesday's practice and was limited Thursday and Friday. Todd Monken said Friday he expects Fannin to clear the protocol and play; if he does not, Blake Whiteheart is next up.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 4:06 PM PT Dec 5. Earlier: Fannin (concussion) is officially questionable for Dec 6 vs. Cincinnati after he missed Wednesday's practice and was limited Thursday and Friday. Todd Monken said Friday he expects Fannin to clear the protocol and play; if he does not, Blake Whiteheart is next up.",
       "tag": "injury",
-      "redraftAdj": 0.95,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "9480",
@@ -1010,7 +1017,17 @@
       "sleeperId": "9511",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "8110",
+      "name": "Jake Ferguson",
+      "note": "Sleeper now lists him out (knee) as of 4:06 PM PT Dec 5.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
     }
   ],
-  "statusChecked": "10:00 AM PT Dec 5"
+  "statusChecked": "4:06 PM PT Dec 5"
 }

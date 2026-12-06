@@ -196,9 +196,18 @@
    "t": "MIA"
   },
   "11618": {
-   "changed": null,
-   "entry": null,
-   "i": "IR",
+   "changed": "2026-12-06T00:06:55.287046+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Jalen McMillan",
+    "note": "Sleeper now lists him questionable (knee - pcl) as of 4:06 PM PT Dec 5. Earlier: He remains on IR (knee PCL sprain) as of Dec 5, with no activation news.",
+    "redraftAdj": 0.98,
+    "sleeperId": "11618",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "TB"
   },
@@ -396,8 +405,18 @@
    "t": "LAR"
   },
   "12489": {
-   "changed": "2026-10-31T20:46:29.901228+00:00",
-   "i": "IR",
+   "changed": "2026-12-06T00:06:55.287046+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "RJ Harvey",
+    "note": "Sleeper now lists him questionable (knee) as of 4:06 PM PT Dec 5. Earlier: Harvey (knee) is still on IR per Sleeper as of Dec. 5; one injury roundup says he practiced fully and is expected to be activated for the Dec. 6 game vs. Miami, which is unconfirmed.",
+    "redraftAdj": 0.98,
+    "sleeperId": "12489",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "DEN"
   },
@@ -485,18 +504,18 @@
    "t": "GB"
   },
   "12506": {
-   "changed": "2026-12-03T16:35:42.876937+00:00",
+   "changed": "2026-12-06T00:06:55.287046+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Harold Fannin Jr.",
-    "note": "Sleeper now lists him questionable (concussion) as of 8:35 AM PT Dec 3. Earlier: Fannin is in the concussion protocol and did not practice Wednesday, Dec 2. He must clear it before Dec 6 vs. Cincinnati after catching 6 of 7 targets for 52 yards in Week 12.",
-    "redraftAdj": 0.85,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 4:06 PM PT Dec 5. Earlier: Fannin (concussion) is officially questionable for Dec 6 vs. Cincinnati after he missed Wednesday's practice and was limited Thursday and Friday. Todd Monken said Friday he expects Fannin to clear the protocol and play; if he does not, Blake Whiteheart is next up.",
+    "redraftAdj": 1.0,
     "sleeperId": "12506",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "CLE"
   },
@@ -611,18 +630,18 @@
    "t": "CHI"
   },
   "12540": {
-   "changed": "2026-12-04T17:59:35.262632+00:00",
+   "changed": "2026-12-06T00:06:55.287046+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.99,
+    "dynastyAdj": 0.97,
     "name": "Chimere Dike",
-    "note": "Sleeper now lists him out (shoulder) as of 9:59 AM PT Dec 4. Earlier: He missed practice Wednesday, Dec 2, with a shoulder injury and is questionable per Sleeper as of Dec 4. Thursday participation is unconfirmed.",
-    "redraftAdj": 0.85,
+    "note": "Sleeper now lists him on injured reserve (shoulder) as of 4:06 PM PT Dec 5. Earlier: Sleeper lists him out (shoulder) for Sunday vs. Washington as of Dec 5 after he missed practice Wednesday, Dec 2.",
+    "redraftAdj": 0.7,
     "sleeperId": "12540",
-    "status": "Out",
+    "status": "IR",
     "tag": "injury"
    },
-   "i": "Out",
+   "i": "IR",
    "qb1": null,
    "t": "TEN"
   },
@@ -739,18 +758,18 @@
    "t": "NYG"
   },
   "13286": {
-   "changed": "2026-12-04T09:10:27.068189+00:00",
+   "changed": "2026-12-06T00:06:55.287046+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Jadarian Price",
-    "note": "Sleeper now lists him questionable (knee) as of 1:10 AM PT Dec 4.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him out (knee - acl) as of 4:06 PM PT Dec 5. Earlier: Price (knee) is questionable for Seattle's Week 13 game per Sleeper; details of the injury are unconfirmed.",
+    "redraftAdj": 0.9,
     "sleeperId": "13286",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "Out",
    "qb1": null,
    "t": "SEA"
   },
@@ -934,18 +953,18 @@
    "t": "PHI"
   },
   "13380": {
-   "changed": "2026-12-05T00:59:19.672564+00:00",
+   "changed": "2026-12-06T00:06:55.287046+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.97,
     "name": "Brenen Thompson",
-    "note": "Sleeper now lists him out (hamstring) as of 4:59 PM PT Dec 4. Earlier: Sleeper lists him questionable (hamstring) as of Dec 4 after he missed five straight games. His Week 13 practice participation could not be confirmed, so a return is unconfirmed.",
-    "redraftAdj": 0.9,
+    "note": "Sleeper now lists him on injured reserve (hamstring) as of 4:06 PM PT Dec 5. Earlier: Sleeper lists him out (hamstring) for Week 13 as of Dec 5, so his absence stretches to a sixth straight game.",
+    "redraftAdj": 0.7,
     "sleeperId": "13380",
-    "status": "Out",
+    "status": "IR",
     "tag": "injury"
    },
-   "i": "Out",
+   "i": "IR",
    "qb1": null,
    "t": "LAC"
   },
@@ -1247,13 +1266,6 @@
    "i": null,
    "qb1": null,
    "t": "HOU"
-  },
-  "5012": {
-   "changed": null,
-   "entry": null,
-   "i": null,
-   "qb1": null,
-   "t": "BAL"
   },
   "5022": {
    "changed": "2026-12-05T00:59:19.672564+00:00",
@@ -1672,8 +1684,18 @@
    "t": "NE"
   },
   "8110": {
-   "changed": "2026-12-02T13:53:54.859629+00:00",
-   "i": "Questionable",
+   "changed": "2026-12-06T00:06:55.287046+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Jake Ferguson",
+    "note": "Sleeper now lists him out (knee) as of 4:06 PM PT Dec 5.",
+    "redraftAdj": 0.9,
+    "sleeperId": "8110",
+    "status": "Out",
+    "tag": "injury"
+   },
+   "i": "Out",
    "qb1": null,
    "t": "DAL"
   },
@@ -1684,8 +1706,18 @@
    "t": "ATL"
   },
   "8121": {
-   "changed": "2026-10-19T20:44:37.790261+00:00",
-   "i": "IR",
+   "changed": "2026-12-06T00:06:55.287046+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Romeo Doubs",
+    "note": "Sleeper now lists him questionable (shoulder) as of 4:06 PM PT Dec 5. Earlier: Still on IR (shoulder) on Sleeper as of Dec 5. He has been eligible to return since Week 12 but has not been activated.",
+    "redraftAdj": 0.98,
+    "sleeperId": "8121",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "NE"
   },
@@ -1730,6 +1762,11 @@
    "i": null,
    "qb1": null,
    "t": "BUF"
+  },
+  "8135": {
+   "i": null,
+   "qb1": null,
+   "t": "WAS"
   },
   "8136": {
    "changed": "2026-11-24T00:51:54.349472+00:00",
