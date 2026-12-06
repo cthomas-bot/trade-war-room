@@ -1764,6 +1764,8 @@
    "t": "BUF"
   },
   "8135": {
+   "changed": null,
+   "entry": null,
    "i": null,
    "qb1": null,
    "t": "WAS"
@@ -1869,8 +1871,18 @@
    "t": "GB"
   },
   "8183": {
-   "changed": "2026-12-02T13:53:54.859629+00:00",
-   "i": "Questionable",
+   "changed": "2026-12-06T07:36:11.343703+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Brock Purdy",
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 11:36 PM PT Dec 5. Earlier: The 49ers listed him questionable for personal reasons on Friday, Dec. 4, after he did not travel with the team, with reports tying it to the expected birth of his second child; Kyle Shanahan says his ankle is good to go and he could still fly separately for Sunday's game at the Giants.",
+    "redraftAdj": 1.0,
+    "sleeperId": "8183",
+    "status": null,
+    "tag": "injury"
+   },
+   "i": null,
    "qb1": true,
    "t": "SF"
   },
