@@ -14,11 +14,11 @@
     {
       "sleeperId": "11559",
       "name": "Michael Penix Jr.",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 9:10 AM PT Dec 6. Earlier: ESPN's Jeremy Fowler and NFL Network's Ian Rapoport reported he is expected to start Sunday, Dec. 6 vs. Detroit despite missing Friday practice with a back injury; the MRI result was not reported and he remains questionable, with Andy Dalton starting if he cannot go.",
+      "note": "Sleeper now lists him out (shoulder) as of 3:23 PM PT Dec 6.",
       "tag": "injury",
-      "redraftAdj": 1.0,
+      "redraftAdj": 0.9,
       "dynastyAdj": 0.98,
-      "status": null,
+      "status": "Out",
       "auto": true
     },
     {
@@ -206,11 +206,12 @@
     {
       "sleeperId": "12489",
       "name": "RJ Harvey",
-      "note": "The Broncos activated Harvey (knee) from IR on Dec. 5 and he is expected to play vs. Miami on Dec. 6, though he remains listed questionable after three full practices. With J.K. Dobbins released Dec. 2, he should reclaim a major share of the backfield.",
-      "tag": "return",
-      "redraftAdj": 1.2,
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:23 PM PT Dec 6. Earlier: The Broncos activated Harvey (knee) from IR on Dec. 5 and he is expected to play vs. Miami on Dec. 6, though he remains listed questionable after three full practices. With J.K. Dobbins released Dec. 2, he should reclaim a major share of the backfield.",
+      "tag": "injury",
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.05,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "13345",
@@ -596,11 +597,12 @@
     {
       "sleeperId": "7525",
       "name": "DeVonta Smith",
-      "note": "He is questionable (back) for Sunday, Dec 6 vs. Arizona after landing hard on his tailbone late in the Thanksgiving (Nov 26) win at Dallas, when he went 11-200-2 on 14 targets. Reports on the exact injury conflict and his Friday practice status is unconfirmed.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:23 PM PT Dec 6. Earlier: He is questionable (back) for Sunday, Dec 6 vs. Arizona after landing hard on his tailbone late in the Thanksgiving (Nov 26) win at Dallas, when he went 11-200-2 on 14 targets. Reports on the exact injury conflict and his Friday practice status is unconfirmed.",
       "tag": "injury",
-      "redraftAdj": 0.92,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "5872",
@@ -680,11 +682,12 @@
     {
       "sleeperId": "9756",
       "name": "Jordan Addison",
-      "note": "Questionable (thumb) after limited practices all week following thumb surgery. Reports have him trending toward returning Sunday, Dec 6 vs the Panthers (4:25 ET kickoff) after missing three games.",
-      "tag": "return",
-      "redraftAdj": 1.03,
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:23 PM PT Dec 6. Earlier: Questionable (thumb) after limited practices all week following thumb surgery. Reports have him trending toward returning Sunday, Dec 6 vs the Panthers (4:25 ET kickoff) after missing three games.",
+      "tag": "injury",
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "6801",
@@ -699,11 +702,11 @@
     {
       "sleeperId": "12501",
       "name": "Matthew Golden",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 9:10 AM PT Dec 6. Earlier: Questionable (ankle) for Sunday, Dec 6 at New Orleans after being limited in all three practices this week. Matt LaFleur sounded positive about the ankle, so he is leaning toward playing.",
+      "note": "Sleeper now lists him questionable (ankle) as of 3:23 PM PT Dec 6.",
       "tag": "injury",
-      "redraftAdj": 1.0,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": null,
+      "status": "Questionable",
       "auto": true
     },
     {
@@ -784,11 +787,12 @@
     {
       "sleeperId": "8121",
       "name": "Romeo Doubs",
-      "note": "Sleeper moved him from IR to questionable (shoulder) on Dec 5 after his 21-day practice window opened. A formal activation for Sunday is unconfirmed.",
-      "tag": "return",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:23 PM PT Dec 6. Earlier: Sleeper moved him from IR to questionable (shoulder) on Dec 5 after his 21-day practice window opened. A formal activation for Sunday is unconfirmed.",
+      "tag": "injury",
       "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "9487",
@@ -957,14 +961,14 @@
       "tag": "injury"
     },
     {
-      "auto": true,
-      "dynastyAdj": 0.99,
-      "name": "Ollie Gordon II",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:10 AM PT Dec 4.",
-      "redraftAdj": 1.0,
       "sleeperId": "12495",
-      "status": null,
-      "tag": "injury"
+      "name": "Ollie Gordon II",
+      "note": "Sleeper now lists him questionable (ankle) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 0.99,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "auto": true,
@@ -1055,7 +1059,97 @@
       "sleeperId": "9511",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "11560",
+      "name": "Caleb Williams",
+      "note": "Sleeper now lists him questionable (finger) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "11566",
+      "name": "Jayden Daniels",
+      "note": "Sleeper now lists him out (ankle) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "12512",
+      "name": "Quinshon Judkins",
+      "note": "Sleeper now lists him questionable (undisclosed) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "13533",
+      "name": "Barion Brown",
+      "note": "Sleeper now lists him questionable (knee) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "1479",
+      "name": "Keenan Allen",
+      "note": "Sleeper now lists him questionable (undisclosed) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "4037",
+      "name": "Chris Godwin Jr.",
+      "note": "Sleeper now lists him questionable (shoulder) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "8112",
+      "name": "Drake London",
+      "note": "Sleeper now lists him questionable (arm) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "8148",
+      "name": "Jameson Williams",
+      "note": "Sleeper now lists him questionable (arm) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "9221",
+      "name": "Jahmyr Gibbs",
+      "note": "Sleeper now lists him questionable (ankle) as of 3:23 PM PT Dec 6.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "9:10 AM PT Dec 6"
+  "statusChecked": "3:23 PM PT Dec 6"
 }
