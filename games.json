@@ -1,92 +1,106 @@
 {
  "season": "2026",
  "week": 13,
- "updated": "2026-12-06 10:17 AM PT",
+ "updated": "2026-12-06 4:40 PM PT",
  "games": [
+  {
+   "id": "401873106",
+   "kickoff": "2026-12-06T21:25Z",
+   "state": "post",
+   "home": "MIN",
+   "away": "CAR",
+   "homeScore": "30",
+   "awayScore": "17",
+   "venue": "U.S. Bank Stadium",
+   "tv": "CBS",
+   "weather": {
+    "roof": "dome"
+   }
+  },
   {
    "id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "in",
+   "state": "post",
    "home": "ATL",
    "away": "DET",
-   "homeScore": "0",
-   "awayScore": "7",
+   "homeScore": "12",
+   "awayScore": "20",
    "venue": "Mercedes-Benz Stadium",
    "tv": "CBS",
    "weather": {
     "roof": "retract",
-    "temp": 69.6,
+    "temp": 68.9,
     "precip": 7,
     "code": 3,
-    "wind": 14.0,
+    "wind": 12.2,
     "night": false
    }
   },
   {
    "id": "401873100",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "in",
+   "state": "post",
    "home": "CHI",
    "away": "JAX",
-   "homeScore": "0",
-   "awayScore": "0",
+   "homeScore": "27",
+   "awayScore": "9",
    "venue": "Soldier Field",
    "tv": "Fox",
    "weather": {
     "roof": "open",
-    "temp": 49.3,
+    "temp": 48.7,
     "precip": 96,
-    "code": 63,
-    "wind": 7.4,
+    "code": 61,
+    "wind": 9.5,
     "night": false
    }
   },
   {
    "id": "401873097",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "in",
+   "state": "post",
    "home": "CLE",
    "away": "CIN",
-   "homeScore": "7",
-   "awayScore": "7",
+   "homeScore": "27",
+   "awayScore": "10",
    "venue": "Huntington Bank Field",
    "tv": "CBS",
    "weather": {
     "roof": "open",
-    "temp": 60.1,
+    "temp": 58.8,
     "precip": 38,
     "code": 3,
-    "wind": 14.8,
+    "wind": 10.6,
     "night": false
    }
   },
   {
    "id": "401873102",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "in",
+   "state": "post",
    "home": "TEN",
    "away": "WAS",
-   "homeScore": "7",
-   "awayScore": "0",
+   "homeScore": "27",
+   "awayScore": "20",
    "venue": "Nissan Stadium",
    "tv": "CBS",
    "weather": {
     "roof": "open",
-    "temp": 69.8,
+    "temp": 68.5,
     "precip": 74,
     "code": 3,
-    "wind": 6.2,
+    "wind": 5.7,
     "night": false
    }
   },
   {
    "id": "401873099",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "in",
+   "state": "post",
    "home": "NO",
    "away": "GB",
-   "homeScore": "0",
-   "awayScore": "0",
+   "homeScore": "20",
+   "awayScore": "33",
    "venue": "Caesars Superdome",
    "tv": "Fox",
    "weather": {
@@ -96,141 +110,95 @@
   {
    "id": "401873095",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "in",
+   "state": "post",
    "home": "NYG",
    "away": "SF",
-   "homeScore": "3",
-   "awayScore": "0",
+   "homeScore": "23",
+   "awayScore": "33",
    "venue": "MetLife Stadium",
    "tv": "Fox",
    "weather": {
     "roof": "open",
-    "temp": 46.0,
+    "temp": 46.4,
     "precip": 1,
     "code": 3,
-    "wind": 6.3,
+    "wind": 5.2,
     "night": false
    }
   },
   {
    "id": "401873101",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "in",
+   "state": "post",
    "home": "TB",
    "away": "LAC",
-   "homeScore": "3",
-   "awayScore": "0",
+   "homeScore": "20",
+   "awayScore": "12",
    "venue": "Raymond James Stadium",
    "tv": "CBS",
    "weather": {
     "roof": "open",
-    "temp": 79.4,
+    "temp": 81.6,
     "precip": 0,
-    "code": 1,
-    "wind": 8.5,
+    "code": 0,
+    "wind": 9.1,
     "night": false
    }
   },
   {
    "id": "401873103",
    "kickoff": "2026-12-06T21:05Z",
-   "state": "pre",
+   "state": "post",
    "home": "DEN",
    "away": "MIA",
-   "homeScore": "0",
-   "awayScore": "0",
+   "homeScore": "41",
+   "awayScore": "10",
    "venue": "Empower Field at Mile High",
    "tv": "Fox",
-   "details": "DEN -16.5",
-   "total": 36.5,
-   "fav": "DEN",
-   "spread": 16.5,
-   "homeML": null,
-   "awayML": null,
-   "homeImplied": 26.5,
-   "awayImplied": 10.0,
    "weather": {
     "roof": "open",
-    "temp": 35.2,
-    "precip": 1,
+    "temp": 32.4,
+    "precip": 0,
     "code": 3,
-    "wind": 2.2,
+    "wind": 4.1,
     "night": false
    }
   },
   {
    "id": "401873104",
    "kickoff": "2026-12-06T21:05Z",
-   "state": "pre",
+   "state": "post",
    "home": "ARI",
    "away": "PHI",
-   "homeScore": "0",
-   "awayScore": "0",
+   "homeScore": "39",
+   "awayScore": "38",
    "venue": "State Farm Stadium",
    "tv": "Fox",
-   "details": "PHI -3.5",
-   "total": 38.5,
-   "fav": "PHI",
-   "spread": 3.5,
-   "homeML": null,
-   "awayML": null,
-   "homeImplied": 17.5,
-   "awayImplied": 21.0,
    "weather": {
     "roof": "retract",
-    "temp": 63.2,
+    "temp": 63.0,
     "precip": 0,
     "code": 0,
-    "wind": 5.4,
+    "wind": 0.7,
     "night": false
-   }
-  },
-  {
-   "id": "401873106",
-   "kickoff": "2026-12-06T21:25Z",
-   "state": "pre",
-   "home": "MIN",
-   "away": "CAR",
-   "homeScore": "0",
-   "awayScore": "0",
-   "venue": "U.S. Bank Stadium",
-   "tv": "CBS",
-   "details": "MIN -7",
-   "total": 44.5,
-   "fav": "MIN",
-   "spread": 7.0,
-   "homeML": null,
-   "awayML": null,
-   "homeImplied": 25.8,
-   "awayImplied": 18.8,
-   "weather": {
-    "roof": "dome"
    }
   },
   {
    "id": "401873105",
    "kickoff": "2026-12-06T21:25Z",
-   "state": "pre",
+   "state": "post",
    "home": "NE",
    "away": "BUF",
-   "homeScore": "0",
-   "awayScore": "0",
+   "homeScore": "26",
+   "awayScore": "24",
    "venue": "Gillette Stadium",
    "tv": "CBS",
-   "details": "BUF -8.5",
-   "total": 44.5,
-   "fav": "BUF",
-   "spread": 8.5,
-   "homeML": null,
-   "awayML": null,
-   "homeImplied": 18.0,
-   "awayImplied": 26.5,
    "weather": {
     "roof": "open",
-    "temp": 39.5,
+    "temp": 40.5,
     "precip": 0,
     "code": 3,
-    "wind": 5.4,
+    "wind": 5.2,
     "night": false
    }
   },
@@ -254,10 +222,10 @@
    "awayImplied": 19.5,
    "weather": {
     "roof": "open",
-    "temp": 55.9,
-    "precip": 91,
+    "temp": 56.8,
+    "precip": 94,
     "code": 65,
-    "wind": 11.9,
+    "wind": 15.7,
     "night": true
    }
   },
@@ -296,9 +264,9 @@
    "weather": {
     "roof": "open",
     "temp": 47.6,
-    "precip": 19,
+    "precip": 20,
     "code": 3,
-    "wind": 10.3,
+    "wind": 11.2,
     "night": false
    }
   }
@@ -425,15 +393,15 @@
    "opp": "NO"
   },
   "11377": {
-   "half": 0.91,
-   "ppr": 1.09,
-   "std": 0.74,
+   "half": 2.75,
+   "ppr": 3.26,
+   "std": 2.23,
    "opp": "NE"
   },
   "11648": {
-   "half": 13.05,
-   "ppr": 13.05,
-   "std": 13.05,
+   "half": 13.11,
+   "ppr": 13.11,
+   "std": 13.11,
    "opp": "PHI"
   },
   "12482": {
@@ -467,9 +435,9 @@
    "opp": "SF"
   },
   "13297": {
-   "half": 1.97,
-   "ppr": 2.4,
-   "std": 1.53,
+   "half": 1.96,
+   "ppr": 2.39,
+   "std": 1.52,
    "opp": "PHI"
   },
   "13338": {
@@ -485,9 +453,9 @@
    "opp": "GB"
   },
   "13670": {
-   "half": 4.32,
-   "ppr": 5.28,
-   "std": 3.36,
+   "half": 4.3,
+   "ppr": 5.26,
+   "std": 3.35,
    "opp": "PHI"
   },
   "2216": {
@@ -499,7 +467,7 @@
   "2334": {
    "half": 0.68,
    "ppr": 0.83,
-   "std": 0.53,
+   "std": 0.52,
    "opp": "PHI"
   },
   "2449": {
@@ -509,9 +477,9 @@
    "opp": "TEN"
   },
   "2505": {
-   "half": 6.14,
-   "ppr": 7.47,
-   "std": 4.8,
+   "half": 6.17,
+   "ppr": 7.5,
+   "std": 4.83,
    "opp": "MIN"
   },
   "3214": {
@@ -545,9 +513,9 @@
    "opp": "GB"
   },
   "5985": {
-   "half": 1.74,
-   "ppr": 2.14,
-   "std": 1.33,
+   "half": 1.72,
+   "ppr": 2.13,
+   "std": 1.32,
    "opp": "PIT"
   },
   "6451": {
@@ -605,14 +573,14 @@
    "opp": "ATL"
   },
   "8134": {
-   "half": 7.74,
-   "ppr": 9.51,
-   "std": 5.97,
+   "half": 8.45,
+   "ppr": 10.38,
+   "std": 6.52,
    "opp": "NE"
   },
   "8208": {
    "half": 3.26,
-   "ppr": 3.81,
+   "ppr": 3.82,
    "std": 2.7,
    "opp": "MIA"
   },
@@ -623,9 +591,9 @@
    "opp": "TEN"
   },
   "8408": {
-   "half": 10.82,
-   "ppr": 11.38,
-   "std": 10.27,
+   "half": 10.81,
+   "ppr": 11.37,
+   "std": 10.26,
    "opp": "CAR"
   },
   "9484": {
@@ -635,14 +603,14 @@
    "opp": "NO"
   },
   "10231": {
-   "half": 5.1,
-   "ppr": 6.44,
-   "std": 3.76,
+   "half": 5.08,
+   "ppr": 6.42,
+   "std": 3.75,
    "opp": "PHI"
   },
   "11199": {
    "half": 1.19,
-   "ppr": 1.49,
+   "ppr": 1.48,
    "std": 0.89,
    "opp": "PIT"
   },
@@ -665,9 +633,9 @@
    "opp": "JAX"
   },
   "11583": {
-   "half": 4.42,
-   "ppr": 5.03,
-   "std": 3.82,
+   "half": 4.45,
+   "ppr": 5.05,
+   "std": 3.84,
    "opp": "MIN"
   },
   "11635": {
@@ -677,9 +645,9 @@
    "opp": "TB"
   },
   "1166": {
-   "half": 17.11,
-   "ppr": 17.11,
-   "std": 17.11,
+   "half": 17.14,
+   "ppr": 17.14,
+   "std": 17.14,
    "opp": "CAR"
   },
   "12499": {
@@ -719,15 +687,15 @@
    "opp": "WAS"
   },
   "12526": {
-   "half": 10.99,
-   "ppr": 13.41,
-   "std": 8.57,
+   "half": 11.02,
+   "ppr": 13.44,
+   "std": 8.6,
    "opp": "MIN"
   },
   "12765": {
-   "half": 0.54,
-   "ppr": 0.68,
-   "std": 0.4,
+   "half": 0.83,
+   "ppr": 1.05,
+   "std": 0.61,
    "opp": "NE"
   },
   "12969": {
@@ -821,15 +789,15 @@
    "opp": "WAS"
   },
   "5001": {
-   "half": 6.04,
-   "ppr": 7.74,
-   "std": 4.33,
+   "half": 6.0,
+   "ppr": 7.7,
+   "std": 4.31,
    "opp": "PIT"
   },
   "5846": {
-   "half": 6.97,
-   "ppr": 8.35,
-   "std": 5.59,
+   "half": 6.91,
+   "ppr": 8.28,
+   "std": 5.53,
    "opp": "HOU"
   },
   "5850": {
@@ -887,9 +855,9 @@
    "opp": "TEN"
   },
   "7600": {
-   "half": 5.77,
-   "ppr": 7.05,
-   "std": 4.49,
+   "half": 5.71,
+   "ppr": 6.99,
+   "std": 4.43,
    "opp": "HOU"
   },
   "7716": {
@@ -911,9 +879,9 @@
    "opp": "DET"
   },
   "8130": {
-   "half": 12.39,
-   "ppr": 15.64,
-   "std": 9.15,
+   "half": 12.35,
+   "ppr": 15.58,
+   "std": 9.11,
    "opp": "PHI"
   },
   "8144": {
@@ -923,13 +891,13 @@
    "opp": "GB"
   },
   "8147": {
-   "half": 1.48,
+   "half": 1.49,
    "ppr": 1.87,
-   "std": 1.09,
+   "std": 1.1,
    "opp": "MIN"
   },
   "8227": {
-   "half": 0.96,
+   "half": 0.95,
    "ppr": 1.19,
    "std": 0.72,
    "opp": "PHI"
@@ -941,9 +909,9 @@
    "opp": "PHI"
   },
   "9228": {
-   "half": 14.53,
-   "ppr": 14.53,
-   "std": 14.53,
+   "half": 14.63,
+   "ppr": 14.63,
+   "std": 14.63,
    "opp": "MIN"
   },
   "9494": {
@@ -953,9 +921,9 @@
    "opp": "MIA"
   },
   "9756": {
-   "half": 7.04,
-   "ppr": 8.34,
-   "std": 5.73,
+   "half": 7.05,
+   "ppr": 8.35,
+   "std": 5.74,
    "opp": "CAR"
   },
   "10219": {
@@ -977,9 +945,9 @@
    "opp": "GB"
   },
   "11563": {
-   "half": 17.51,
-   "ppr": 17.51,
-   "std": 17.51,
+   "half": 17.54,
+   "ppr": 17.54,
+   "std": 17.54,
    "opp": "MIA"
   },
   "11566": {
@@ -990,7 +958,7 @@
   },
   "11575": {
    "half": 0.96,
-   "ppr": 1.02,
+   "ppr": 1.03,
    "std": 0.9,
    "opp": "NE"
   },
@@ -1013,27 +981,21 @@
    "opp": "MIA"
   },
   "11630": {
-   "half": 1.22,
-   "ppr": 1.43,
-   "std": 1.0,
+   "half": 1.21,
+   "ppr": 1.42,
+   "std": 0.99,
    "opp": "HOU"
   },
-  "11637": {
-   "half": 6.67,
-   "ppr": 8.02,
-   "std": 5.32,
-   "opp": "NE"
-  },
   "11646": {
-   "half": 9.53,
-   "ppr": 11.56,
-   "std": 7.5,
+   "half": 9.57,
+   "ppr": 11.6,
+   "std": 7.54,
    "opp": "MIN"
   },
   "11911": {
-   "half": 0.63,
-   "ppr": 0.78,
-   "std": 0.48,
+   "half": 0.64,
+   "ppr": 0.79,
+   "std": 0.49,
    "opp": "CAR"
   },
   "12469": {
@@ -1127,15 +1089,15 @@
    "opp": "ARI"
   },
   "4983": {
-   "half": 10.95,
-   "ppr": 12.97,
-   "std": 8.93,
+   "half": 11.06,
+   "ppr": 13.1,
+   "std": 9.03,
    "opp": "NE"
   },
   "4984": {
-   "half": 21.43,
-   "ppr": 21.43,
-   "std": 21.43,
+   "half": 21.49,
+   "ppr": 21.49,
+   "std": 21.49,
    "opp": "NE"
   },
   "5045": {
@@ -1145,9 +1107,9 @@
    "opp": "MIA"
   },
   "5892": {
-   "half": 8.21,
-   "ppr": 9.2,
-   "std": 7.22,
+   "half": 8.19,
+   "ppr": 9.17,
+   "std": 7.2,
    "opp": "PIT"
   },
   "5947": {
@@ -1158,7 +1120,7 @@
   },
   "6039": {
    "half": 4.56,
-   "ppr": 5.65,
+   "ppr": 5.66,
    "std": 3.47,
    "opp": "NE"
   },
@@ -1181,9 +1143,9 @@
    "opp": "CHI"
   },
   "7526": {
-   "half": 9.88,
+   "half": 9.89,
    "ppr": 11.73,
-   "std": 8.04,
+   "std": 8.05,
    "opp": "MIA"
   },
   "7595": {
@@ -1207,7 +1169,7 @@
   "8132": {
    "half": 12.12,
    "ppr": 13.47,
-   "std": 10.77,
+   "std": 10.78,
    "opp": "PHI"
   },
   "8135": {
@@ -1235,9 +1197,9 @@
    "opp": "ARI"
   },
   "8228": {
-   "half": 11.95,
-   "ppr": 12.93,
-   "std": 10.98,
+   "half": 11.91,
+   "ppr": 12.88,
+   "std": 10.94,
    "opp": "HOU"
   },
   "9221": {
@@ -1253,9 +1215,9 @@
    "opp": "TB"
   },
   "9758": {
-   "half": 17.16,
-   "ppr": 17.16,
-   "std": 17.16,
+   "half": 17.01,
+   "ppr": 17.01,
+   "std": 17.01,
    "opp": "PIT"
   },
   "10226": {
@@ -1295,14 +1257,14 @@
    "opp": "CHI"
   },
   "11643": {
-   "half": 1.96,
+   "half": 1.97,
    "ppr": 2.28,
    "std": 1.65,
    "opp": "DEN"
   },
   "12474": {
-   "half": 6.33,
-   "ppr": 7.1,
+   "half": 6.32,
+   "ppr": 7.09,
    "std": 5.56,
    "opp": "PIT"
   },
@@ -1313,9 +1275,9 @@
    "opp": "LAC"
   },
   "12489": {
-   "half": 8.75,
-   "ppr": 9.76,
-   "std": 7.74,
+   "half": 8.76,
+   "ppr": 9.77,
+   "std": 7.75,
    "opp": "MIA"
   },
   "12493": {
@@ -1326,7 +1288,7 @@
   },
   "12496": {
    "half": 2.86,
-   "ppr": 3.54,
+   "ppr": 3.55,
    "std": 2.17,
    "opp": "CAR"
   },
@@ -1396,6 +1358,12 @@
    "std": 3.14,
    "opp": "ARI"
   },
+  "13402": {
+   "half": 2.04,
+   "ppr": 2.4,
+   "std": 1.68,
+   "opp": "NE"
+  },
   "13405": {
    "half": 0.58,
    "ppr": 0.61,
@@ -1457,9 +1425,9 @@
    "opp": "LAC"
   },
   "4972": {
-   "half": 11.59,
-   "ppr": 11.59,
-   "std": 11.59,
+   "half": 11.46,
+   "ppr": 11.46,
+   "std": 11.46,
    "opp": "HOU"
   },
   "4993": {
@@ -1481,21 +1449,21 @@
    "opp": "SF"
   },
   "7569": {
-   "half": 12.3,
-   "ppr": 14.54,
-   "std": 10.06,
+   "half": 12.21,
+   "ppr": 14.44,
+   "std": 9.97,
    "opp": "PIT"
   },
   "7594": {
-   "half": 13.88,
-   "ppr": 15.36,
-   "std": 12.4,
+   "half": 13.97,
+   "ppr": 15.45,
+   "std": 12.49,
    "opp": "MIN"
   },
   "7812": {
-   "half": 5.69,
-   "ppr": 6.98,
-   "std": 4.41,
+   "half": 5.67,
+   "ppr": 6.94,
+   "std": 4.39,
    "opp": "PHI"
   },
   "7842": {
@@ -1505,7 +1473,7 @@
    "opp": "NYG"
   },
   "8117": {
-   "half": 1.37,
+   "half": 1.38,
    "ppr": 1.75,
    "std": 1.0,
    "opp": "DEN"
@@ -1529,9 +1497,9 @@
    "opp": "BUF"
   },
   "9502": {
-   "half": 6.16,
-   "ppr": 7.58,
-   "std": 4.73,
+   "half": 6.11,
+   "ppr": 7.53,
+   "std": 4.69,
    "opp": "PIT"
   },
   "9509": {
@@ -1589,8 +1557,8 @@
    "opp": "GB"
   },
   "12473": {
-   "half": 2.76,
-   "ppr": 3.56,
+   "half": 2.77,
+   "ppr": 3.57,
    "std": 1.97,
    "opp": "MIN"
   },
@@ -1601,9 +1569,9 @@
    "opp": "NO"
   },
   "12658": {
-   "half": 0.7,
-   "ppr": 0.88,
-   "std": 0.52,
+   "half": 0.83,
+   "ppr": 1.04,
+   "std": 0.61,
    "opp": "NE"
   },
   "12738": {
@@ -1613,15 +1581,15 @@
    "opp": "SF"
   },
   "13274": {
-   "half": 5.65,
-   "ppr": 7.19,
-   "std": 4.11,
+   "half": 5.6,
+   "ppr": 7.14,
+   "std": 4.07,
    "opp": "HOU"
   },
   "13307": {
    "half": 0.72,
    "ppr": 0.91,
-   "std": 0.53,
+   "std": 0.52,
    "opp": "PIT"
   },
   "13394": {
@@ -1655,15 +1623,15 @@
    "opp": "CLE"
   },
   "4080": {
-   "half": 1.55,
-   "ppr": 1.89,
-   "std": 1.22,
+   "half": 1.54,
+   "ppr": 1.87,
+   "std": 1.21,
    "opp": "PHI"
   },
   "5844": {
-   "half": 8.32,
-   "ppr": 10.52,
-   "std": 6.12,
+   "half": 8.33,
+   "ppr": 10.53,
+   "std": 6.13,
    "opp": "CAR"
   },
   "6130": {
@@ -1679,13 +1647,13 @@
    "opp": "CLE"
   },
   "6819": {
-   "half": 4.94,
-   "ppr": 6.13,
-   "std": 3.76,
+   "half": 4.9,
+   "ppr": 6.08,
+   "std": 3.72,
    "opp": "HOU"
   },
   "6869": {
-   "half": 2.41,
+   "half": 2.42,
    "ppr": 2.95,
    "std": 1.88,
    "opp": "MIA"
@@ -1733,21 +1701,21 @@
    "opp": "CLE"
   },
   "9479": {
-   "half": 3.92,
-   "ppr": 4.79,
-   "std": 3.06,
+   "half": 3.89,
+   "ppr": 4.75,
+   "std": 3.02,
    "opp": "HOU"
   },
   "10218": {
-   "half": 4.07,
-   "ppr": 4.95,
-   "std": 3.19,
+   "half": 4.04,
+   "ppr": 4.92,
+   "std": 3.16,
    "opp": "PIT"
   },
   "10236": {
    "half": 7.87,
-   "ppr": 9.68,
-   "std": 6.05,
+   "ppr": 9.69,
+   "std": 6.06,
    "opp": "NE"
   },
   "11577": {
@@ -1763,27 +1731,27 @@
    "opp": "LAC"
   },
   "11628": {
-   "half": 5.18,
-   "ppr": 6.13,
-   "std": 4.23,
+   "half": 5.14,
+   "ppr": 6.08,
+   "std": 4.19,
    "opp": "PIT"
   },
   "12492": {
    "half": 7.22,
    "ppr": 8.53,
-   "std": 5.91,
+   "std": 5.92,
    "opp": "MIA"
   },
   "12494": {
-   "half": 7.45,
-   "ppr": 7.45,
-   "std": 7.45,
+   "half": 7.46,
+   "ppr": 7.46,
+   "std": 7.46,
    "opp": "DEN"
   },
   "12495": {
-   "half": 8.49,
+   "half": 8.5,
    "ppr": 9.59,
-   "std": 7.4,
+   "std": 7.41,
    "opp": "DEN"
   },
   "12503": {
@@ -1822,15 +1790,9 @@
    "std": 1.06,
    "opp": "CAR"
   },
-  "13075": {
-   "half": 1.42,
-   "ppr": 1.72,
-   "std": 1.12,
-   "opp": "CAR"
-  },
   "13296": {
    "half": 6.57,
-   "ppr": 8.25,
+   "ppr": 8.26,
    "std": 4.88,
    "opp": "DEN"
   },
@@ -1847,9 +1809,9 @@
    "opp": "CHI"
   },
   "13345": {
-   "half": 16.59,
-   "ppr": 17.63,
-   "std": 15.54,
+   "half": 16.61,
+   "ppr": 17.66,
+   "std": 15.57,
    "opp": "MIA"
   },
   "13411": {
@@ -1865,21 +1827,21 @@
    "opp": "DET"
   },
   "4066": {
-   "half": 4.77,
-   "ppr": 5.84,
-   "std": 3.7,
+   "half": 4.78,
+   "ppr": 5.85,
+   "std": 3.71,
    "opp": "MIA"
   },
   "4199": {
-   "half": 10.8,
-   "ppr": 11.9,
-   "std": 9.7,
+   "half": 10.79,
+   "ppr": 11.89,
+   "std": 9.69,
    "opp": "CAR"
   },
   "5906": {
-   "half": 2.64,
-   "ppr": 3.34,
-   "std": 1.94,
+   "half": 2.94,
+   "ppr": 3.71,
+   "std": 2.16,
    "opp": "NE"
   },
   "5967": {
@@ -1889,9 +1851,9 @@
    "opp": "WAS"
   },
   "6794": {
-   "half": 14.15,
-   "ppr": 17.06,
-   "std": 11.23,
+   "half": 14.17,
+   "ppr": 17.09,
+   "std": 11.25,
    "opp": "CAR"
   },
   "6828": {
@@ -1901,9 +1863,9 @@
    "opp": "ARI"
   },
   "7021": {
-   "half": 8.1,
-   "ppr": 8.89,
-   "std": 7.3,
+   "half": 8.06,
+   "ppr": 8.85,
+   "std": 7.27,
    "opp": "HOU"
   },
   "7564": {
@@ -1913,9 +1875,9 @@
    "opp": "CLE"
   },
   "7694": {
-   "half": 3.54,
-   "ppr": 4.5,
-   "std": 2.57,
+   "half": 3.55,
+   "ppr": 4.52,
+   "std": 2.59,
    "opp": "MIN"
   },
   "8111": {
@@ -1925,9 +1887,9 @@
    "opp": "LAC"
   },
   "8138": {
-   "half": 17.89,
-   "ppr": 18.6,
-   "std": 17.18,
+   "half": 17.93,
+   "ppr": 18.63,
+   "std": 17.22,
    "opp": "NE"
   },
   "8148": {
@@ -1956,19 +1918,19 @@
   },
   "11603": {
    "half": 6.68,
-   "ppr": 8.2,
-   "std": 5.15,
+   "ppr": 8.21,
+   "std": 5.16,
    "opp": "DAL"
   },
   "4943": {
-   "half": 19.09,
-   "ppr": 19.09,
-   "std": 19.09,
+   "half": 19.1,
+   "ppr": 19.1,
+   "std": 19.1,
    "opp": "DAL"
   },
   "4189": {
    "half": 1.37,
-   "ppr": 1.67,
+   "ppr": 1.68,
    "std": 1.07,
    "opp": "DAL"
   },
@@ -1979,37 +1941,37 @@
    "opp": "DAL"
   },
   "8676": {
-   "half": 5.54,
+   "half": 5.55,
    "ppr": 6.55,
    "std": 4.54,
    "opp": "DAL"
   },
   "4039": {
    "half": 6.8,
-   "ppr": 8.08,
-   "std": 5.51,
+   "ppr": 8.09,
+   "std": 5.52,
    "opp": "DAL"
   },
   "7588": {
-   "half": 12.94,
-   "ppr": 14.15,
-   "std": 11.73,
+   "half": 12.93,
+   "ppr": 14.14,
+   "std": 11.72,
    "opp": "SEA"
   },
   "8137": {
-   "half": 11.02,
-   "ppr": 13.43,
-   "std": 8.6,
+   "half": 11.03,
+   "ppr": 13.45,
+   "std": 8.61,
    "opp": "SEA"
   },
   "9488": {
-   "half": 23.02,
-   "ppr": 26.66,
-   "std": 19.39,
+   "half": 23.05,
+   "ppr": 26.69,
+   "std": 19.41,
    "opp": "DAL"
   },
   "11435": {
-   "half": 5.58,
+   "half": 5.57,
    "ppr": 5.81,
    "std": 5.34,
    "opp": "DAL"
@@ -2017,7 +1979,7 @@
   "11593": {
    "half": 3.4,
    "ppr": 4.54,
-   "std": 2.26,
+   "std": 2.27,
    "opp": "SEA"
   },
   "8170": {
@@ -2033,26 +1995,26 @@
    "opp": "SEA"
   },
   "9753": {
-   "half": 15.38,
-   "ppr": 16.37,
-   "std": 14.4,
+   "half": 15.37,
+   "ppr": 16.36,
+   "std": 14.38,
    "opp": "DAL"
   },
   "11783": {
-   "half": 6.59,
-   "ppr": 8.25,
+   "half": 6.6,
+   "ppr": 8.26,
    "std": 4.94,
    "opp": "SEA"
   },
   "6786": {
-   "half": 14.26,
-   "ppr": 17.53,
-   "std": 10.99,
+   "half": 14.27,
+   "ppr": 17.54,
+   "std": 11.0,
    "opp": "SEA"
   },
   "10871": {
    "half": 2.83,
-   "ppr": 3.77,
+   "ppr": 3.78,
    "std": 1.89,
    "opp": "SEA"
   },
@@ -2063,9 +2025,9 @@
    "opp": "DAL"
   },
   "3294": {
-   "half": 16.48,
-   "ppr": 16.48,
-   "std": 16.48,
+   "half": 16.49,
+   "ppr": 16.49,
+   "std": 16.49,
    "opp": "SEA"
   }
  }
