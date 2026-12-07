@@ -722,20 +722,22 @@
     {
       "sleeperId": "6819",
       "name": "Michael Pittman Jr.",
-      "note": "Practiced fully Friday, Dec 4 and reported no setbacks with his foot, but is still listed questionable for Sunday night vs the Texans. He played only 18 snaps in his Nov 27 return.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 12:15 AM PT Dec 7. Earlier: Practiced fully Friday, Dec 4 and reported no setbacks with his foot, but is still listed questionable for Sunday night vs the Texans. He played only 18 snaps in his Nov 27 return.",
       "tag": "injury",
-      "redraftAdj": 0.95,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "11628",
       "name": "Marvin Harrison Jr.",
-      "note": "Questionable (hamstring) for Sunday night at Pittsburgh. Reports on his Friday, Dec 4 practice conflict (full participant vs did not practice), so whether he plays is unconfirmed until inactives.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 12:15 AM PT Dec 7. Earlier: Questionable (hamstring) for Sunday night at Pittsburgh. Reports on his Friday, Dec 4 practice conflict (full participant vs did not practice), so whether he plays is unconfirmed until inactives.",
       "tag": "injury",
-      "redraftAdj": 0.9,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "9502",
@@ -869,11 +871,12 @@
     {
       "sleeperId": "7600",
       "name": "Pat Freiermuth",
-      "note": "Freiermuth (illness) is questionable for Sunday night's Dec 6 game vs. Houston after missing Thursday's practice and practicing fully Friday. Reports expect him to play, but his final status is unconfirmed until inactives.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 12:15 AM PT Dec 7. Earlier: Freiermuth (illness) is questionable for Sunday night's Dec 6 game vs. Houston after missing Thursday's practice and practicing fully Friday. Reports expect him to play, but his final status is unconfirmed until inactives.",
       "tag": "injury",
-      "redraftAdj": 0.97,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "7002",
@@ -1149,7 +1152,27 @@
       "dynastyAdj": 1.0,
       "status": "Questionable",
       "auto": true
+    },
+    {
+      "sleeperId": "13289",
+      "name": "Drew Allar",
+      "note": "Sleeper now lists him out (coach's decision) as of 12:15 AM PT Dec 7.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "7021",
+      "name": "Rico Dowdle",
+      "note": "Sleeper now lists him out (concussion) as of 12:15 AM PT Dec 7.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
     }
   ],
-  "statusChecked": "3:23 PM PT Dec 6"
+  "statusChecked": "12:15 AM PT Dec 7"
 }
