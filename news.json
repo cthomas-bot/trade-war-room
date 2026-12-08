@@ -13,11 +13,12 @@
     {
       "sleeperId": "11559",
       "name": "Michael Penix Jr.",
-      "note": "After playing through a back issue, he injured his left (throwing) shoulder on the first drive of the Dec. 6 loss to Detroit and was ruled out; Kevin Stefanski said he gets an MRI and would not guess at a timeline. Andy Dalton (253 yds, 1 TD, 2 INT) would start Week 14 vs. Cleveland if he is out.",
-      "tag": "injury",
-      "redraftAdj": 0.5,
-      "dynastyAdj": 0.96,
-      "status": "Out"
+      "tag": "role_down",
+      "redraftAdj": 0.8,
+      "dynastyAdj": 0.95,
+      "status": "Out",
+      "auto": true,
+      "note": "Sleeper's depth chart now has him as ATL's backup QB as of 11:43 PM PT Dec 7."
     },
     {
       "sleeperId": "11648",
@@ -518,11 +519,12 @@
     {
       "sleeperId": "9756",
       "name": "Jordan Addison",
-      "note": "Returned from thumb surgery on Sunday, Dec 6 vs the Panthers after missing three games, catching 4 of 5 targets for 21 yards. He is off Sleeper's injury report.",
-      "tag": "return",
-      "redraftAdj": 1.02,
+      "note": "Sleeper now lists him questionable (thumb) as of 11:43 PM PT Dec 7. Earlier: Returned from thumb surgery on Sunday, Dec 6 vs the Panthers after missing three games, catching 4 of 5 targets for 21 yards. He is off Sleeper's injury report.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": ""
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "8121",
@@ -985,7 +987,17 @@
       "sleeperId": "9511",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "9501",
+      "name": "DeMario Douglas",
+      "note": "Sleeper now lists him questionable (ankle) as of 11:43 PM PT Dec 7.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "1:57 PM PT Dec 7"
+  "statusChecked": "11:43 PM PT Dec 7"
 }
