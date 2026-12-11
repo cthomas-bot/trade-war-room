@@ -1,734 +1,910 @@
 {
- "updated": "2026-12-10 6:20 AM PT",
- "players": [
-  {
-   "sleeperId": "11566",
-   "name": "Jayden Daniels",
-   "note": "He was limited in Washington's Dec. 9 Wednesday practice (ankle; reports also list left hand/elbow) after a clean MRI, and reports say he is on track to start Week 14 vs. Houston on Dec. 13. Marcus Mariota (240 pass yards in Week 13 relief) starts if he can't go.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "6770",
-   "name": "Joe Burrow",
-   "note": "Sleeper lists him questionable (ankle) for Week 14 after he played through it on Dec. 6 (306 yards, 0 TD, 1 INT; 11.2 half-PPR points). One outlet says he was limited Dec. 9 with ankle and rib injuries; the rib part is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "11564",
-   "name": "Drake Maye",
-   "note": "He remains out for tonight's Dec. 10 game vs. Minnesota with a fractured fibula after not practicing all week; the reported timeline is at least six weeks. Tommy DeVito starts.",
-   "tag": "injury",
-   "redraftAdj": 0.35,
-   "dynastyAdj": 0.97,
-   "status": "Out"
-  },
-  {
-   "sleeperId": "11292",
-   "name": "Tommy DeVito",
-   "note": "He starts tonight (Dec. 10) vs. Minnesota with Drake Maye (fibula) out, coming off 265 yards, 2 TD and 31 rush yards (21.7 half-PPR points) in the Dec. 6 win over Buffalo.",
-   "tag": "role_up",
-   "redraftAdj": 1.2,
-   "dynastyAdj": 1.03,
-   "status": ""
-  },
-  {
-   "sleeperId": "8161",
-   "name": "Malik Willis",
-   "note": "Miami opened his 21-day IR practice window and he was limited in practice on Dec. 9 (core/groin; reportedly no surgery needed). Coach Jeff Hafley says a Week 14 start vs. Chicago depends on how he progresses this week.",
-   "tag": "return",
-   "redraftAdj": 0.65,
-   "dynastyAdj": 1.0,
-   "status": "IR"
-  },
-  {
-   "sleeperId": "12494",
-   "name": "Kyle McCord",
-   "note": "Malik Willis returned to practice on Dec. 9 and could be activated from IR, which puts McCord's starting job at risk as soon as Week 14 vs. Chicago. He had 162 yards and 1 TD (10.8 half-PPR points) on Dec. 6.",
-   "tag": "role_down",
-   "redraftAdj": 0.75,
-   "dynastyAdj": 0.98,
-   "status": ""
-  },
-  {
-   "sleeperId": "829",
-   "name": "Andy Dalton",
-   "note": "He is set to start Week 14 at Cleveland after Atlanta ruled out Michael Penix Jr. (left shoulder) on Dec. 7. In relief on Dec. 6 vs. Detroit he went 23 of 40 for 253 yards, 1 TD and 2 INT (12.4 half-PPR points).",
-   "tag": "role_up",
-   "redraftAdj": 1.15,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "12545",
-   "name": "Tyler Shough",
-   "note": "He did not practice on Dec. 9 with his separated right shoulder (AC joint), per one report, and remains out; Spencer Rattler is expected to start Week 14.",
-   "tag": "injury",
-   "redraftAdj": 0.3,
-   "dynastyAdj": 0.97,
-   "status": "Out"
-  },
-  {
-   "sleeperId": "11562",
-   "name": "Spencer Rattler",
-   "note": "He is expected to keep starting in Week 14 with Tyler Shough (shoulder) not practicing on Dec. 9. His Dec. 6 line was 114 yards, 2 TD, 1 INT and 25 rush yards (14.1 half-PPR points).",
-   "tag": "role_up",
-   "redraftAdj": 1.05,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "1166",
-   "name": "Kirk Cousins",
-   "note": "Minnesota's starter threw for 382 yards and 2 TD (22.7 half-PPR points) in the Dec. 6 win over Carolina, and leads the 9-3 Vikings into tonight's Dec. 10 game at New England.",
-   "tag": "role_up",
-   "redraftAdj": 1.05,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "11648",
-   "name": "Kedon Slovis",
-   "note": "He threw for 309 yards and 3 TD (22.4 half-PPR points) in his Dec. 6 start, and Arizona is on bye in Week 14; Carson Beck (back) has not been cleared, so Slovis should keep the job for now.",
-   "tag": "role_up",
-   "redraftAdj": 1.1,
-   "dynastyAdj": 1.03,
-   "status": ""
-  },
-  {
-   "sleeperId": "13272",
-   "name": "Carson Beck",
-   "note": "He remains out with back spasms, and Arizona's Week 14 bye means Week 15 is the earliest he could return; Kedon Slovis's strong Dec. 6 start could keep him on the bench.",
-   "tag": "injury",
-   "redraftAdj": 0.5,
-   "dynastyAdj": 0.97,
-   "status": "Out"
-  },
-  {
-   "sleeperId": "4881",
-   "name": "Lamar Jackson",
-   "note": "He remains on IR after thumb surgery (reported 6-10 week timeline), and no report of his practice window opening was found as of Dec. 9. Jacoby Brissett should start Week 14.",
-   "tag": "injury",
-   "redraftAdj": 0.2,
-   "dynastyAdj": 0.95,
-   "status": "IR"
-  },
-  {
-   "sleeperId": "3257",
-   "name": "Jacoby Brissett",
-   "note": "He remains Baltimore's starter for Week 14, with Lamar Jackson (thumb) still on IR and no return-to-practice news as of Dec. 9.",
-   "tag": "role_up",
-   "redraftAdj": 1.05,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "12524",
-   "name": "Shedeur Sanders",
-   "note": "He is Cleveland's starter (Deshaun Watson on IR) after 209 pass yards, 2 TD and 75 rush yards (21.9 half-PPR points) on Dec. 6, and gets Atlanta with Andy Dalton under center in Week 14.",
-   "tag": "role_up",
-   "redraftAdj": 1.25,
-   "dynastyAdj": 1.08,
-   "status": ""
-  },
-  {
-   "sleeperId": "11557",
-   "name": "Joe Milton",
-   "note": "He keeps starting for Philadelphia with Jalen Hurts (calf blood clot) on IR for the season; his Dec. 6 line was 155 yards, 2 TD and 2 INT (11.8 half-PPR points).",
-   "tag": "role_up",
-   "redraftAdj": 1.1,
-   "dynastyAdj": 1.03,
-   "status": ""
-  },
-  {
-   "sleeperId": "9221",
-   "name": "Jahmyr Gibbs",
-   "note": "Gibbs (low-ankle sprain from the Dec. 6 game at Atlanta) did not take part in Detroit's Wednesday Dec. 9 walkthrough. Dan Campbell said the ankle is feeling better and he hasn't been ruled out for Sunday vs. Tennessee, so he is day-to-day.",
-   "tag": "injury",
-   "redraftAdj": 0.85,
-   "dynastyAdj": 0.99,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "11729",
-   "name": "Sione Vaki",
-   "note": "Vaki (9-50 rushing on Dec. 6) is the top Week 14 waiver add and projects as Detroit's lead back vs. Tennessee if Jahmyr Gibbs (ankle, DNP Dec. 9) sits.",
-   "tag": "role_up",
-   "redraftAdj": 1.2,
-   "dynastyAdj": 1.02,
-   "status": ""
-  },
-  {
-   "sleeperId": "12512",
-   "name": "Quinshon Judkins",
-   "note": "Judkins is in the concussion protocol and did not practice on Wednesday Dec. 9. Sleeper lists him questionable (concussion) for Week 14 vs. Atlanta, and his return depends on clearing the protocol.",
-   "tag": "injury",
-   "redraftAdj": 0.7,
-   "dynastyAdj": 0.99,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "12469",
-   "name": "Dylan Sampson",
-   "note": "Sampson (4-25 rushing with a TD on Dec. 6) would lead Cleveland's backfield vs. Atlanta in Week 14 if Quinshon Judkins (concussion protocol, DNP Dec. 9) can't clear.",
-   "tag": "role_up",
-   "redraftAdj": 1.2,
-   "dynastyAdj": 1.02,
-   "status": ""
-  },
-  {
-   "sleeperId": "12481",
-   "name": "Cam Skattebo",
-   "note": "Skattebo (calf) did not practice on Wednesday Dec. 9 and hasn't practiced since Nov. 27, so his Week 14 return at Seattle looks doubtful. Devin Singletary led the Giants' backfield in his absence.",
-   "tag": "injury",
-   "redraftAdj": 0.75,
-   "dynastyAdj": 0.99,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "11435",
-   "name": "Emanuel Wilson",
-   "note": "Wilson (shoulder) did not practice on Wednesday Dec. 9, and Seattle signed Joe Mixon to its practice squad on Dec. 8, which may signal concern about Wilson's availability for Week 14 vs. the Giants.",
-   "tag": "injury",
-   "redraftAdj": 0.8,
-   "dynastyAdj": 0.98,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "9753",
-   "name": "Zach Charbonnet",
-   "note": "Charbonnet (23-111-2 rushing on Dec. 7) remains Seattle's workhorse with Jadarian Price on IR (ACL) and backup Emanuel Wilson missing practice on Dec. 9 with a shoulder injury. Joe Mixon joined the practice squad on Dec. 8 as depth.",
-   "tag": "role_up",
-   "redraftAdj": 1.15,
-   "dynastyAdj": 1.05,
-   "status": ""
-  },
-  {
-   "sleeperId": "6790",
-   "name": "D'Andre Swift",
-   "note": "Swift was a new addition to Chicago's report on Dec. 9 and was listed as limited (knee) on the walkthrough estimate. Reports expect him to play at Miami in Week 14, but his workload has already dropped since Kyle Monangai returned.",
-   "tag": "injury",
-   "redraftAdj": 0.93,
-   "dynastyAdj": 0.99,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "5850",
-   "name": "Josh Jacobs",
-   "note": "Jacobs was limited in practice on Wednesday Dec. 9 with finger (fracture, post-surgery) and ankle injuries, the ankle apparently picked up in Week 13. He is still expected to play in Week 14.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "7021",
-   "name": "Rico Dowdle",
-   "note": "Dowdle remains in the concussion protocol after leaving the Dec. 6 game vs. Houston in the first quarter. Coach Mike McCarthy said he 'looks good,' and Pittsburgh doesn't play until Monday Dec. 14 at Jacksonville, which gives him extra time to clear.",
-   "tag": "injury",
-   "redraftAdj": 0.85,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "8228",
-   "name": "Jaylen Warren",
-   "note": "Warren (18-63 rushing, 3-24 receiving on Dec. 6) is in line to lead Pittsburgh's backfield on Monday Dec. 14 at Jacksonville if Rico Dowdle (concussion protocol) isn't cleared.",
-   "tag": "role_up",
-   "redraftAdj": 1.1,
-   "dynastyAdj": 1.02,
-   "status": ""
-  },
-  {
-   "sleeperId": "12490",
-   "name": "Bhayshul Tuten",
-   "note": "Coach Liam Coen said Tuten (ankle/foot) 'won't do a ton' in practice this week after he missed all of Week 13. FantasyPros' model gives him about a 22% chance to play Monday Dec. 14 vs. Pittsburgh.",
-   "tag": "injury",
-   "redraftAdj": 0.75,
-   "dynastyAdj": 0.99,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "2359",
-   "name": "Ameer Abdullah",
-   "note": "Abdullah (12-51 rushing, 2-18 receiving on Dec. 6) led Jacksonville's backfield and should do so again Monday Dec. 14 vs. Pittsburgh if Bhayshul Tuten (ankle/foot) sits again.",
-   "tag": "role_up",
-   "redraftAdj": 1.1,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "8150",
-   "name": "Kyren Williams",
-   "note": "McVay says Williams' turf toe has 'limited the overall workload' (4 carries on Dec. 3), and Sleeper still lists him questionable for Week 14 at San Francisco. No Week 14 practice designation was found.",
-   "tag": "role_down",
-   "redraftAdj": 0.75,
-   "dynastyAdj": 0.9,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "11586",
-   "name": "Blake Corum",
-   "note": "Corum (19-107 on Dec. 3) is expected to keep the larger share of the Rams' backfield in Week 14 at San Francisco while Kyren Williams' turf toe limits his workload.",
-   "tag": "role_up",
-   "redraftAdj": 1.2,
-   "dynastyAdj": 1.08,
-   "status": ""
-  },
-  {
-   "sleeperId": "12474",
-   "name": "Woody Marks",
-   "note": "With David Montgomery moved to injured reserve (foot) as of Dec. 9 per Sleeper, Marks (10-45 rushing, 2-14 receiving in Week 13) becomes Houston's clear lead back.",
-   "tag": "role_up",
-   "redraftAdj": 1.2,
-   "dynastyAdj": 1.05,
-   "status": ""
-  },
-  {
-   "sleeperId": "5892",
-   "name": "David Montgomery",
-   "note": "Sleeper lists Montgomery on injured reserve (foot) as of Dec. 9, so he misses at least Week 14. He had 7-10 rushing and 4-29 receiving in Week 13.",
-   "tag": "injury",
-   "redraftAdj": 0.6,
-   "dynastyAdj": 0.96,
-   "status": "IR"
-  },
-  {
-   "sleeperId": "4035",
-   "name": "Alvin Kamara",
-   "note": "Kamara had just 2 touches (1 carry for -3 yards, 1-8 receiving) on Dec. 6, his second straight game with one or two touches, while Travis Etienne (17-118) and Audric Estime (19-106) split the work.",
-   "tag": "role_down",
-   "redraftAdj": 0.65,
-   "dynastyAdj": 0.9,
-   "status": ""
-  },
-  {
-   "sleeperId": "11579",
-   "name": "Audric Estime",
-   "note": "Estime led New Orleans' backs with 19 carries for 106 yards on Dec. 6 and is a cited Week 14 waiver pickup in a committee with Travis Etienne.",
-   "tag": "role_up",
-   "redraftAdj": 1.15,
-   "dynastyAdj": 1.03,
-   "status": ""
-  },
-  {
-   "sleeperId": "7588",
-   "name": "Javonte Williams",
-   "note": "Sleeper lists Williams questionable (ankle) after a 14-32 rushing day in Week 13. The Cowboys are on bye in Week 14, which gives him extra time to heal.",
-   "tag": "injury",
-   "redraftAdj": 0.85,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "13286",
-   "name": "Jadarian Price",
-   "note": "Price is on injured reserve with a torn ACL (Sleeper, as of Dec. 9), which ends his season and clouds his 2027 timeline.",
-   "tag": "injury",
-   "redraftAdj": 0.5,
-   "dynastyAdj": 0.93,
-   "status": "IR"
-  },
-  {
-   "sleeperId": "4037",
-   "name": "Chris Godwin Jr.",
-   "note": "Sleeper has him back on the injury report as questionable (shoulder) as of Dec 10, after he had briefly come off it on Dec 9. He had 4-34 on 5 targets in Week 13; his Wednesday practice status and any team diagnosis are unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "5872",
-   "name": "Deebo Samuel Sr.",
-   "note": "Sleeper still lists him questionable (shoulder soreness) as of Dec 10 after he missed Week 13. A Week 14 practice report from Wednesday, Dec 9 could not be confirmed, so his availability for Sunday is uncertain.",
-   "tag": "injury",
-   "redraftAdj": 0.9,
-   "dynastyAdj": 0.99,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "13533",
-   "name": "Barion Brown",
-   "note": "Sleeper lists him doubtful (knee) as of Dec 10 after he played in Week 13 without recording a stat. Details of the knee injury are unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.8,
-   "dynastyAdj": 0.97,
-   "status": "Doubtful"
-  },
-  {
-   "sleeperId": "7525",
-   "name": "DeVonta Smith",
-   "note": "Sleeper added a questionable tag (lower back) as of 1:40 AM PT Dec 10, after he went 4-60 on 8 targets in Week 13. His Wednesday, Dec 9 practice participation is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.93,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "8167",
-   "name": "Christian Watson",
-   "note": "Sleeper added a questionable tag (ribs) as of 1:40 AM PT Dec 10, after he went 4-103 on 7 targets in Week 13. The severity and his Wednesday practice status are unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.93,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "13346",
-   "name": "Denzel Boston",
-   "note": "Sleeper lists him questionable (quadriceps) as of Dec 10. He had a 1-19 line on 1 target in Week 13, so his role was already small.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "6786",
-   "name": "CeeDee Lamb",
-   "note": "Sleeper still lists him questionable (ankle) as of Dec 10 after he went 5-99 on 9 targets in the Dec 7 game. Dallas is on bye in Week 14, so he has extra time to heal before Week 15.",
-   "tag": "injury",
-   "redraftAdj": 0.98,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "6803",
-   "name": "Brandon Aiyuk",
-   "note": "He was still on Washington's practice squad as of Dec 10; ESPN reported the Commanders are targeting the Dec 13 game vs. Houston for his debut, but an elevation or promotion is not yet confirmed. With Terry McLaurin on IR and Antonio Williams out, targets are open once he is active.",
-   "tag": "role_up",
-   "redraftAdj": 1.1,
-   "dynastyAdj": 1.03,
-   "status": ""
-  },
-  {
-   "sleeperId": "13301",
-   "name": "Antonio Williams",
-   "note": "He remains out per Sleeper as of Dec 10 after meniscus surgery on his knee. Reports say he will miss extended time.",
-   "tag": "injury",
-   "redraftAdj": 0.6,
-   "dynastyAdj": 0.95,
-   "status": "Out"
-  },
-  {
-   "sleeperId": "13279",
-   "name": "Carnell Tate",
-   "note": "He went 6-187 on 9 targets in Week 13, per the Sleeper box score. With Chimere Dike still on IR as of Dec 10, he is Tennessee's lead receiver for Week 14.",
-   "tag": "role_up",
-   "redraftAdj": 1.15,
-   "dynastyAdj": 1.1,
-   "status": ""
-  },
-  {
-   "sleeperId": "12540",
-   "name": "Chimere Dike",
-   "note": "He remains on injured reserve (shoulder) per Sleeper as of Dec 10 after being placed there Dec 5, so he is out for at least Week 14.",
-   "tag": "injury",
-   "redraftAdj": 0.7,
-   "dynastyAdj": 0.97,
-   "status": "IR"
-  },
-  {
-   "sleeperId": "13670",
-   "name": "Harrison Wallace III",
-   "note": "He caught all 10 of his targets for 114 yards in Week 13, per the Sleeper box score. Arizona is on bye in Week 14, so the bigger role matters from Week 15 on.",
-   "tag": "role_up",
-   "redraftAdj": 1.05,
-   "dynastyAdj": 1.03,
-   "status": ""
-  },
-  {
-   "sleeperId": "7049",
-   "name": "Jauan Jennings",
-   "note": "Sleeper lists him as a free agent with no team as of Dec 10, though he signed a one-year deal with Minnesota in May 2026; the timing and details of his release are unconfirmed. He recorded no Week 13 stats and has no team for Week 14.",
-   "tag": "role_down",
-   "redraftAdj": 0.6,
-   "dynastyAdj": 0.9,
-   "status": ""
-  },
-  {
-   "sleeperId": "12501",
-   "name": "Matthew Golden",
-   "note": "Sleeper again lists him questionable (ankle) as of Dec 10, after he played through the ankle on Dec 6 (6 catches, 136 yards, 1 TD on 9 targets) at New Orleans. His Wednesday (Dec 9) practice participation is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.97,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "13298",
-   "name": "KC Concepcion Jr.",
-   "note": "Sleeper lists him questionable (hamstring) as of Dec 10, the same hamstring that limited him all of Week 13 practice before he played Dec 6 (3 catches, 84 yards, 1 TD). His Wednesday (Dec 9) practice status is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "6783",
-   "name": "Jerry Jeudy",
-   "note": "Sleeper lists him questionable (hip) as of Dec 10; he was limited all of Week 13 practice with the hip and played only 34 of 57 snaps on Dec 6 (2 catches, 12 yards, 1 TD). His Wednesday (Dec 9) practice status is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 0.99,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "11632",
-   "name": "Malik Nabers",
-   "note": "Sleeper lists him questionable (heel) as of Dec 10; he did not practice at all in Week 13 with the heel, then caught 2 of 6 targets for 27 yards on Dec 6. His Week 14 practice participation is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "13320",
-   "name": "Zachariah Branch",
-   "note": "Sleeper lists him questionable (hamstring) as of Dec 10 after a quiet Dec 6 (2 catches, 14 yards on 5 targets). Wednesday (Dec 9) practice participation is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "2216",
-   "name": "Mike Evans",
-   "note": "Sleeper still lists him questionable (Achilles tendinitis) as of Dec 10; he played Dec 6 (4 catches, 54 yards on 6 targets, 45 of 68 snaps). His Week 14 practice status is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.97,
-   "dynastyAdj": 0.98,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "12509",
-   "name": "Tre' Harris",
-   "note": "Sleeper lists him questionable (back) as of Dec 10, after he managed just 2 catches for 9 yards on 3 targets on Dec 6. His Wednesday (Dec 9) practice status is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.94,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "9502",
-   "name": "Tank Dell",
-   "note": "Sleeper lists him questionable (shoulder) as of Dec 10, after he played only 24 of 64 snaps on Dec 6 (4 catches, 25 yards). His Week 14 practice status is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.93,
-   "dynastyAdj": 0.99,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "6801",
-   "name": "Tee Higgins",
-   "note": "He remains questionable (hamstring) on Sleeper as of Dec 10 after missing two straight games, most recently Dec 6. Wednesday (Dec 9) practice participation and Zac Taylor's Week 14 outlook are unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "9487",
-   "name": "Parker Washington",
-   "note": "He remains questionable (shoulder, AC joint) on Sleeper as of Dec 10 after missing two games. A return for Jacksonville's Week 14 game vs. Pittsburgh is unconfirmed; his Wednesday (Dec 9) practice status was not found.",
-   "tag": "injury",
-   "redraftAdj": 0.97,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "13394",
-   "name": "Josh Cameron",
-   "note": "He caught just 2 of 6 targets for 15 yards on Dec 6 while starting for the injured Parker Washington. Washington's questionable tag (shoulder) threatens Cameron's Week 14 role.",
-   "tag": "role_down",
-   "redraftAdj": 0.93,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "9756",
-   "name": "Jordan Addison",
-   "note": "He has no injury designation on Sleeper as of Dec 10 for tonight's game at New England, after Minnesota's Monday (Dec 7) estimated report had him limited (thumb). He had 4 catches, 21 yards on 31 snaps in his Dec 6 return from thumb surgery.",
-   "tag": "return",
-   "redraftAdj": 1.0,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "8121",
-   "name": "Romeo Doubs",
-   "note": "He played only 17 of 64 snaps (1 catch, 29 yards on 2 targets) in his Dec 6 return from IR (shoulder) and has no Sleeper designation for tonight vs. Minnesota. His snap count tonight is the thing to watch.",
-   "tag": "return",
-   "redraftAdj": 0.97,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "6819",
-   "name": "Michael Pittman Jr.",
-   "note": "He played just 16 of 61 snaps on Dec 6 (2 catches, 29 yards), his second straight limited workload since returning from a foot injury. He is off Sleeper's injury report, but his role is reduced for now.",
-   "tag": "role_down",
-   "redraftAdj": 0.88,
-   "dynastyAdj": 0.97,
-   "status": ""
-  },
-  {
-   "sleeperId": "11637",
-   "name": "Keon Coleman",
-   "note": "He was a healthy inactive for Buffalo's Dec 6 game vs. New England, a coach's decision per CBS Sports. He stays off the fantasy radar until he is active again.",
-   "tag": "role_down",
-   "redraftAdj": 0.6,
-   "dynastyAdj": 0.9,
-   "status": ""
-  },
-  {
-   "sleeperId": "12492",
-   "name": "Pat Bryant",
-   "note": "He caught all 8 targets for 115 yards and 2 TDs on Dec 6, but on only 46 of 75 snaps. He is a top Week 14 waiver add, though a permanent snap-share increase is unconfirmed.",
-   "tag": "role_up",
-   "redraftAdj": 1.12,
-   "dynastyAdj": 1.05,
-   "status": ""
-  },
-  {
-   "sleeperId": "10218",
-   "name": "Xavier Hutchinson",
-   "note": "He drew 7 targets (4 catches, 83 yards) on 51 of 64 snaps on Dec 6, matching Nico Collins' targets. With Tank Dell now questionable (shoulder), he is a Week 14 waiver riser.",
-   "tag": "role_up",
-   "redraftAdj": 1.06,
-   "dynastyAdj": 1.02,
-   "status": ""
-  },
-  {
-   "sleeperId": "13285",
-   "name": "Malachi Fields",
-   "note": "With Malik Nabers back on Dec 6, he caught just 2 of 7 targets for 24 yards. His Week 12 spike looks tied to Nabers' absence, though Nabers' new heel designation keeps him relevant.",
-   "tag": "role_down",
-   "redraftAdj": 0.93,
-   "dynastyAdj": 0.99,
-   "status": ""
-  },
-  {
-   "sleeperId": "9493",
-   "name": "Puka Nacua",
-   "note": "He remains on IR after Nov 17 surgery for an MCL tear (plus partial PCL tear and turf toe). A reported 4-5 month recovery likely ends his 2026 season.",
-   "tag": "injury",
-   "redraftAdj": 0.05,
-   "dynastyAdj": 0.95,
-   "status": "IR"
-  },
-  {
-   "sleeperId": "11604",
-   "name": "Brock Bowers",
-   "note": "Bowers (ankle) is Questionable on Sleeper. One Dec 9 roundup says he was limited in Wednesday's practice after spending the Week 13 bye rehabbing in Las Vegas (unconfirmed). He is trending toward playing vs. the Chargers in Week 14.",
-   "tag": "injury",
-   "redraftAdj": 0.97,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "9482",
-   "name": "Michael Mayer",
-   "note": "Bowers (ankle) is Questionable and reportedly practiced on a limited basis Dec 9 (unconfirmed), so Mayer likely goes back to a minor role in Week 14.",
-   "tag": "role_down",
-   "redraftAdj": 0.92,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "5022",
-   "name": "Dallas Goedert",
-   "note": "Goedert (right shoulder, hurt Thanksgiving) did not practice Wednesday, Dec 9, and is called week-to-week. He looks likely to miss a second straight game in Week 14 vs. the Colts, though Sleeper lists him Questionable.",
-   "tag": "injury",
-   "redraftAdj": 0.85,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "13349",
-   "name": "Eli Stowers",
-   "note": "Goedert did not practice Wednesday, Dec 9, so Stowers should stay in a committee with Zach Ertz in Week 14 vs. the Colts. He caught 3 of 4 targets for 17 yards in Week 13, so his ceiling is low.",
-   "tag": "role_up",
-   "redraftAdj": 1.03,
-   "dynastyAdj": 1.01,
-   "status": ""
-  },
-  {
-   "sleeperId": "12517",
-   "name": "Colston Loveland",
-   "note": "Loveland (MCL sprain, Nov 26) did not practice Wednesday, Dec 9, and is listed Out for Week 14 at Miami. A Week 15 return is unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.65,
-   "dynastyAdj": 0.98,
-   "status": "Out"
-  },
-  {
-   "sleeperId": "7553",
-   "name": "Kyle Pitts Sr.",
-   "note": "Pitts (foot) was reportedly limited in practice Wednesday, Dec 9, and Sleeper lists him Questionable for Week 14 vs. Cleveland. With Andy Dalton expected to start for the injured Michael Penix Jr., his outlook drops further.",
-   "tag": "injury",
-   "redraftAdj": 0.9,
-   "dynastyAdj": 0.99,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "2505",
-   "name": "Darren Waller",
-   "note": "Waller (knee) did not practice Wednesday, Dec 9, per one report (unconfirmed), and Sleeper lists him Questionable for Week 14 vs. New Orleans. He also missed early Week 13 practices but played, catching 3 of 3 targets for 31 yards and a TD.",
-   "tag": "injury",
-   "redraftAdj": 0.92,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "12506",
-   "name": "Harold Fannin Jr.",
-   "note": "Fannin (groin) did not practice Wednesday, Dec 9, and is Questionable for Week 14 at Atlanta. He had 9 targets (5-61) in Week 13, but the new groin injury puts his availability in doubt.",
-   "tag": "injury",
-   "redraftAdj": 0.85,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "9480",
-   "name": "Brenton Strange",
-   "note": "Strange suffered a concussion on Nov 29 vs. Tennessee and missed Week 13 vs. Chicago. Sleeper lists him Questionable, but his Week 14 practice status vs. Pittsburgh and his clearance from the protocol are unconfirmed.",
-   "tag": "injury",
-   "redraftAdj": 0.85,
-   "dynastyAdj": 1.0,
-   "status": "Questionable"
-  },
-  {
-   "sleeperId": "3214",
-   "name": "Hunter Henry",
-   "note": "QB Drake Maye (fractured fibula) did not practice on the Patriots' Dec 7 report ahead of tonight's (Dec 10) game vs. Minnesota, and an earlier report called a return this week highly unlikely. With a likely backup QB, Henry's outlook drops after a 2-33-1 Week 13.",
-   "tag": "role_down",
-   "redraftAdj": 0.9,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "13421",
-   "name": "Eli Raridon",
-   "note": "Raridon caught 2 of 3 targets for 61 yards and a TD in Week 13, but QB Drake Maye (fibula) did not practice Dec 7 and looks unlikely to play tonight (Dec 10) vs. Minnesota (final status unconfirmed).",
-   "tag": "role_down",
-   "redraftAdj": 0.95,
-   "dynastyAdj": 1.0,
-   "status": ""
-  },
-  {
-   "sleeperId": "12487",
-   "name": "Terrance Ferguson",
-   "note": "Ferguson remains on IR after season-ending ankle surgery (per Sean McVay, around Nov 23). Drop him in redraft.",
-   "tag": "injury",
-   "redraftAdj": 0.1,
-   "dynastyAdj": 0.97,
-   "status": "IR"
-  }
- ]
+  "updated": "2026-12-10 6:20 AM PT",
+  "players": [
+    {
+      "sleeperId": "11566",
+      "name": "Jayden Daniels",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 7:30 PM PT Dec 10. Earlier: He was limited in Washington's Dec. 9 Wednesday practice (ankle; reports also list left hand/elbow) after a clean MRI, and reports say he is on track to start Week 14 vs. Houston on Dec. 13. Marcus Mariota (240 pass yards in Week 13 relief) starts if he can't go.",
+      "tag": "injury",
+      "redraftAdj": 1.0,
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
+    },
+    {
+      "sleeperId": "6770",
+      "name": "Joe Burrow",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 7:30 PM PT Dec 10. Earlier: Sleeper lists him questionable (ankle) for Week 14 after he played through it on Dec. 6 (306 yards, 0 TD, 1 INT; 11.2 half-PPR points). One outlet says he was limited Dec. 9 with ankle and rib injuries; the rib part is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 1.0,
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
+    },
+    {
+      "sleeperId": "11564",
+      "name": "Drake Maye",
+      "note": "He remains out for tonight's Dec. 10 game vs. Minnesota with a fractured fibula after not practicing all week; the reported timeline is at least six weeks. Tommy DeVito starts.",
+      "tag": "injury",
+      "redraftAdj": 0.35,
+      "dynastyAdj": 0.97,
+      "status": "Out"
+    },
+    {
+      "sleeperId": "11292",
+      "name": "Tommy DeVito",
+      "note": "He starts tonight (Dec. 10) vs. Minnesota with Drake Maye (fibula) out, coming off 265 yards, 2 TD and 31 rush yards (21.7 half-PPR points) in the Dec. 6 win over Buffalo.",
+      "tag": "role_up",
+      "redraftAdj": 1.2,
+      "dynastyAdj": 1.03,
+      "status": ""
+    },
+    {
+      "sleeperId": "8161",
+      "name": "Malik Willis",
+      "note": "Miami opened his 21-day IR practice window and he was limited in practice on Dec. 9 (core/groin; reportedly no surgery needed). Coach Jeff Hafley says a Week 14 start vs. Chicago depends on how he progresses this week.",
+      "tag": "return",
+      "redraftAdj": 0.65,
+      "dynastyAdj": 1.0,
+      "status": "IR"
+    },
+    {
+      "sleeperId": "12494",
+      "name": "Kyle McCord",
+      "note": "Malik Willis returned to practice on Dec. 9 and could be activated from IR, which puts McCord's starting job at risk as soon as Week 14 vs. Chicago. He had 162 yards and 1 TD (10.8 half-PPR points) on Dec. 6.",
+      "tag": "role_down",
+      "redraftAdj": 0.75,
+      "dynastyAdj": 0.98,
+      "status": ""
+    },
+    {
+      "sleeperId": "829",
+      "name": "Andy Dalton",
+      "note": "He is set to start Week 14 at Cleveland after Atlanta ruled out Michael Penix Jr. (left shoulder) on Dec. 7. In relief on Dec. 6 vs. Detroit he went 23 of 40 for 253 yards, 1 TD and 2 INT (12.4 half-PPR points).",
+      "tag": "role_up",
+      "redraftAdj": 1.15,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "12545",
+      "name": "Tyler Shough",
+      "note": "He did not practice on Dec. 9 with his separated right shoulder (AC joint), per one report, and remains out; Spencer Rattler is expected to start Week 14.",
+      "tag": "injury",
+      "redraftAdj": 0.3,
+      "dynastyAdj": 0.97,
+      "status": "Out"
+    },
+    {
+      "sleeperId": "11562",
+      "name": "Spencer Rattler",
+      "note": "He is expected to keep starting in Week 14 with Tyler Shough (shoulder) not practicing on Dec. 9. His Dec. 6 line was 114 yards, 2 TD, 1 INT and 25 rush yards (14.1 half-PPR points).",
+      "tag": "role_up",
+      "redraftAdj": 1.05,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "1166",
+      "name": "Kirk Cousins",
+      "note": "Minnesota's starter threw for 382 yards and 2 TD (22.7 half-PPR points) in the Dec. 6 win over Carolina, and leads the 9-3 Vikings into tonight's Dec. 10 game at New England.",
+      "tag": "role_up",
+      "redraftAdj": 1.05,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "11648",
+      "name": "Kedon Slovis",
+      "note": "He threw for 309 yards and 3 TD (22.4 half-PPR points) in his Dec. 6 start, and Arizona is on bye in Week 14; Carson Beck (back) has not been cleared, so Slovis should keep the job for now.",
+      "tag": "role_up",
+      "redraftAdj": 1.1,
+      "dynastyAdj": 1.03,
+      "status": ""
+    },
+    {
+      "sleeperId": "13272",
+      "name": "Carson Beck",
+      "note": "He remains out with back spasms, and Arizona's Week 14 bye means Week 15 is the earliest he could return; Kedon Slovis's strong Dec. 6 start could keep him on the bench.",
+      "tag": "injury",
+      "redraftAdj": 0.5,
+      "dynastyAdj": 0.97,
+      "status": "Out"
+    },
+    {
+      "sleeperId": "4881",
+      "name": "Lamar Jackson",
+      "note": "He remains on IR after thumb surgery (reported 6-10 week timeline), and no report of his practice window opening was found as of Dec. 9. Jacoby Brissett should start Week 14.",
+      "tag": "injury",
+      "redraftAdj": 0.2,
+      "dynastyAdj": 0.95,
+      "status": "IR"
+    },
+    {
+      "sleeperId": "3257",
+      "name": "Jacoby Brissett",
+      "note": "He remains Baltimore's starter for Week 14, with Lamar Jackson (thumb) still on IR and no return-to-practice news as of Dec. 9.",
+      "tag": "role_up",
+      "redraftAdj": 1.05,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "12524",
+      "name": "Shedeur Sanders",
+      "note": "He is Cleveland's starter (Deshaun Watson on IR) after 209 pass yards, 2 TD and 75 rush yards (21.9 half-PPR points) on Dec. 6, and gets Atlanta with Andy Dalton under center in Week 14.",
+      "tag": "role_up",
+      "redraftAdj": 1.25,
+      "dynastyAdj": 1.08,
+      "status": ""
+    },
+    {
+      "sleeperId": "11557",
+      "name": "Joe Milton",
+      "note": "He keeps starting for Philadelphia with Jalen Hurts (calf blood clot) on IR for the season; his Dec. 6 line was 155 yards, 2 TD and 2 INT (11.8 half-PPR points).",
+      "tag": "role_up",
+      "redraftAdj": 1.1,
+      "dynastyAdj": 1.03,
+      "status": ""
+    },
+    {
+      "sleeperId": "9221",
+      "name": "Jahmyr Gibbs",
+      "note": "Gibbs (low-ankle sprain from the Dec. 6 game at Atlanta) did not take part in Detroit's Wednesday Dec. 9 walkthrough. Dan Campbell said the ankle is feeling better and he hasn't been ruled out for Sunday vs. Tennessee, so he is day-to-day.",
+      "tag": "injury",
+      "redraftAdj": 0.85,
+      "dynastyAdj": 0.99,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "11729",
+      "name": "Sione Vaki",
+      "note": "Vaki (9-50 rushing on Dec. 6) is the top Week 14 waiver add and projects as Detroit's lead back vs. Tennessee if Jahmyr Gibbs (ankle, DNP Dec. 9) sits.",
+      "tag": "role_up",
+      "redraftAdj": 1.2,
+      "dynastyAdj": 1.02,
+      "status": ""
+    },
+    {
+      "sleeperId": "12512",
+      "name": "Quinshon Judkins",
+      "note": "Judkins is in the concussion protocol and did not practice on Wednesday Dec. 9. Sleeper lists him questionable (concussion) for Week 14 vs. Atlanta, and his return depends on clearing the protocol.",
+      "tag": "injury",
+      "redraftAdj": 0.7,
+      "dynastyAdj": 0.99,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "12469",
+      "name": "Dylan Sampson",
+      "note": "Sampson (4-25 rushing with a TD on Dec. 6) would lead Cleveland's backfield vs. Atlanta in Week 14 if Quinshon Judkins (concussion protocol, DNP Dec. 9) can't clear.",
+      "tag": "role_up",
+      "redraftAdj": 1.2,
+      "dynastyAdj": 1.02,
+      "status": ""
+    },
+    {
+      "sleeperId": "12481",
+      "name": "Cam Skattebo",
+      "note": "Skattebo (calf) did not practice on Wednesday Dec. 9 and hasn't practiced since Nov. 27, so his Week 14 return at Seattle looks doubtful. Devin Singletary led the Giants' backfield in his absence.",
+      "tag": "injury",
+      "redraftAdj": 0.75,
+      "dynastyAdj": 0.99,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "11435",
+      "name": "Emanuel Wilson",
+      "note": "Wilson (shoulder) did not practice on Wednesday Dec. 9, and Seattle signed Joe Mixon to its practice squad on Dec. 8, which may signal concern about Wilson's availability for Week 14 vs. the Giants.",
+      "tag": "injury",
+      "redraftAdj": 0.8,
+      "dynastyAdj": 0.98,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "9753",
+      "name": "Zach Charbonnet",
+      "note": "Charbonnet (23-111-2 rushing on Dec. 7) remains Seattle's workhorse with Jadarian Price on IR (ACL) and backup Emanuel Wilson missing practice on Dec. 9 with a shoulder injury. Joe Mixon joined the practice squad on Dec. 8 as depth.",
+      "tag": "role_up",
+      "redraftAdj": 1.15,
+      "dynastyAdj": 1.05,
+      "status": ""
+    },
+    {
+      "sleeperId": "6790",
+      "name": "D'Andre Swift",
+      "note": "Swift was a new addition to Chicago's report on Dec. 9 and was listed as limited (knee) on the walkthrough estimate. Reports expect him to play at Miami in Week 14, but his workload has already dropped since Kyle Monangai returned.",
+      "tag": "injury",
+      "redraftAdj": 0.93,
+      "dynastyAdj": 0.99,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "5850",
+      "name": "Josh Jacobs",
+      "note": "Jacobs was limited in practice on Wednesday Dec. 9 with finger (fracture, post-surgery) and ankle injuries, the ankle apparently picked up in Week 13. He is still expected to play in Week 14.",
+      "tag": "injury",
+      "redraftAdj": 0.95,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "7021",
+      "name": "Rico Dowdle",
+      "note": "Dowdle remains in the concussion protocol after leaving the Dec. 6 game vs. Houston in the first quarter. Coach Mike McCarthy said he 'looks good,' and Pittsburgh doesn't play until Monday Dec. 14 at Jacksonville, which gives him extra time to clear.",
+      "tag": "injury",
+      "redraftAdj": 0.85,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "8228",
+      "name": "Jaylen Warren",
+      "note": "Warren (18-63 rushing, 3-24 receiving on Dec. 6) is in line to lead Pittsburgh's backfield on Monday Dec. 14 at Jacksonville if Rico Dowdle (concussion protocol) isn't cleared.",
+      "tag": "role_up",
+      "redraftAdj": 1.1,
+      "dynastyAdj": 1.02,
+      "status": ""
+    },
+    {
+      "sleeperId": "12490",
+      "name": "Bhayshul Tuten",
+      "note": "Coach Liam Coen said Tuten (ankle/foot) 'won't do a ton' in practice this week after he missed all of Week 13. FantasyPros' model gives him about a 22% chance to play Monday Dec. 14 vs. Pittsburgh.",
+      "tag": "injury",
+      "redraftAdj": 0.75,
+      "dynastyAdj": 0.99,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "2359",
+      "name": "Ameer Abdullah",
+      "note": "Abdullah (12-51 rushing, 2-18 receiving on Dec. 6) led Jacksonville's backfield and should do so again Monday Dec. 14 vs. Pittsburgh if Bhayshul Tuten (ankle/foot) sits again.",
+      "tag": "role_up",
+      "redraftAdj": 1.1,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "8150",
+      "name": "Kyren Williams",
+      "note": "McVay says Williams' turf toe has 'limited the overall workload' (4 carries on Dec. 3), and Sleeper still lists him questionable for Week 14 at San Francisco. No Week 14 practice designation was found.",
+      "tag": "role_down",
+      "redraftAdj": 0.75,
+      "dynastyAdj": 0.9,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "11586",
+      "name": "Blake Corum",
+      "note": "Corum (19-107 on Dec. 3) is expected to keep the larger share of the Rams' backfield in Week 14 at San Francisco while Kyren Williams' turf toe limits his workload.",
+      "tag": "role_up",
+      "redraftAdj": 1.2,
+      "dynastyAdj": 1.08,
+      "status": ""
+    },
+    {
+      "sleeperId": "12474",
+      "name": "Woody Marks",
+      "note": "With David Montgomery moved to injured reserve (foot) as of Dec. 9 per Sleeper, Marks (10-45 rushing, 2-14 receiving in Week 13) becomes Houston's clear lead back.",
+      "tag": "role_up",
+      "redraftAdj": 1.2,
+      "dynastyAdj": 1.05,
+      "status": ""
+    },
+    {
+      "sleeperId": "5892",
+      "name": "David Montgomery",
+      "note": "Sleeper lists Montgomery on injured reserve (foot) as of Dec. 9, so he misses at least Week 14. He had 7-10 rushing and 4-29 receiving in Week 13.",
+      "tag": "injury",
+      "redraftAdj": 0.6,
+      "dynastyAdj": 0.96,
+      "status": "IR"
+    },
+    {
+      "sleeperId": "4035",
+      "name": "Alvin Kamara",
+      "note": "Kamara had just 2 touches (1 carry for -3 yards, 1-8 receiving) on Dec. 6, his second straight game with one or two touches, while Travis Etienne (17-118) and Audric Estime (19-106) split the work.",
+      "tag": "role_down",
+      "redraftAdj": 0.65,
+      "dynastyAdj": 0.9,
+      "status": ""
+    },
+    {
+      "sleeperId": "11579",
+      "name": "Audric Estime",
+      "note": "Estime led New Orleans' backs with 19 carries for 106 yards on Dec. 6 and is a cited Week 14 waiver pickup in a committee with Travis Etienne.",
+      "tag": "role_up",
+      "redraftAdj": 1.15,
+      "dynastyAdj": 1.03,
+      "status": ""
+    },
+    {
+      "sleeperId": "7588",
+      "name": "Javonte Williams",
+      "note": "Sleeper lists Williams questionable (ankle) after a 14-32 rushing day in Week 13. The Cowboys are on bye in Week 14, which gives him extra time to heal.",
+      "tag": "injury",
+      "redraftAdj": 0.85,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "13286",
+      "name": "Jadarian Price",
+      "note": "Price is on injured reserve with a torn ACL (Sleeper, as of Dec. 9), which ends his season and clouds his 2027 timeline.",
+      "tag": "injury",
+      "redraftAdj": 0.5,
+      "dynastyAdj": 0.93,
+      "status": "IR"
+    },
+    {
+      "sleeperId": "4037",
+      "name": "Chris Godwin Jr.",
+      "note": "Sleeper has him back on the injury report as questionable (shoulder) as of Dec 10, after he had briefly come off it on Dec 9. He had 4-34 on 5 targets in Week 13; his Wednesday practice status and any team diagnosis are unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.95,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "5872",
+      "name": "Deebo Samuel Sr.",
+      "note": "Sleeper still lists him questionable (shoulder soreness) as of Dec 10 after he missed Week 13. A Week 14 practice report from Wednesday, Dec 9 could not be confirmed, so his availability for Sunday is uncertain.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 0.99,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "13533",
+      "name": "Barion Brown",
+      "note": "Sleeper now lists him out (knee) as of 7:30 PM PT Dec 10. Earlier: Sleeper lists him doubtful (knee) as of Dec 10 after he played in Week 13 without recording a stat. Details of the knee injury are unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.8,
+      "dynastyAdj": 0.97,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "7525",
+      "name": "DeVonta Smith",
+      "note": "Sleeper added a questionable tag (lower back) as of 1:40 AM PT Dec 10, after he went 4-60 on 8 targets in Week 13. His Wednesday, Dec 9 practice participation is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.93,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "8167",
+      "name": "Christian Watson",
+      "note": "Sleeper added a questionable tag (ribs) as of 1:40 AM PT Dec 10, after he went 4-103 on 7 targets in Week 13. The severity and his Wednesday practice status are unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.93,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "13346",
+      "name": "Denzel Boston",
+      "note": "Sleeper lists him questionable (quadriceps) as of Dec 10. He had a 1-19 line on 1 target in Week 13, so his role was already small.",
+      "tag": "injury",
+      "redraftAdj": 0.95,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "6786",
+      "name": "CeeDee Lamb",
+      "note": "Sleeper still lists him questionable (ankle) as of Dec 10 after he went 5-99 on 9 targets in the Dec 7 game. Dallas is on bye in Week 14, so he has extra time to heal before Week 15.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "6803",
+      "name": "Brandon Aiyuk",
+      "note": "He was still on Washington's practice squad as of Dec 10; ESPN reported the Commanders are targeting the Dec 13 game vs. Houston for his debut, but an elevation or promotion is not yet confirmed. With Terry McLaurin on IR and Antonio Williams out, targets are open once he is active.",
+      "tag": "role_up",
+      "redraftAdj": 1.1,
+      "dynastyAdj": 1.03,
+      "status": ""
+    },
+    {
+      "sleeperId": "13301",
+      "name": "Antonio Williams",
+      "note": "He remains out per Sleeper as of Dec 10 after meniscus surgery on his knee. Reports say he will miss extended time.",
+      "tag": "injury",
+      "redraftAdj": 0.6,
+      "dynastyAdj": 0.95,
+      "status": "Out"
+    },
+    {
+      "sleeperId": "13279",
+      "name": "Carnell Tate",
+      "note": "He went 6-187 on 9 targets in Week 13, per the Sleeper box score. With Chimere Dike still on IR as of Dec 10, he is Tennessee's lead receiver for Week 14.",
+      "tag": "role_up",
+      "redraftAdj": 1.15,
+      "dynastyAdj": 1.1,
+      "status": ""
+    },
+    {
+      "sleeperId": "12540",
+      "name": "Chimere Dike",
+      "note": "He remains on injured reserve (shoulder) per Sleeper as of Dec 10 after being placed there Dec 5, so he is out for at least Week 14.",
+      "tag": "injury",
+      "redraftAdj": 0.7,
+      "dynastyAdj": 0.97,
+      "status": "IR"
+    },
+    {
+      "sleeperId": "13670",
+      "name": "Harrison Wallace III",
+      "note": "He caught all 10 of his targets for 114 yards in Week 13, per the Sleeper box score. Arizona is on bye in Week 14, so the bigger role matters from Week 15 on.",
+      "tag": "role_up",
+      "redraftAdj": 1.05,
+      "dynastyAdj": 1.03,
+      "status": ""
+    },
+    {
+      "sleeperId": "7049",
+      "name": "Jauan Jennings",
+      "note": "Sleeper lists him as a free agent with no team as of Dec 10, though he signed a one-year deal with Minnesota in May 2026; the timing and details of his release are unconfirmed. He recorded no Week 13 stats and has no team for Week 14.",
+      "tag": "role_down",
+      "redraftAdj": 0.6,
+      "dynastyAdj": 0.9,
+      "status": ""
+    },
+    {
+      "sleeperId": "12501",
+      "name": "Matthew Golden",
+      "note": "Sleeper again lists him questionable (ankle) as of Dec 10, after he played through the ankle on Dec 6 (6 catches, 136 yards, 1 TD on 9 targets) at New Orleans. His Wednesday (Dec 9) practice participation is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.97,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "13298",
+      "name": "KC Concepcion Jr.",
+      "note": "Sleeper lists him questionable (hamstring) as of Dec 10, the same hamstring that limited him all of Week 13 practice before he played Dec 6 (3 catches, 84 yards, 1 TD). His Wednesday (Dec 9) practice status is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.95,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "6783",
+      "name": "Jerry Jeudy",
+      "note": "Sleeper lists him questionable (hip) as of Dec 10; he was limited all of Week 13 practice with the hip and played only 34 of 57 snaps on Dec 6 (2 catches, 12 yards, 1 TD). His Wednesday (Dec 9) practice status is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.95,
+      "dynastyAdj": 0.99,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "11632",
+      "name": "Malik Nabers",
+      "note": "Sleeper lists him questionable (heel) as of Dec 10; he did not practice at all in Week 13 with the heel, then caught 2 of 6 targets for 27 yards on Dec 6. His Week 14 practice participation is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.95,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "13320",
+      "name": "Zachariah Branch",
+      "note": "Sleeper lists him questionable (hamstring) as of Dec 10 after a quiet Dec 6 (2 catches, 14 yards on 5 targets). Wednesday (Dec 9) practice participation is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.95,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "2216",
+      "name": "Mike Evans",
+      "note": "Sleeper still lists him questionable (Achilles tendinitis) as of Dec 10; he played Dec 6 (4 catches, 54 yards on 6 targets, 45 of 68 snaps). His Week 14 practice status is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.97,
+      "dynastyAdj": 0.98,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "12509",
+      "name": "Tre' Harris",
+      "note": "Sleeper lists him questionable (back) as of Dec 10, after he managed just 2 catches for 9 yards on 3 targets on Dec 6. His Wednesday (Dec 9) practice status is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.94,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "9502",
+      "name": "Tank Dell",
+      "note": "Sleeper lists him questionable (shoulder) as of Dec 10, after he played only 24 of 64 snaps on Dec 6 (4 catches, 25 yards). His Week 14 practice status is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.93,
+      "dynastyAdj": 0.99,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "6801",
+      "name": "Tee Higgins",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 7:30 PM PT Dec 10. Earlier: He remains questionable (hamstring) on Sleeper as of Dec 10 after missing two straight games, most recently Dec 6. Wednesday (Dec 9) practice participation and Zac Taylor's Week 14 outlook are unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 1.0,
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
+    },
+    {
+      "sleeperId": "9487",
+      "name": "Parker Washington",
+      "note": "He remains questionable (shoulder, AC joint) on Sleeper as of Dec 10 after missing two games. A return for Jacksonville's Week 14 game vs. Pittsburgh is unconfirmed; his Wednesday (Dec 9) practice status was not found.",
+      "tag": "injury",
+      "redraftAdj": 0.97,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "13394",
+      "name": "Josh Cameron",
+      "note": "He caught just 2 of 6 targets for 15 yards on Dec 6 while starting for the injured Parker Washington. Washington's questionable tag (shoulder) threatens Cameron's Week 14 role.",
+      "tag": "role_down",
+      "redraftAdj": 0.93,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "9756",
+      "name": "Jordan Addison",
+      "note": "He has no injury designation on Sleeper as of Dec 10 for tonight's game at New England, after Minnesota's Monday (Dec 7) estimated report had him limited (thumb). He had 4 catches, 21 yards on 31 snaps in his Dec 6 return from thumb surgery.",
+      "tag": "return",
+      "redraftAdj": 1.0,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "8121",
+      "name": "Romeo Doubs",
+      "note": "He played only 17 of 64 snaps (1 catch, 29 yards on 2 targets) in his Dec 6 return from IR (shoulder) and has no Sleeper designation for tonight vs. Minnesota. His snap count tonight is the thing to watch.",
+      "tag": "return",
+      "redraftAdj": 0.97,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "6819",
+      "name": "Michael Pittman Jr.",
+      "note": "He played just 16 of 61 snaps on Dec 6 (2 catches, 29 yards), his second straight limited workload since returning from a foot injury. He is off Sleeper's injury report, but his role is reduced for now.",
+      "tag": "role_down",
+      "redraftAdj": 0.88,
+      "dynastyAdj": 0.97,
+      "status": ""
+    },
+    {
+      "sleeperId": "11637",
+      "name": "Keon Coleman",
+      "note": "He was a healthy inactive for Buffalo's Dec 6 game vs. New England, a coach's decision per CBS Sports. He stays off the fantasy radar until he is active again.",
+      "tag": "role_down",
+      "redraftAdj": 0.6,
+      "dynastyAdj": 0.9,
+      "status": ""
+    },
+    {
+      "sleeperId": "12492",
+      "name": "Pat Bryant",
+      "note": "He caught all 8 targets for 115 yards and 2 TDs on Dec 6, but on only 46 of 75 snaps. He is a top Week 14 waiver add, though a permanent snap-share increase is unconfirmed.",
+      "tag": "role_up",
+      "redraftAdj": 1.12,
+      "dynastyAdj": 1.05,
+      "status": ""
+    },
+    {
+      "sleeperId": "10218",
+      "name": "Xavier Hutchinson",
+      "note": "He drew 7 targets (4 catches, 83 yards) on 51 of 64 snaps on Dec 6, matching Nico Collins' targets. With Tank Dell now questionable (shoulder), he is a Week 14 waiver riser.",
+      "tag": "role_up",
+      "redraftAdj": 1.06,
+      "dynastyAdj": 1.02,
+      "status": ""
+    },
+    {
+      "sleeperId": "13285",
+      "name": "Malachi Fields",
+      "note": "With Malik Nabers back on Dec 6, he caught just 2 of 7 targets for 24 yards. His Week 12 spike looks tied to Nabers' absence, though Nabers' new heel designation keeps him relevant.",
+      "tag": "role_down",
+      "redraftAdj": 0.93,
+      "dynastyAdj": 0.99,
+      "status": ""
+    },
+    {
+      "sleeperId": "9493",
+      "name": "Puka Nacua",
+      "note": "He remains on IR after Nov 17 surgery for an MCL tear (plus partial PCL tear and turf toe). A reported 4-5 month recovery likely ends his 2026 season.",
+      "tag": "injury",
+      "redraftAdj": 0.05,
+      "dynastyAdj": 0.95,
+      "status": "IR"
+    },
+    {
+      "sleeperId": "11604",
+      "name": "Brock Bowers",
+      "note": "Bowers (ankle) is Questionable on Sleeper. One Dec 9 roundup says he was limited in Wednesday's practice after spending the Week 13 bye rehabbing in Las Vegas (unconfirmed). He is trending toward playing vs. the Chargers in Week 14.",
+      "tag": "injury",
+      "redraftAdj": 0.97,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "9482",
+      "name": "Michael Mayer",
+      "note": "Bowers (ankle) is Questionable and reportedly practiced on a limited basis Dec 9 (unconfirmed), so Mayer likely goes back to a minor role in Week 14.",
+      "tag": "role_down",
+      "redraftAdj": 0.92,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "5022",
+      "name": "Dallas Goedert",
+      "note": "Goedert (right shoulder, hurt Thanksgiving) did not practice Wednesday, Dec 9, and is called week-to-week. He looks likely to miss a second straight game in Week 14 vs. the Colts, though Sleeper lists him Questionable.",
+      "tag": "injury",
+      "redraftAdj": 0.85,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "13349",
+      "name": "Eli Stowers",
+      "note": "Goedert did not practice Wednesday, Dec 9, so Stowers should stay in a committee with Zach Ertz in Week 14 vs. the Colts. He caught 3 of 4 targets for 17 yards in Week 13, so his ceiling is low.",
+      "tag": "role_up",
+      "redraftAdj": 1.03,
+      "dynastyAdj": 1.01,
+      "status": ""
+    },
+    {
+      "sleeperId": "12517",
+      "name": "Colston Loveland",
+      "note": "Loveland (MCL sprain, Nov 26) did not practice Wednesday, Dec 9, and is listed Out for Week 14 at Miami. A Week 15 return is unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 0.65,
+      "dynastyAdj": 0.98,
+      "status": "Out"
+    },
+    {
+      "sleeperId": "7553",
+      "name": "Kyle Pitts Sr.",
+      "note": "Pitts (foot) was reportedly limited in practice Wednesday, Dec 9, and Sleeper lists him Questionable for Week 14 vs. Cleveland. With Andy Dalton expected to start for the injured Michael Penix Jr., his outlook drops further.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 0.99,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "2505",
+      "name": "Darren Waller",
+      "note": "Waller (knee) did not practice Wednesday, Dec 9, per one report (unconfirmed), and Sleeper lists him Questionable for Week 14 vs. New Orleans. He also missed early Week 13 practices but played, catching 3 of 3 targets for 31 yards and a TD.",
+      "tag": "injury",
+      "redraftAdj": 0.92,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "12506",
+      "name": "Harold Fannin Jr.",
+      "note": "Fannin (groin) did not practice Wednesday, Dec 9, and is Questionable for Week 14 at Atlanta. He had 9 targets (5-61) in Week 13, but the new groin injury puts his availability in doubt.",
+      "tag": "injury",
+      "redraftAdj": 0.85,
+      "dynastyAdj": 1.0,
+      "status": "Questionable"
+    },
+    {
+      "sleeperId": "9480",
+      "name": "Brenton Strange",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 7:30 PM PT Dec 10. Earlier: Strange suffered a concussion on Nov 29 vs. Tennessee and missed Week 13 vs. Chicago. Sleeper lists him Questionable, but his Week 14 practice status vs. Pittsburgh and his clearance from the protocol are unconfirmed.",
+      "tag": "injury",
+      "redraftAdj": 1.0,
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
+    },
+    {
+      "sleeperId": "3214",
+      "name": "Hunter Henry",
+      "note": "QB Drake Maye (fractured fibula) did not practice on the Patriots' Dec 7 report ahead of tonight's (Dec 10) game vs. Minnesota, and an earlier report called a return this week highly unlikely. With a likely backup QB, Henry's outlook drops after a 2-33-1 Week 13.",
+      "tag": "role_down",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "13421",
+      "name": "Eli Raridon",
+      "note": "Raridon caught 2 of 3 targets for 61 yards and a TD in Week 13, but QB Drake Maye (fibula) did not practice Dec 7 and looks unlikely to play tonight (Dec 10) vs. Minnesota (final status unconfirmed).",
+      "tag": "role_down",
+      "redraftAdj": 0.95,
+      "dynastyAdj": 1.0,
+      "status": ""
+    },
+    {
+      "sleeperId": "12487",
+      "name": "Terrance Ferguson",
+      "note": "Ferguson remains on IR after season-ending ankle surgery (per Sean McVay, around Nov 23). Drop him in redraft.",
+      "tag": "injury",
+      "redraftAdj": 0.1,
+      "dynastyAdj": 0.97,
+      "status": "IR"
+    },
+    {
+      "sleeperId": "5947",
+      "name": "Jakobi Meyers",
+      "note": "Sleeper now lists him questionable (ankle) as of 7:30 PM PT Dec 10.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Caleb Williams",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:40 AM PT Dec 10. Earlier: He has a mallet sprain on his right middle finger, which he called a 4-6 week injury, but he played through it without limitations in the Dec. 6 win over Jacksonville (234 yards, 3 TD) and is not expected to miss games. Expect him to stay on the injury report while he wears a brace or tape.",
+      "redraftAdj": 1.0,
+      "sleeperId": "11560",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "MarShawn Lloyd",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 1:01 PM PT Dec 9.",
+      "redraftAdj": 0.98,
+      "sleeperId": "11581",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Elijah Sarratt",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 1:01 PM PT Dec 9.",
+      "redraftAdj": 0.98,
+      "sleeperId": "13268",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Ty Simpson",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 1:01 PM PT Dec 9.",
+      "redraftAdj": 0.98,
+      "sleeperId": "13275",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Omar Cooper Jr.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:40 AM PT Dec 10.",
+      "redraftAdj": 1.0,
+      "sleeperId": "13276",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Drew Allar",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 1:01 PM PT Dec 9.",
+      "redraftAdj": 0.98,
+      "sleeperId": "13289",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Adam Randall",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 1:01 PM PT Dec 9.",
+      "redraftAdj": 0.98,
+      "sleeperId": "13302",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Taylen Green",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 1:01 PM PT Dec 9.",
+      "redraftAdj": 0.98,
+      "sleeperId": "13306",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Seth McGowan",
+      "note": "Sleeper now lists him questionable (hamstring) as of 1:01 PM PT Dec 9.",
+      "redraftAdj": 0.98,
+      "sleeperId": "13424",
+      "status": "Questionable",
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Jack Strand",
+      "note": "Cleared: no longer on Sleeper's injury report (was out) as of 1:01 PM PT Dec 9.",
+      "redraftAdj": 0.98,
+      "sleeperId": "13602",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Keenan Allen",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:01 PM PT Dec 9.",
+      "redraftAdj": 1.0,
+      "sleeperId": "1479",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 0.97,
+      "name": "Tyreek Hill",
+      "note": "Sleeper now lists him suspended (suspension) as of 1:40 AM PT Dec 10.",
+      "redraftAdj": 0.85,
+      "sleeperId": "3321",
+      "status": "Out",
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Matthew Stafford",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:40 AM PT Dec 10. Earlier: He remains questionable on Sleeper (right shoulder) after the Dec. 3 loss to Kansas City, but reports say he needed no imaging and expects to play Week 14 at San Francisco on Dec. 13. Stetson Bennett would start if he sits, with Ty Simpson as backup.",
+      "redraftAdj": 1.0,
+      "sleeperId": "421",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Drake London",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:01 PM PT Dec 9. Earlier: He is off Sleeper's injury report as of Dec 9 after he was listed questionable (arm) on Dec 8. He finished Week 13 with 8-88 on 11 targets despite the early injury, so he looks on track for Week 14.",
+      "redraftAdj": 1.0,
+      "sleeperId": "8112",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "Jameson Williams",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:01 PM PT Dec 9. Earlier: He is off Sleeper's injury report as of Dec 9, which clears the arm abrasion that had him questionable on Dec 8. He should be fine for Week 14.",
+      "redraftAdj": 1.0,
+      "sleeperId": "8148",
+      "status": null,
+      "tag": "injury"
+    },
+    {
+      "auto": true,
+      "dynastyAdj": 1.0,
+      "name": "DeMario Douglas",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:40 AM PT Dec 10. Earlier: The Patriots' Week 14 injury report for Thursday's Dec 10 game vs. Minnesota lists him as a limited practice participant (ankle) after he went 5-76 on 7 targets in Week 13. Sleeper has him questionable; no second source on the severity was found.",
+      "redraftAdj": 1.0,
+      "sleeperId": "9501",
+      "status": null,
+      "tag": "injury"
+    }
+  ],
+  "statusChecked": "7:30 PM PT Dec 10"
 }
