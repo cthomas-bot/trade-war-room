@@ -51,18 +51,18 @@
    "t": "NE"
   },
   "11435": {
-   "changed": "2026-12-10T09:40:05.903829+00:00",
+   "changed": "2026-12-12T11:08:09.038939+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.99,
     "name": "Emanuel Wilson",
-    "note": "Sleeper now lists him questionable (shoulder) as of 1:40 AM PT Dec 10. Earlier: Wilson (14-87 rushing, 1-15 receiving on Dec. 7) is Seattle's No. 2 back behind Zach Charbonnet, though Sleeper now shows Joe Mixon on the roster (unconfirmed signing) as possible competition.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:08 AM PT Dec 12. Earlier: Wilson (shoulder) moved up to limited at Seattle's Thursday Dec. 10 practice after being listed DNP on Wednesday's estimate. That leaves his Week 14 availability vs. the Giants open as Zach Charbonnet's backup.",
+    "redraftAdj": 1.0,
     "sleeperId": "11435",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "SEA"
   },
@@ -258,18 +258,18 @@
    "t": "JAX"
   },
   "11632": {
-   "changed": "2026-12-10T09:40:05.903829+00:00",
+   "changed": "2026-12-12T11:08:09.038939+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Malik Nabers",
-    "note": "Sleeper now lists him questionable (heel) as of 1:40 AM PT Dec 10.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:08 AM PT Dec 12. Earlier: Sleeper still lists him questionable (heel) as of Dec 11; he was on the Giants' Wednesday (Dec 9) injury report (limited per RotoBaller, unconfirmed elsewhere), and his Thursday (Dec 10) participation was not found.",
+    "redraftAdj": 1.0,
     "sleeperId": "11632",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "NYG"
   },
@@ -357,18 +357,18 @@
    "t": "HOU"
   },
   "12481": {
-   "changed": "2026-12-09T21:01:34.291897+00:00",
+   "changed": "2026-12-12T11:08:09.038939+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Cam Skattebo",
-    "note": "Sleeper now lists him questionable (calf) as of 1:01 PM PT Dec 9. Earlier: Sleeper upgraded Skattebo (calf) from out to questionable on Dec. 7 after he missed Week 13 vs. San Francisco. A Week 14 practice update ahead of Dec. 13 at Seattle was not found, so his return is unconfirmed.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:08 AM PT Dec 12. Earlier: Skattebo (calf) returned to practice on a limited basis on Thursday Dec. 10, his first practice since the Nov. 29 injury. If he holds up on Friday, he is trending toward returning Sunday at Seattle.",
+    "redraftAdj": 1.0,
     "sleeperId": "12481",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "NYG"
   },
@@ -453,8 +453,18 @@
    "t": "JAX"
   },
   "12501": {
-   "changed": "2026-12-06T23:23:28.376868+00:00",
-   "i": "Questionable",
+   "changed": "2026-12-12T11:08:09.038939+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Matthew Golden",
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:08 AM PT Dec 12. Earlier: Sleeper still lists him questionable (ankle) as of Dec 11, after he played through it on Dec 6 (6 catches, 136 yards, 1 TD). His Week 14 practice participation is unconfirmed.",
+    "redraftAdj": 1.0,
+    "sleeperId": "12501",
+    "status": null,
+    "tag": "injury"
+   },
+   "i": null,
    "qb1": null,
    "t": "GB"
   },
@@ -1306,18 +1316,18 @@
    "t": "HOU"
   },
   "5022": {
-   "changed": "2026-12-11T20:55:00.853769+00:00",
+   "changed": "2026-12-12T11:08:09.038939+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 0.99,
     "name": "Dallas Goedert",
-    "note": "Sleeper now lists him doubtful (shoulder) as of 12:55 PM PT Dec 11. Earlier: Goedert (right shoulder, hurt on Thanksgiving) did not practice Wednesday, Dec 9 (estimated, walkthrough), and one report says he missed Thursday, Dec 10 too (unconfirmed). He is trending toward a second straight absence vs. the Colts on Dec 13.",
+    "note": "Sleeper now lists him out (shoulder) as of 3:08 AM PT Dec 12.",
     "redraftAdj": 0.8,
     "sleeperId": "5022",
     "status": "Out",
     "tag": "injury"
    },
-   "i": "Doubtful",
+   "i": "Out",
    "qb1": null,
    "t": "PHI"
   },
@@ -1469,16 +1479,6 @@
   },
   "6786": {
    "changed": "2026-12-09T05:48:15.659986+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "CeeDee Lamb",
-    "note": "Sleeper now lists him questionable (ankle) as of 9:48 PM PT Dec 8.",
-    "redraftAdj": 0.98,
-    "sleeperId": "6786",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": null,
    "t": "DAL"
@@ -1600,18 +1600,18 @@
    "t": "JAX"
   },
   "7525": {
-   "changed": "2026-12-10T09:40:05.903829+00:00",
+   "changed": "2026-12-12T11:08:09.038939+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "DeVonta Smith",
-    "note": "Sleeper now lists him questionable (lower back) as of 1:40 AM PT Dec 10.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:08 AM PT Dec 12. Earlier: He was limited in practice Wednesday, Dec 9 (lower back), per RotoBaller, and Sleeper lists him questionable as of Dec 11. His Thursday, Dec 10 practice status is unconfirmed.",
+    "redraftAdj": 1.0,
     "sleeperId": "7525",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "PHI"
   },
@@ -1692,16 +1692,6 @@
   },
   "7588": {
    "changed": "2026-12-09T05:48:15.659986+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Javonte Williams",
-    "note": "Sleeper now lists him questionable (ankle) as of 9:48 PM PT Dec 8.",
-    "redraftAdj": 0.98,
-    "sleeperId": "7588",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": null,
    "t": "DAL"
@@ -1846,8 +1836,18 @@
    "t": "DET"
   },
   "8150": {
-   "changed": "2026-12-07T21:57:26.014163+00:00",
-   "i": "Questionable",
+   "changed": "2026-12-12T11:08:09.038939+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.92,
+    "name": "Kyren Williams",
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:08 AM PT Dec 12. Earlier: Williams (turf toe) was limited on Thursday Dec. 10 after missing Wednesday, and he is expected to play Sunday at San Francisco on a reduced workload. RotoBaller ranks him RB33 for Week 14, behind Blake Corum at RB15.",
+    "redraftAdj": 1.0,
+    "sleeperId": "8150",
+    "status": null,
+    "tag": "injury"
+   },
+   "i": null,
    "qb1": null,
    "t": "LAR"
   },
@@ -1876,18 +1876,18 @@
    "t": "MIA"
   },
   "8167": {
-   "changed": "2026-12-10T09:40:05.903829+00:00",
+   "changed": "2026-12-12T11:08:09.038939+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Christian Watson",
-    "note": "Sleeper now lists him questionable (ribs) as of 1:40 AM PT Dec 10.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:08 AM PT Dec 12. Earlier: Sleeper still lists him questionable (ribs) as of Dec 11 after he went 4-103 on 7 targets in Week 13. His Week 14 practice participation is unconfirmed.",
+    "redraftAdj": 1.0,
     "sleeperId": "8167",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "GB"
   },
