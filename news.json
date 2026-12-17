@@ -211,11 +211,12 @@
     {
       "sleeperId": "5967",
       "name": "Tony Pollard",
-      "note": "Pollard (ankle) did not practice Wednesday, Dec 16, and is questionable on Sleeper for Week 15.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:14 PM PT Dec 17. Earlier: Pollard (ankle) did not practice Wednesday, Dec 16, and is questionable on Sleeper for Week 15.",
       "tag": "injury",
-      "redraftAdj": 0.85,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "13288",
@@ -373,11 +374,12 @@
     {
       "sleeperId": "13424",
       "name": "Seth McGowan",
-      "note": "McGowan (hamstring) missed Week 14 and remains questionable on Sleeper as of Dec 17. No practice update was found.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 1:14 PM PT Dec 17. Earlier: McGowan (hamstring) missed Week 14 and remains questionable on Sleeper as of Dec 17. No practice update was found.",
       "tag": "injury",
-      "redraftAdj": 0.9,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "8122",
@@ -418,11 +420,12 @@
     {
       "sleeperId": "6803",
       "name": "Brandon Aiyuk",
-      "note": "He is still on Washington's practice squad, but the Washington Times and Yahoo reported Dec 16 that he is inching toward his Commanders debut, with a decision on him expected Friday. He would need a practice-squad elevation or a promotion to play Week 15 vs. Atlanta.",
-      "tag": "role_up",
-      "redraftAdj": 1.05,
+      "note": "Sleeper now lists him questionable (undisclosed) as of 1:14 PM PT Dec 17. Earlier: He is still on Washington's practice squad, but the Washington Times and Yahoo reported Dec 16 that he is inching toward his Commanders debut, with a decision on him expected Friday. He would need a practice-squad elevation or a promotion to play Week 15 vs. Atlanta.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": ""
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "11625",
@@ -810,14 +813,14 @@
       "tag": "injury"
     },
     {
-      "auto": true,
-      "dynastyAdj": 1.0,
-      "name": "Dallas Goedert",
-      "note": "Sleeper now lists him questionable (shoulder) as of 4:27 AM PT Dec 16.",
-      "redraftAdj": 0.98,
       "sleeperId": "5022",
-      "status": "Questionable",
-      "tag": "injury"
+      "name": "Dallas Goedert",
+      "note": "Sleeper now lists him out (shoulder) as of 1:14 PM PT Dec 17.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
     },
     {
       "auto": true,
@@ -868,7 +871,27 @@
       "sleeperId": "8136",
       "status": "Questionable",
       "tag": "injury"
+    },
+    {
+      "sleeperId": "13320",
+      "name": "Zachariah Branch",
+      "note": "Sleeper now lists him questionable (hamstring) as of 1:14 PM PT Dec 17.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "8167",
+      "name": "Christian Watson",
+      "note": "Sleeper now lists him questionable (undisclosed) as of 1:14 PM PT Dec 17.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "8:36 AM PT Dec 17"
+  "statusChecked": "1:14 PM PT Dec 17"
 }
