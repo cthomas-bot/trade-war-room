@@ -1054,18 +1054,18 @@
    "t": "LAR"
   },
   "2216": {
-   "changed": "2026-12-18T00:41:37.686741+00:00",
+   "changed": "2026-12-18T06:36:38.709078+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 0.96,
     "name": "Mike Evans",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 4:41 PM PT Dec 17. Earlier: A Dec 14 report says Evans (Achilles tendinitis) did not practice on the 49ers' estimated Monday report ahead of Thursday night's game at the Chargers, and Sleeper still lists him questionable. No final game status was found as of early Dec 17, so check before TNF kickoff.",
-    "redraftAdj": 1.0,
+    "note": "Sleeper now lists him out (achilles) as of 10:36 PM PT Dec 17.",
+    "redraftAdj": 0.9,
     "sleeperId": "2216",
-    "status": null,
+    "status": "Out",
     "tag": "injury"
    },
-   "i": null,
+   "i": "Out",
    "qb1": null,
    "t": "SF"
   },
@@ -1358,18 +1358,18 @@
    "t": "NE"
   },
   "5872": {
-   "changed": "2026-12-18T00:41:37.686741+00:00",
+   "changed": "2026-12-18T06:36:38.709078+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Deebo Samuel Sr.",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 4:41 PM PT Dec 17. Earlier: He was limited Monday and Tuesday (Dec 14-15) with a shoulder injury and is officially questionable for Thursday night's Dec 17 game at the Chargers, per NBC Sports, FantasyPros and Yahoo. Reports call it maintenance and expect him to play; Mike Evans (Achilles) is also questionable.",
-    "redraftAdj": 1.0,
+    "note": "Sleeper now lists him questionable (shoulder) as of 10:36 PM PT Dec 17.",
+    "redraftAdj": 0.98,
     "sleeperId": "5872",
-    "status": null,
+    "status": "Questionable",
     "tag": "injury"
    },
-   "i": null,
+   "i": "Questionable",
    "qb1": null,
    "t": "SF"
   },
@@ -1541,16 +1541,6 @@
   },
   "7021": {
    "changed": "2026-12-15T05:10:26.480936+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Rico Dowdle",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 9:10 PM PT Dec 14. Earlier: Dowdle (concussion) is still questionable for Monday night Dec. 14 at Jacksonville. No report confirming that he has cleared the protocol was found.",
-    "redraftAdj": 1.0,
-    "sleeperId": "7021",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "PIT"
@@ -1704,6 +1694,8 @@
    "t": "NE"
   },
   "7694": {
+   "changed": null,
+   "entry": null,
    "i": null,
    "qb1": null,
    "t": "CAR"
