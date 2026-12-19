@@ -22,11 +22,11 @@
     {
       "sleeperId": "8161",
       "name": "Malik Willis",
-      "note": "Cleared: no longer on Sleeper's injury report (was on injured reserve) as of 10:27 AM PT Dec 19.",
+      "note": "Sleeper now lists him questionable (groin) as of 2:10 PM PT Dec 19.",
       "tag": "injury",
       "redraftAdj": 0.98,
-      "dynastyAdj": 1.05,
-      "status": null,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
       "auto": true
     },
     {
@@ -204,20 +204,22 @@
     {
       "sleeperId": "9753",
       "name": "Zach Charbonnet",
-      "note": "Charbonnet (knee) is questionable on Sleeper for Saturday's Dec 19 game at Philadelphia. One report says Mike Macdonald expects him to play (single source, unconfirmed).",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:10 PM PT Dec 19. Earlier: Charbonnet (knee) is questionable on Sleeper for Saturday's Dec 19 game at Philadelphia. One report says Mike Macdonald expects him to play (single source, unconfirmed).",
       "tag": "injury",
-      "redraftAdj": 0.95,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "7611",
       "name": "Rhamondre Stevenson",
-      "note": "Stevenson (knee) was limited in practice Thursday, Dec 17, and is questionable on Sleeper for Monday's Dec 21 game at Kansas City. A report of an estimated limited Friday session is unconfirmed.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:10 PM PT Dec 19. Earlier: Stevenson (knee) was limited in practice Thursday, Dec 17, and is questionable on Sleeper for Monday's Dec 21 game at Kansas City. A report of an estimated limited Friday session is unconfirmed.",
       "tag": "injury",
-      "redraftAdj": 0.95,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "6790",
@@ -876,7 +878,17 @@
       "sleeperId": "9997",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "8154",
+      "name": "Brian Robinson Jr.",
+      "note": "Cleared: no longer on Sleeper's injury report (was on injured reserve) as of 2:10 PM PT Dec 19.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": null,
+      "auto": true
     }
   ],
-  "statusChecked": "10:27 AM PT Dec 19"
+  "statusChecked": "2:10 PM PT Dec 19"
 }
