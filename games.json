@@ -1,22 +1,8 @@
 {
  "season": "2026",
  "week": 15,
- "updated": "2026-12-18 4:54 PM PT",
+ "updated": "2026-12-19 1:39 AM PT",
  "games": [
-  {
-   "id": "401873124",
-   "kickoff": "2026-12-18T01:15Z",
-   "state": "post",
-   "home": "LAC",
-   "away": "SF",
-   "homeScore": "21",
-   "awayScore": "31",
-   "venue": "SoFi Stadium",
-   "tv": "Prime Video",
-   "weather": {
-    "roof": "dome"
-   }
-  },
   {
    "id": "401873125",
    "kickoff": "2026-12-19T22:00Z",
@@ -28,19 +14,19 @@
    "venue": "Lincoln Financial Field",
    "tv": "Fox",
    "details": "SEA -11.5",
-   "total": 38.5,
+   "total": 39.5,
    "fav": "SEA",
    "spread": 11.5,
    "homeML": null,
    "awayML": null,
-   "homeImplied": 13.5,
-   "awayImplied": 25.0,
+   "homeImplied": 14.0,
+   "awayImplied": 25.5,
    "weather": {
     "roof": "open",
-    "temp": 36.3,
+    "temp": 37.4,
     "precip": 0,
     "code": 3,
-    "wind": 7.8,
+    "wind": 7.0,
     "night": false
    }
   },
@@ -54,21 +40,35 @@
    "awayScore": "0",
    "venue": "Highmark Stadium",
    "tv": "CBS",
-   "details": "BUF -3.5",
-   "total": 56.5,
+   "details": "BUF -3",
+   "total": 55.5,
    "fav": "BUF",
-   "spread": 3.5,
+   "spread": 3.0,
    "homeML": null,
    "awayML": null,
-   "homeImplied": 30.0,
-   "awayImplied": 26.5,
+   "homeImplied": 29.2,
+   "awayImplied": 26.2,
    "weather": {
     "roof": "open",
-    "temp": 27.4,
-    "precip": 13,
-    "code": 73,
+    "temp": 31.3,
+    "precip": 9,
+    "code": 3,
     "wind": 7.4,
     "night": true
+   }
+  },
+  {
+   "id": "401873124",
+   "kickoff": "2026-12-18T01:15Z",
+   "state": "post",
+   "home": "LAC",
+   "away": "SF",
+   "homeScore": "21",
+   "awayScore": "31",
+   "venue": "SoFi Stadium",
+   "tv": "Prime Video",
+   "weather": {
+    "roof": "dome"
    }
   },
   {
@@ -91,10 +91,10 @@
    "awayImplied": 14.2,
    "weather": {
     "roof": "open",
-    "temp": 38.5,
-    "precip": 12,
-    "code": 3,
-    "wind": 11.9,
+    "temp": 35.5,
+    "precip": 7,
+    "code": 73,
+    "wind": 13.7,
     "night": false
    }
   },
@@ -118,10 +118,10 @@
    "awayImplied": 25.0,
    "weather": {
     "roof": "open",
-    "temp": 53.3,
-    "precip": 0,
+    "temp": 55.0,
+    "precip": 1,
     "code": 0,
-    "wind": 9.5,
+    "wind": 12.4,
     "night": false
    }
   },
@@ -145,10 +145,10 @@
    "awayImplied": 19.2,
    "weather": {
     "roof": "open",
-    "temp": 42.5,
-    "precip": 0,
-    "code": 0,
-    "wind": 8.2,
+    "temp": 41.4,
+    "precip": 1,
+    "code": 1,
+    "wind": 8.4,
     "night": false
    }
   },
@@ -172,10 +172,10 @@
    "awayImplied": 18.5,
    "weather": {
     "roof": "open",
-    "temp": 42.1,
-    "precip": 0,
+    "temp": 40.4,
+    "precip": 5,
     "code": 3,
-    "wind": 11.3,
+    "wind": 7.8,
     "night": false
    }
   },
@@ -199,10 +199,10 @@
    "awayImplied": 18.0,
    "weather": {
     "roof": "open",
-    "temp": 62.6,
+    "temp": 61.7,
     "precip": 0,
-    "code": 3,
-    "wind": 6.0,
+    "code": 0,
+    "wind": 4.9,
     "night": false
    }
   },
@@ -226,10 +226,10 @@
    "awayImplied": 18.0,
    "weather": {
     "roof": "open",
-    "temp": 46.6,
-    "precip": 0,
-    "code": 3,
-    "wind": 8.3,
+    "temp": 47.1,
+    "precip": 2,
+    "code": 0,
+    "wind": 7.9,
     "night": false
    }
   },
@@ -253,10 +253,10 @@
    "awayImplied": 29.5,
    "weather": {
     "roof": "open",
-    "temp": 49.6,
+    "temp": 50.5,
     "precip": 0,
     "code": 0,
-    "wind": 7.1,
+    "wind": 9.9,
     "night": false
    }
   },
@@ -280,10 +280,10 @@
    "awayImplied": 18.5,
    "weather": {
     "roof": "retract",
-    "temp": 61.3,
-    "precip": 30,
+    "temp": 63.1,
+    "precip": 31,
     "code": 3,
-    "wind": 8.1,
+    "wind": 6.5,
     "night": false
    }
   },
@@ -307,7 +307,7 @@
    "awayImplied": 24.5,
    "weather": {
     "roof": "retract",
-    "temp": 71.0,
+    "temp": 75.0,
     "precip": 0,
     "code": 0,
     "wind": 4.3,
@@ -400,10 +400,10 @@
    "awayImplied": 13.5,
    "weather": {
     "roof": "open",
-    "temp": 56.4,
+    "temp": 56.9,
     "precip": 0,
     "code": 2,
-    "wind": 23.4,
+    "wind": 21.3,
     "night": true
    }
   }
@@ -542,15 +542,15 @@
    "opp": "CHI"
   },
   "11620": {
-   "half": 11.9,
-   "ppr": 13.93,
-   "std": 9.87,
+   "half": 11.8,
+   "ppr": 13.83,
+   "std": 9.77,
    "opp": "BUF"
   },
   "13349": {
-   "half": 3.68,
-   "ppr": 4.76,
-   "std": 2.61,
+   "half": 3.7,
+   "ppr": 4.78,
+   "std": 2.63,
    "opp": "SEA"
   },
   "6039": {
@@ -560,129 +560,129 @@
    "opp": "CHI"
   },
   "8414": {
-   "half": 0.72,
+   "half": 0.73,
    "ppr": 0.97,
    "std": 0.48,
    "opp": "SEA"
   },
   "9225": {
    "half": 1.29,
-   "ppr": 1.46,
-   "std": 1.11,
+   "ppr": 1.47,
+   "std": 1.12,
    "opp": "SEA"
   },
   "11560": {
-   "half": 18.94,
-   "ppr": 18.94,
-   "std": 18.94,
+   "half": 18.74,
+   "ppr": 18.74,
+   "std": 18.74,
    "opp": "BUF"
   },
   "12519": {
-   "half": 11.6,
-   "ppr": 13.92,
-   "std": 9.28,
+   "half": 11.5,
+   "ppr": 13.82,
+   "std": 9.19,
    "opp": "BUF"
   },
   "4314": {
    "half": 0.53,
-   "ppr": 0.71,
+   "ppr": 0.72,
    "std": 0.35,
    "opp": "SEA"
   },
   "4866": {
-   "half": 9.56,
-   "ppr": 10.17,
-   "std": 8.95,
+   "half": 9.61,
+   "ppr": 10.23,
+   "std": 9.0,
    "opp": "SEA"
   },
   "4983": {
    "half": 12.13,
    "ppr": 14.2,
-   "std": 10.05,
+   "std": 10.06,
    "opp": "CHI"
   },
   "4984": {
-   "half": 23.94,
-   "ppr": 23.94,
-   "std": 23.94,
+   "half": 24.02,
+   "ppr": 24.02,
+   "std": 24.02,
    "opp": "CHI"
   },
   "7525": {
-   "half": 10.15,
-   "ppr": 12.48,
-   "std": 7.81,
+   "half": 10.21,
+   "ppr": 12.55,
+   "std": 7.87,
    "opp": "SEA"
   },
   "7596": {
-   "half": 2.94,
-   "ppr": 3.84,
-   "std": 2.04,
+   "half": 2.95,
+   "ppr": 3.86,
+   "std": 2.05,
    "opp": "SEA"
   },
   "8223": {
-   "half": 1.76,
+   "half": 1.77,
    "ppr": 1.99,
    "std": 1.54,
    "opp": "PHI"
   },
   "9488": {
-   "half": 20.42,
-   "ppr": 23.62,
-   "std": 17.23,
+   "half": 20.53,
+   "ppr": 23.74,
+   "std": 17.32,
    "opp": "PHI"
   },
   "11603": {
-   "half": 5.92,
-   "ppr": 7.22,
-   "std": 4.62,
+   "half": 5.94,
+   "ppr": 7.25,
+   "std": 4.64,
    "opp": "PHI"
   },
   "11637": {
    "half": 5.82,
-   "ppr": 6.88,
+   "ppr": 6.87,
    "std": 4.77,
    "opp": "CHI"
   },
   "3634": {
-   "half": 6.03,
-   "ppr": 7.55,
-   "std": 4.5,
+   "half": 5.98,
+   "ppr": 7.5,
+   "std": 4.45,
    "opp": "BUF"
   },
   "4189": {
    "half": 1.19,
-   "ppr": 1.46,
-   "std": 0.91,
+   "ppr": 1.47,
+   "std": 0.92,
    "opp": "PHI"
   },
   "9753": {
-   "half": 13.44,
-   "ppr": 14.56,
-   "std": 12.33,
+   "half": 13.47,
+   "ppr": 14.59,
+   "std": 12.36,
    "opp": "PHI"
   },
   "10236": {
    "half": 7.89,
-   "ppr": 9.61,
+   "ppr": 9.6,
    "std": 6.17,
    "opp": "CHI"
   },
   "11575": {
    "half": 1.23,
-   "ppr": 1.28,
+   "ppr": 1.29,
    "std": 1.17,
    "opp": "CHI"
   },
   "12497": {
-   "half": 2.04,
-   "ppr": 2.42,
-   "std": 1.65,
+   "half": 2.05,
+   "ppr": 2.43,
+   "std": 1.66,
    "opp": "PHI"
   },
   "12534": {
-   "half": 7.59,
-   "ppr": 8.11,
-   "std": 7.08,
+   "half": 7.52,
+   "ppr": 8.03,
+   "std": 7.01,
    "opp": "BUF"
   },
   "12658": {
@@ -692,9 +692,9 @@
    "opp": "CHI"
   },
   "4943": {
-   "half": 16.48,
-   "ppr": 16.48,
-   "std": 16.48,
+   "half": 16.59,
+   "ppr": 16.59,
+   "std": 16.59,
    "opp": "PHI"
   },
   "5906": {
@@ -704,33 +704,33 @@
    "opp": "CHI"
   },
   "8134": {
-   "half": 9.13,
-   "ppr": 11.07,
+   "half": 9.12,
+   "ppr": 11.06,
    "std": 7.19,
    "opp": "CHI"
   },
   "8138": {
-   "half": 18.66,
-   "ppr": 19.35,
-   "std": 17.96,
+   "half": 18.75,
+   "ppr": 19.44,
+   "std": 18.05,
    "opp": "CHI"
   },
   "11435": {
-   "half": 5.56,
-   "ppr": 5.9,
-   "std": 5.21,
+   "half": 5.57,
+   "ppr": 5.92,
+   "std": 5.22,
    "opp": "PHI"
   },
   "11577": {
-   "half": 2.21,
-   "ppr": 2.67,
-   "std": 1.74,
+   "half": 2.22,
+   "ppr": 2.69,
+   "std": 1.75,
    "opp": "SEA"
   },
   "12267": {
-   "half": 1.33,
-   "ppr": 1.65,
-   "std": 1.0,
+   "half": 1.31,
+   "ppr": 1.64,
+   "std": 0.99,
    "opp": "BUF"
   },
   "13079": {
@@ -740,63 +740,63 @@
    "opp": "BUF"
   },
   "13294": {
-   "half": 4.51,
-   "ppr": 6.02,
-   "std": 2.99,
+   "half": 4.53,
+   "ppr": 6.05,
+   "std": 3.0,
    "opp": "SEA"
   },
   "6918": {
-   "half": 1.75,
-   "ppr": 1.98,
-   "std": 1.51,
+   "half": 1.73,
+   "ppr": 1.96,
+   "std": 1.49,
    "opp": "BUF"
   },
   "8177": {
-   "half": 0.67,
+   "half": 0.68,
    "ppr": 0.89,
    "std": 0.46,
    "opp": "SEA"
   },
   "11557": {
-   "half": 10.54,
-   "ppr": 10.54,
-   "std": 10.54,
+   "half": 10.63,
+   "ppr": 10.63,
+   "std": 10.63,
    "opp": "SEA"
   },
   "13322": {
-   "half": 4.71,
-   "ppr": 6.01,
-   "std": 3.42,
+   "half": 4.68,
+   "ppr": 5.98,
+   "std": 3.38,
    "opp": "BUF"
   },
   "1339": {
-   "half": 2.06,
-   "ppr": 2.75,
-   "std": 1.37,
+   "half": 2.07,
+   "ppr": 2.76,
+   "std": 1.38,
    "opp": "SEA"
   },
   "13411": {
-   "half": 3.43,
-   "ppr": 4.07,
-   "std": 2.79,
+   "half": 3.4,
+   "ppr": 4.03,
+   "std": 2.76,
    "opp": "BUF"
   },
   "4039": {
-   "half": 5.31,
-   "ppr": 6.3,
-   "std": 4.31,
+   "half": 5.33,
+   "ppr": 6.33,
+   "std": 4.34,
    "opp": "PHI"
   },
   "6790": {
-   "half": 12.22,
-   "ppr": 13.48,
-   "std": 10.97,
+   "half": 12.11,
+   "ppr": 13.37,
+   "std": 10.86,
    "opp": "BUF"
   },
   "8676": {
-   "half": 4.67,
-   "ppr": 5.56,
-   "std": 3.78,
+   "half": 4.69,
+   "ppr": 5.57,
+   "std": 3.8,
    "opp": "PHI"
   },
   "10218": {
@@ -878,7 +878,7 @@
    "opp": "TB"
   },
   "13405": {
-   "half": 1.95,
+   "half": 1.94,
    "ppr": 2.16,
    "std": 1.73,
    "opp": "GB"
@@ -897,8 +897,8 @@
   },
   "13827": {
    "half": 1.05,
-   "ppr": 1.29,
-   "std": 0.8,
+   "ppr": 1.3,
+   "std": 0.81,
    "opp": "MIA"
   },
   "3200": {
@@ -914,8 +914,8 @@
    "opp": "DAL"
   },
   "4144": {
-   "half": 4.92,
-   "ppr": 6.02,
+   "half": 4.93,
+   "ppr": 6.04,
    "std": 3.83,
    "opp": "MIA"
   },
@@ -1226,8 +1226,8 @@
    "opp": "WAS"
   },
   "8117": {
-   "half": 1.79,
-   "ppr": 2.18,
+   "half": 1.8,
+   "ppr": 2.19,
    "std": 1.41,
    "opp": "GB"
   },
@@ -1256,7 +1256,7 @@
    "opp": "DEN"
   },
   "8204": {
-   "half": 1.43,
+   "half": 1.44,
    "ppr": 1.68,
    "std": 1.19,
    "opp": "MIA"
@@ -1286,9 +1286,9 @@
    "opp": "MIN"
   },
   "11370": {
-   "half": 3.83,
+   "half": 3.82,
    "ppr": 4.45,
-   "std": 3.2,
+   "std": 3.19,
    "opp": "MIA"
   },
   "11433": {
@@ -1413,7 +1413,7 @@
   },
   "13013": {
    "half": 1.92,
-   "ppr": 2.36,
+   "ppr": 2.37,
    "std": 1.48,
    "opp": "MIA"
   },
@@ -1562,9 +1562,9 @@
    "opp": "GB"
   },
   "8172": {
-   "half": 4.7,
-   "ppr": 6.16,
-   "std": 3.25,
+   "half": 4.72,
+   "ppr": 6.18,
+   "std": 3.26,
    "opp": "GB"
   },
   "8208": {
@@ -1778,8 +1778,8 @@
    "opp": "NYG"
   },
   "13338": {
-   "half": 3.64,
-   "ppr": 4.43,
+   "half": 3.65,
+   "ppr": 4.44,
    "std": 2.86,
    "opp": "GB"
   },
@@ -1826,9 +1826,9 @@
    "opp": "PIT"
   },
   "5850": {
-   "half": 15.28,
-   "ppr": 16.64,
-   "std": 13.92,
+   "half": 15.23,
+   "ppr": 16.6,
+   "std": 13.86,
    "opp": "MIA"
   },
   "5857": {
@@ -1850,9 +1850,9 @@
    "opp": "CAR"
   },
   "6804": {
-   "half": 21.26,
-   "ppr": 21.26,
-   "std": 21.26,
+   "half": 21.27,
+   "ppr": 21.27,
+   "std": 21.27,
    "opp": "MIA"
   },
   "6865": {
@@ -1946,9 +1946,9 @@
    "opp": "TB"
   },
   "12501": {
-   "half": 15.5,
-   "ppr": 17.97,
-   "std": 13.03,
+   "half": 15.53,
+   "ppr": 18.01,
+   "std": 13.05,
    "opp": "MIA"
   },
   "12503": {
@@ -1982,9 +1982,9 @@
    "opp": "ARI"
   },
   "13311": {
-   "half": 4.47,
-   "ppr": 5.55,
-   "std": 3.39,
+   "half": 4.48,
+   "ppr": 5.57,
+   "std": 3.4,
    "opp": "GB"
   },
   "13394": {
@@ -2114,9 +2114,9 @@
    "opp": "WAS"
   },
   "8167": {
-   "half": 15.13,
-   "ppr": 17.26,
-   "std": 13.01,
+   "half": 15.16,
+   "ppr": 17.29,
+   "std": 13.03,
    "opp": "MIA"
   },
   "8180": {
@@ -2180,8 +2180,8 @@
    "opp": "BAL"
   },
   "12482": {
-   "half": 5.2,
-   "ppr": 6.28,
+   "half": 5.21,
+   "ppr": 6.3,
    "std": 4.12,
    "opp": "MIA"
   },
@@ -2198,9 +2198,9 @@
    "opp": "LV"
   },
   "12495": {
-   "half": 8.97,
-   "ppr": 9.85,
-   "std": 8.09,
+   "half": 8.94,
+   "ppr": 9.83,
+   "std": 8.06,
    "opp": "GB"
   },
   "12498": {
@@ -2228,9 +2228,9 @@
    "opp": "MIN"
   },
   "13296": {
-   "half": 8.23,
-   "ppr": 9.91,
-   "std": 6.55,
+   "half": 8.25,
+   "ppr": 9.94,
+   "std": 6.57,
    "opp": "GB"
   },
   "13297": {
