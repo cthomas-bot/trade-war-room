@@ -68,11 +68,12 @@
     {
       "sleeperId": "13272",
       "name": "Carson Beck",
-      "note": "He is the backup behind Kedon Slovis for Arizona's Dec. 20 game vs. the Jets and remains questionable (back) on Sleeper as of Dec. 20.",
-      "tag": "role_down",
-      "redraftAdj": 0.4,
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:24 PM PT Dec 20. Earlier: He is the backup behind Kedon Slovis for Arizona's Dec. 20 game vs. the Jets and remains questionable (back) on Sleeper as of Dec. 20.",
+      "tag": "injury",
+      "redraftAdj": 1.0,
       "dynastyAdj": 0.97,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "11557",
@@ -808,14 +809,14 @@
       "tag": "injury"
     },
     {
-      "auto": true,
-      "dynastyAdj": 0.98,
-      "name": "Josh Jacobs",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Jacobs reportedly missed Thursday's practice, Dec 17, with an illness on top of finger and quad issues (single source, unconfirmed). He is questionable on Sleeper for Week 15 vs. Miami.",
-      "redraftAdj": 1.0,
       "sleeperId": "5850",
-      "status": null,
-      "tag": "injury"
+      "name": "Josh Jacobs",
+      "note": "Sleeper now lists him questionable (illness) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 0.98,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "auto": true,
@@ -926,7 +927,117 @@
       "sleeperId": "9997",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "11566",
+      "name": "Jayden Daniels",
+      "note": "Sleeper now lists him questionable (arm) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "11643",
+      "name": "Jaylen Wright",
+      "note": "Sleeper now lists him questionable (shoulder) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "12518",
+      "name": "Tyler Warren",
+      "note": "Sleeper now lists him questionable (concussion) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "12533",
+      "name": "Jacory Croskey-Merritt",
+      "note": "Sleeper now lists him questionable (undisclosed) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "13275",
+      "name": "Ty Simpson",
+      "note": "Sleeper now lists him out (coach's decision) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "13279",
+      "name": "Carnell Tate",
+      "note": "Sleeper now lists him out (ankle) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "5995",
+      "name": "Justice Hill",
+      "note": "Sleeper now lists him questionable (concussion) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "8110",
+      "name": "Jake Ferguson",
+      "note": "Sleeper now lists him out (knee - mcl) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "8112",
+      "name": "Drake London",
+      "note": "Sleeper now lists him out (concussion) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "9224",
+      "name": "Chase Brown",
+      "note": "Sleeper now lists him questionable (ankle) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "9509",
+      "name": "Bijan Robinson",
+      "note": "Sleeper now lists him questionable (knee) as of 2:24 PM PT Dec 20.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "10:23 AM PT Dec 20"
+  "statusChecked": "2:24 PM PT Dec 20"
 }
