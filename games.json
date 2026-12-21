@@ -1,8 +1,87 @@
 {
  "season": "2026",
  "week": 15,
- "updated": "2026-12-20 4:45 PM PT",
+ "updated": "2026-12-20 10:27 PM PT",
  "games": [
+  {
+   "id": "401873139",
+   "kickoff": "2026-12-22T01:15Z",
+   "state": "pre",
+   "home": "KC",
+   "away": "NE",
+   "homeScore": "0",
+   "awayScore": "0",
+   "venue": "Arrowhead Stadium",
+   "tv": "ESPN",
+   "details": "KC -10.5",
+   "total": 37.5,
+   "fav": "KC",
+   "spread": 10.5,
+   "homeML": null,
+   "awayML": null,
+   "homeImplied": 24.0,
+   "awayImplied": 13.5,
+   "weather": {
+    "roof": "open",
+    "temp": 55.1,
+    "precip": 0,
+    "code": 2,
+    "wind": 20.6,
+    "night": true
+   }
+  },
+  {
+   "id": "401873124",
+   "kickoff": "2026-12-18T01:15Z",
+   "state": "post",
+   "home": "LAC",
+   "away": "SF",
+   "homeScore": "21",
+   "awayScore": "31",
+   "venue": "SoFi Stadium",
+   "tv": "Prime Video",
+   "weather": {
+    "roof": "dome"
+   }
+  },
+  {
+   "id": "401873125",
+   "kickoff": "2026-12-19T22:00Z",
+   "state": "post",
+   "home": "PHI",
+   "away": "SEA",
+   "homeScore": "17",
+   "awayScore": "25",
+   "venue": "Lincoln Financial Field",
+   "tv": "Fox",
+   "weather": {
+    "roof": "open",
+    "temp": 37.1,
+    "precip": 0,
+    "code": 3,
+    "wind": 4.0,
+    "night": false
+   }
+  },
+  {
+   "id": "401873126",
+   "kickoff": "2026-12-20T01:20Z",
+   "state": "post",
+   "home": "BUF",
+   "away": "CHI",
+   "homeScore": "34",
+   "awayScore": "28",
+   "venue": "Highmark Stadium",
+   "tv": "CBS",
+   "weather": {
+    "roof": "open",
+    "temp": 31.3,
+    "precip": 3,
+    "code": 3,
+    "wind": 7.2,
+    "night": true
+   }
+  },
   {
    "id": "401873133",
    "kickoff": "2026-12-20T18:00Z",
@@ -205,102 +284,15 @@
   {
    "id": "401873138",
    "kickoff": "2026-12-21T01:20Z",
-   "state": "pre",
+   "state": "post",
    "home": "MIN",
    "away": "DET",
-   "homeScore": "0",
-   "awayScore": "0",
+   "homeScore": "24",
+   "awayScore": "27",
    "venue": "U.S. Bank Stadium",
    "tv": "NBC",
-   "details": "MIN -4.5",
-   "total": 46.5,
-   "fav": "MIN",
-   "spread": 4.5,
-   "homeML": null,
-   "awayML": null,
-   "homeImplied": 25.5,
-   "awayImplied": 21.0,
    "weather": {
     "roof": "dome"
-   }
-  },
-  {
-   "id": "401873124",
-   "kickoff": "2026-12-18T01:15Z",
-   "state": "post",
-   "home": "LAC",
-   "away": "SF",
-   "homeScore": "21",
-   "awayScore": "31",
-   "venue": "SoFi Stadium",
-   "tv": "Prime Video",
-   "weather": {
-    "roof": "dome"
-   }
-  },
-  {
-   "id": "401873125",
-   "kickoff": "2026-12-19T22:00Z",
-   "state": "post",
-   "home": "PHI",
-   "away": "SEA",
-   "homeScore": "17",
-   "awayScore": "25",
-   "venue": "Lincoln Financial Field",
-   "tv": "Fox",
-   "weather": {
-    "roof": "open",
-    "temp": 37.1,
-    "precip": 0,
-    "code": 3,
-    "wind": 4.0,
-    "night": false
-   }
-  },
-  {
-   "id": "401873126",
-   "kickoff": "2026-12-20T01:20Z",
-   "state": "post",
-   "home": "BUF",
-   "away": "CHI",
-   "homeScore": "34",
-   "awayScore": "28",
-   "venue": "Highmark Stadium",
-   "tv": "CBS",
-   "weather": {
-    "roof": "open",
-    "temp": 31.3,
-    "precip": 3,
-    "code": 3,
-    "wind": 7.2,
-    "night": true
-   }
-  },
-  {
-   "id": "401873139",
-   "kickoff": "2026-12-22T01:15Z",
-   "state": "pre",
-   "home": "KC",
-   "away": "NE",
-   "homeScore": "0",
-   "awayScore": "0",
-   "venue": "Arrowhead Stadium",
-   "tv": "ESPN",
-   "details": "KC -10.5",
-   "total": 37.5,
-   "fav": "KC",
-   "spread": 10.5,
-   "homeML": null,
-   "awayML": null,
-   "homeImplied": 24.0,
-   "awayImplied": 13.5,
-   "weather": {
-    "roof": "open",
-    "temp": 55.5,
-    "precip": 0,
-    "code": 3,
-    "wind": 20.2,
-    "night": true
    }
   }
  ],
@@ -804,9 +796,9 @@
    "opp": "MIA"
   },
   "4199": {
-   "half": 9.45,
-   "ppr": 10.63,
-   "std": 8.26,
+   "half": 9.51,
+   "ppr": 10.69,
+   "std": 8.32,
    "opp": "DET"
   },
   "4443": {
@@ -840,9 +832,9 @@
    "opp": "LAR"
   },
   "6794": {
-   "half": 15.97,
-   "ppr": 19.22,
-   "std": 12.73,
+   "half": 16.07,
+   "ppr": 19.32,
+   "std": 12.82,
    "opp": "DET"
   },
   "6806": {
@@ -858,9 +850,9 @@
    "opp": "LV"
   },
   "6931": {
-   "half": 1.23,
-   "ppr": 1.54,
-   "std": 0.92,
+   "half": 1.24,
+   "ppr": 1.55,
+   "std": 0.93,
    "opp": "DET"
   },
   "7526": {
@@ -870,9 +862,9 @@
    "opp": "LV"
   },
   "7547": {
-   "half": 15.42,
-   "ppr": 18.87,
-   "std": 11.97,
+   "half": 15.44,
+   "ppr": 18.9,
+   "std": 11.99,
    "opp": "MIN"
   },
   "7588": {
@@ -980,7 +972,7 @@
   "13121": {
    "half": 0.54,
    "ppr": 0.68,
-   "std": 0.4,
+   "std": 0.41,
    "opp": "DET"
   },
   "13200": {
@@ -1032,9 +1024,9 @@
    "opp": "HOU"
   },
   "3163": {
-   "half": 15.42,
-   "ppr": 15.42,
-   "std": 15.42,
+   "half": 15.44,
+   "ppr": 15.44,
+   "std": 15.44,
    "opp": "MIN"
   },
   "4035": {
@@ -1116,9 +1108,9 @@
    "opp": "ATL"
   },
   "8148": {
-   "half": 10.77,
-   "ppr": 12.58,
-   "std": 8.97,
+   "half": 10.79,
+   "ppr": 12.6,
+   "std": 8.98,
    "opp": "MIN"
   },
   "8168": {
@@ -1158,9 +1150,9 @@
    "opp": "NO"
   },
   "10859": {
-   "half": 7.95,
-   "ppr": 9.92,
-   "std": 5.97,
+   "half": 7.96,
+   "ppr": 9.94,
+   "std": 5.98,
    "opp": "MIN"
   },
   "11186": {
@@ -1404,7 +1396,7 @@
    "opp": "NYJ"
   },
   "7891": {
-   "half": 1.23,
+   "half": 1.24,
    "ppr": 1.6,
    "std": 0.87,
    "opp": "MIN"
@@ -1482,9 +1474,9 @@
    "opp": "LV"
   },
   "9756": {
-   "half": 8.27,
-   "ppr": 9.86,
-   "std": 6.68,
+   "half": 8.31,
+   "ppr": 9.91,
+   "std": 6.72,
    "opp": "DET"
   },
   "9997": {
@@ -1524,9 +1516,9 @@
    "opp": "JAX"
   },
   "11237": {
-   "half": 3.6,
-   "ppr": 3.97,
-   "std": 3.23,
+   "half": 3.59,
+   "ppr": 3.96,
+   "std": 3.22,
    "opp": "MIN"
   },
   "11510": {
@@ -1584,9 +1576,9 @@
    "opp": "LV"
   },
   "12496": {
-   "half": 3.22,
-   "ppr": 3.98,
-   "std": 2.47,
+   "half": 3.24,
+   "ppr": 4.0,
+   "std": 2.49,
    "opp": "DET"
   },
   "12500": {
@@ -1752,9 +1744,9 @@
    "opp": "LAR"
   },
   "8408": {
-   "half": 9.27,
-   "ppr": 9.84,
-   "std": 8.69,
+   "half": 9.33,
+   "ppr": 9.91,
+   "std": 8.75,
    "opp": "DET"
   },
   "9487": {
@@ -1800,9 +1792,9 @@
    "opp": "JAX"
   },
   "1166": {
-   "half": 18.06,
-   "ppr": 18.06,
-   "std": 18.06,
+   "half": 18.27,
+   "ppr": 18.27,
+   "std": 18.27,
    "opp": "DET"
   },
   "11834": {
@@ -1824,9 +1816,9 @@
    "opp": "TEN"
   },
   "13075": {
-   "half": 1.54,
-   "ppr": 1.87,
-   "std": 1.22,
+   "half": 1.55,
+   "ppr": 1.88,
+   "std": 1.23,
    "opp": "DET"
   },
   "13270": {
@@ -1992,9 +1984,9 @@
    "opp": "LAR"
   },
   "9221": {
-   "half": 19.85,
-   "ppr": 21.96,
-   "std": 17.73,
+   "half": 19.8,
+   "ppr": 21.92,
+   "std": 17.68,
    "opp": "MIN"
   },
   "9758": {
@@ -2118,9 +2110,9 @@
    "opp": "ARI"
   },
   "5844": {
-   "half": 9.42,
-   "ppr": 11.8,
-   "std": 7.05,
+   "half": 9.48,
+   "ppr": 11.86,
+   "std": 7.1,
    "opp": "DET"
   },
   "6001": {
