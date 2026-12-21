@@ -66,19 +66,19 @@
    "t": "SEA"
   },
   "11557": {
-   "changed": "2026-12-20T00:58:45.523192+00:00",
+   "changed": "2026-12-21T18:58:31.362437+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.95,
     "name": "Joe Milton",
-    "note": "Sleeper now lists him questionable (ankle) as of 4:58 PM PT Dec 19. Earlier: Nick Sirianni said Dec. 15 that Milton stays Philadelphia's starter for today's Dec. 19 game vs. Seattle. He is a low-end option after scoring 2.96 half-PPR points in the 27-0 loss to the Colts.",
-    "redraftAdj": 0.9,
+    "note": "Sleeper's depth chart now has him as PHI's backup QB as of 10:58 AM PT Dec 21.",
+    "redraftAdj": 0.8,
     "sleeperId": "11557",
     "status": "Questionable",
-    "tag": "injury"
+    "tag": "role_down"
    },
    "i": "Questionable",
-   "qb1": true,
+   "qb1": false,
    "t": "PHI"
   },
   "11560": {
@@ -166,16 +166,6 @@
   },
   "11584": {
    "changed": "2026-12-18T18:55:48.406072+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 0.8,
-    "name": "Bucky Irving",
-    "note": "Sleeper now lists him out (ankle) as of 10:55 AM PT Dec 18. Earlier: He is still questionable (ankle) on Sleeper after being excused Dec 16 following posts that hinted at retirement. A later social post reading 'see you guys tomorrow' suggests he may be back (unconfirmed), and his Week 15 status vs. New Orleans is still unclear.",
-    "redraftAdj": 0.45,
-    "sleeperId": "11584",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "TB"
@@ -537,16 +527,6 @@
   },
   "12512": {
    "changed": "2026-12-18T18:55:48.406072+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Quinshon Judkins",
-    "note": "Sleeper now lists him out (concussion) as of 10:55 AM PT Dec 18. Earlier: Judkins was still in the concussion protocol and did not practice Wednesday, Dec 16, per Todd Monken. He is questionable on Sleeper, and no Thursday upgrade was found, so he is trending toward missing Week 15 vs. Chicago.",
-    "redraftAdj": 0.65,
-    "sleeperId": "12512",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "CLE"
@@ -1419,16 +1399,6 @@
   },
   "6770": {
    "changed": "2026-12-18T18:55:48.406072+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Joe Burrow",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 10:55 AM PT Dec 18. Earlier: He is listed questionable (ribs) on Sleeper as of Dec. 18. No Week 15 practice participation details could be confirmed, so his status for Sunday is unconfirmed.",
-    "redraftAdj": 1.0,
-    "sleeperId": "6770",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": true,
    "t": "CIN"
@@ -1471,16 +1441,6 @@
   },
   "6803": {
    "changed": "2026-12-18T18:55:48.406072+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Brandon Aiyuk",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 10:55 AM PT Dec 18. Earlier: He is still on Washington's practice squad, and no elevation for Week 15 vs. Atlanta was found as of early Dec 18. The team said it would decide Friday, and Sleeper lists him questionable (undisclosed).",
-    "redraftAdj": 1.0,
-    "sleeperId": "6803",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "WAS"
@@ -1511,9 +1471,19 @@
    "t": "PIT"
   },
   "6904": {
-   "changed": "2026-11-11T16:00:32.614090+00:00",
+   "changed": "2026-12-21T18:58:31.362437+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.05,
+    "name": "Jalen Hurts",
+    "note": "Sleeper's depth chart now has him as PHI's starting QB as of 10:58 AM PT Dec 21.",
+    "redraftAdj": 1.2,
+    "sleeperId": "6904",
+    "status": "IR",
+    "tag": "role_up"
+   },
    "i": "IR",
-   "qb1": false,
+   "qb1": true,
    "t": "PHI"
   },
   "7002": {
@@ -1602,16 +1572,6 @@
   },
   "7553": {
    "changed": "2026-12-18T18:55:48.406072+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Kyle Pitts Sr.",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 10:55 AM PT Dec 18. Earlier: Pitts (foot) is still questionable on Sleeper as of Dec. 18, after an unconfirmed limited practice on Wednesday, Dec. 16. No Thursday update was found; he played through the same foot issue in Week 14 after a Thursday DNP.",
-    "redraftAdj": 1.0,
-    "sleeperId": "7553",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "ATL"
