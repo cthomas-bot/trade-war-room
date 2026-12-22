@@ -469,11 +469,12 @@
     {
       "sleeperId": "6803",
       "name": "Brandon Aiyuk",
-      "note": "He stayed on Washington's practice squad and did not play Dec 20 because of tightness, with Dan Quinn saying he is 'not there yet.' As of Dec 22, no elevation for Week 16 at Minnesota has been reported.",
-      "tag": "role_down",
+      "note": "Sleeper now lists him questionable (lower body) as of 1:58 PM PT Dec 22. Earlier: He stayed on Washington's practice squad and did not play Dec 20 because of tightness, with Dan Quinn saying he is 'not there yet.' As of Dec 22, no elevation for Week 16 at Minnesota has been reported.",
+      "tag": "injury",
       "redraftAdj": 0.6,
       "dynastyAdj": 0.98,
-      "status": ""
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "13301",
@@ -873,7 +874,27 @@
       "sleeperId": "9501",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "6770",
+      "name": "Joe Burrow",
+      "note": "Sleeper now lists him questionable (undisclosed) as of 1:58 PM PT Dec 22.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "8167",
+      "name": "Christian Watson",
+      "note": "Sleeper now lists him questionable (quadriceps) as of 1:58 PM PT Dec 22.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "8:47 AM PT Dec 22"
+  "statusChecked": "1:58 PM PT Dec 22"
 }
