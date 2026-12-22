@@ -8,18 +8,18 @@
    "t": "LV"
   },
   "10218": {
-   "changed": "2026-12-18T22:48:49.213625+00:00",
+   "changed": "2026-12-22T01:26:46.075289+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Xavier Hutchinson",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Hutchinson (hip) was limited in practice Thursday, Dec 17, and is questionable on Sleeper for Sunday against Jacksonville. He drew 10 targets in Week 14.",
-    "redraftAdj": 1.0,
+    "note": "Sleeper now lists him questionable (hip) as of 5:26 PM PT Dec 21.",
+    "redraftAdj": 0.98,
     "sleeperId": "10218",
-    "status": null,
+    "status": "Questionable",
     "tag": "injury"
    },
-   "i": null,
+   "i": "Questionable",
    "qb1": null,
    "t": "HOU"
   },
@@ -54,8 +54,18 @@
    "t": "DET"
   },
   "11292": {
-   "changed": "2026-12-13T17:46:03.227318+00:00",
-   "i": "Questionable",
+   "changed": "2026-12-22T01:26:46.075289+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Tommy DeVito",
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 5:26 PM PT Dec 21. Earlier: He is expected to start tonight's Dec. 21 Monday game at Kansas City for the injured Drake Maye while playing through a rib injury. He remains questionable on Sleeper.",
+    "redraftAdj": 1.0,
+    "sleeperId": "11292",
+    "status": null,
+    "tag": "injury"
+   },
+   "i": null,
    "qb1": true,
    "t": "NE"
   },
@@ -186,16 +196,6 @@
   },
   "11604": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Brock Bowers",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Bowers (ankle) was limited Wednesday, Dec. 16, and is expected to be ready for Sunday's game against Denver. No Thursday practice update was found; Sleeper lists him questionable.",
-    "redraftAdj": 1.0,
-    "sleeperId": "11604",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "LV"
@@ -321,16 +321,6 @@
   },
   "11729": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Sione Vaki",
-    "note": "Sleeper now lists him out (concussion) as of 2:48 PM PT Dec 18.",
-    "redraftAdj": 0.9,
-    "sleeperId": "11729",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "DET"
@@ -395,16 +385,6 @@
   },
   "12490": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Bhayshul Tuten",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Tuten (ankle) is still questionable on Sleeper after leading Jacksonville with 20 carries for 79 yards and a TD on Dec 14. No Week 15 practice update was found.",
-    "redraftAdj": 1.0,
-    "sleeperId": "12490",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "JAX"
@@ -450,16 +430,6 @@
   },
   "12500": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.05,
-    "name": "Quinn Ewers",
-    "note": "Sleeper's depth chart now has him as JAX's starting QB as of 2:48 PM PT Dec 18.",
-    "redraftAdj": 1.2,
-    "sleeperId": "12500",
-    "status": "",
-    "tag": "role_up"
-   },
    "i": null,
    "qb1": true,
    "t": "JAX"
@@ -486,16 +456,6 @@
   },
   "12506": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Harold Fannin Jr.",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Fannin (groin) is still questionable on Sleeper as of Dec. 18. His Week 15 practice participation is unconfirmed (no Thursday report was found), so check Friday's final designation.",
-    "redraftAdj": 1.0,
-    "sleeperId": "12506",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "CLE"
@@ -871,16 +831,6 @@
   },
   "13320": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Zachariah Branch",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Branch is questionable (hamstring) on Sleeper as of Dec 17, and no Week 15 practice report was found. Andy Dalton will again start at QB against Washington per Kevin Stefanski, and Jahan Dotson's return was already cutting into Branch's role.",
-    "redraftAdj": 1.0,
-    "sleeperId": "13320",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "ATL"
@@ -947,8 +897,18 @@
    "t": "MIN"
   },
   "13349": {
-   "changed": "2026-10-26T20:47:19.013954+00:00",
-   "i": null,
+   "changed": "2026-12-22T01:26:46.075289+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Eli Stowers",
+    "note": "Sleeper now lists him questionable (ankle) as of 5:26 PM PT Dec 21. Earlier: Dallas Goedert (shoulder) is still Out on Sleeper as of Dec. 21. Stowers led Philadelphia's TEs with 4 catches for 38 yards on 5 targets on Dec. 19, ahead of Zach Ertz (2-12), and keeps the lead role while Goedert is out.",
+    "redraftAdj": 0.98,
+    "sleeperId": "13349",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "PHI"
   },
@@ -1151,16 +1111,6 @@
   },
   "4035": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Alvin Kamara",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18.",
-    "redraftAdj": 1.0,
-    "sleeperId": "4035",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "NO"
@@ -1247,18 +1197,18 @@
    "t": "SEA"
   },
   "4972": {
-   "changed": "2026-12-21T08:55:58.302740+00:00",
+   "changed": "2026-12-22T01:26:46.075289+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Mason Rudolph",
-    "note": "Sleeper now lists him questionable (hamstring) as of 12:55 AM PT Dec 21.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him out (hamstring) as of 5:26 PM PT Dec 21. Earlier: He started Dec. 20 (26-of-43, 209 yds, 1 rush TD; 16.26 half-PPR pts) but Sleeper listed him questionable with a hamstring injury as of 12:55 AM PT Dec. 21. His Week 16 status is unconfirmed, with Drew Allar the backup.",
+    "redraftAdj": 0.85,
     "sleeperId": "4972",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "Out",
    "qb1": true,
    "t": "PIT"
   },
@@ -1506,16 +1456,6 @@
   },
   "7523": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 0.95,
-    "name": "Trevor Lawrence",
-    "note": "Sleeper's depth chart now has him as JAX's backup QB as of 2:48 PM PT Dec 18.",
-    "redraftAdj": 0.8,
-    "sleeperId": "7523",
-    "status": "Out",
-    "tag": "role_down"
-   },
    "i": "Out",
    "qb1": false,
    "t": "JAX"
@@ -1690,16 +1630,6 @@
   },
   "8122": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Zonovan Knight",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Knight (back) remains questionable on Sleeper for Week 15. No practice update was found.",
-    "redraftAdj": 1.0,
-    "sleeperId": "8122",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "ARI"
@@ -1731,9 +1661,18 @@
    "t": "BUF"
   },
   "8135": {
-   "changed": null,
-   "entry": null,
-   "i": null,
+   "changed": "2026-12-22T01:26:46.075289+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Treylon Burks",
+    "note": "Sleeper now lists him doubtful (undisclosed) as of 5:26 PM PT Dec 21.",
+    "redraftAdj": 0.93,
+    "sleeperId": "8135",
+    "status": "Out",
+    "tag": "injury"
+   },
+   "i": "Doubtful",
    "qb1": null,
    "t": "WAS"
   },
@@ -1871,16 +1810,6 @@
   },
   "9221": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Jahmyr Gibbs",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Gibbs (ankle) was limited Wednesday, Dec 16, per the Lions' injury report, and one report says he practiced again Thursday (unconfirmed). He remains questionable on Sleeper but is trending toward playing Week 15 vs. Minnesota.",
-    "redraftAdj": 1.0,
-    "sleeperId": "9221",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "DET"
@@ -1978,24 +1907,34 @@
    "t": "KC"
   },
   "9501": {
-   "changed": "2026-12-18T00:41:37.686741+00:00",
-   "i": "Questionable",
-   "qb1": null,
-   "t": "NE"
-  },
-  "9502": {
-   "changed": "2026-12-18T22:48:49.213625+00:00",
+   "changed": "2026-12-22T01:26:46.075289+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.99,
-    "name": "Tank Dell",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Dell (shoulder) was limited in practice on both Dec 16 and Dec 17 and has been playing through the injury. He is questionable for Sunday against Jacksonville but is expected to play, likely in a limited role.",
+    "dynastyAdj": 1.0,
+    "name": "DeMario Douglas",
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 5:26 PM PT Dec 21. Earlier: He is officially questionable (ankle/hip) for Monday night's Dec 21 game at Kansas City after three limited practices. NBC Sports says he is tentatively on track to play, so check inactives about 90 minutes before the 8:15 ET kickoff.",
     "redraftAdj": 1.0,
-    "sleeperId": "9502",
+    "sleeperId": "9501",
     "status": null,
     "tag": "injury"
    },
    "i": null,
+   "qb1": null,
+   "t": "NE"
+  },
+  "9502": {
+   "changed": "2026-12-22T01:26:46.075289+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.99,
+    "name": "Tank Dell",
+    "note": "Sleeper now lists him questionable (abdomen) as of 5:26 PM PT Dec 21.",
+    "redraftAdj": 0.98,
+    "sleeperId": "9502",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "HOU"
   },
@@ -2072,16 +2011,6 @@
   },
   "9997": {
    "changed": "2026-12-18T22:48:49.213625+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Zay Flowers",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Flowers (foot) was limited in practice Wednesday, Dec 16, per the official report, which corrects an earlier DNP report; one report says he was limited again Thursday. He is questionable for Sunday against Pittsburgh, and the Ravens plan to wait for the rest of the week's practices before deciding.",
-    "redraftAdj": 1.0,
-    "sleeperId": "9997",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "BAL"

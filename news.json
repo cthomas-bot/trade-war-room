@@ -67,11 +67,12 @@
     {
       "sleeperId": "11292",
       "name": "Tommy DeVito",
-      "note": "He is expected to start tonight's Dec. 21 Monday game at Kansas City for the injured Drake Maye while playing through a rib injury. He remains questionable on Sleeper.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 5:26 PM PT Dec 21. Earlier: He is expected to start tonight's Dec. 21 Monday game at Kansas City for the injured Drake Maye while playing through a rib injury. He remains questionable on Sleeper.",
       "tag": "injury",
-      "redraftAdj": 0.95,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "11566",
@@ -85,11 +86,12 @@
     {
       "sleeperId": "4972",
       "name": "Mason Rudolph",
-      "note": "He started Dec. 20 (26-of-43, 209 yds, 1 rush TD; 16.26 half-PPR pts) but Sleeper listed him questionable with a hamstring injury as of 12:55 AM PT Dec. 21. His Week 16 status is unconfirmed, with Drew Allar the backup.",
+      "note": "Sleeper now lists him out (hamstring) as of 5:26 PM PT Dec 21. Earlier: He started Dec. 20 (26-of-43, 209 yds, 1 rush TD; 16.26 half-PPR pts) but Sleeper listed him questionable with a hamstring injury as of 12:55 AM PT Dec. 21. His Week 16 status is unconfirmed, with Drew Allar the backup.",
       "tag": "injury",
       "redraftAdj": 0.85,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": "Out",
+      "auto": true
     },
     {
       "sleeperId": "11557",
@@ -429,11 +431,12 @@
     {
       "sleeperId": "9501",
       "name": "DeMario Douglas",
-      "note": "He is officially questionable (ankle/hip) for Monday night's Dec 21 game at Kansas City after three limited practices. NBC Sports says he is tentatively on track to play, so check inactives about 90 minutes before the 8:15 ET kickoff.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 5:26 PM PT Dec 21. Earlier: He is officially questionable (ankle/hip) for Monday night's Dec 21 game at Kansas City after three limited practices. NBC Sports says he is tentatively on track to play, so check inactives about 90 minutes before the 8:15 ET kickoff.",
       "tag": "injury",
-      "redraftAdj": 0.9,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "6803",
@@ -672,11 +675,12 @@
     {
       "sleeperId": "13349",
       "name": "Eli Stowers",
-      "note": "Dallas Goedert (shoulder) is still Out on Sleeper as of Dec. 21. Stowers led Philadelphia's TEs with 4 catches for 38 yards on 5 targets on Dec. 19, ahead of Zach Ertz (2-12), and keeps the lead role while Goedert is out.",
-      "tag": "role_up",
-      "redraftAdj": 1.05,
-      "dynastyAdj": 1.02,
-      "status": ""
+      "note": "Sleeper now lists him questionable (ankle) as of 5:26 PM PT Dec 21. Earlier: Dallas Goedert (shoulder) is still Out on Sleeper as of Dec. 21. Stowers led Philadelphia's TEs with 4 catches for 38 yards on 5 targets on Dec. 19, ahead of Zach Ertz (2-12), and keeps the lead role while Goedert is out.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "12517",
@@ -697,14 +701,14 @@
       "status": "IR"
     },
     {
-      "auto": true,
-      "dynastyAdj": 1.0,
-      "name": "Xavier Hutchinson",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Hutchinson (hip) was limited in practice Thursday, Dec 17, and is questionable on Sleeper for Sunday against Jacksonville. He drew 10 targets in Week 14.",
-      "redraftAdj": 1.0,
       "sleeperId": "10218",
-      "status": null,
-      "tag": "injury"
+      "name": "Xavier Hutchinson",
+      "note": "Sleeper now lists him questionable (hip) as of 5:26 PM PT Dec 21.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "auto": true,
@@ -907,14 +911,14 @@
       "tag": "injury"
     },
     {
-      "auto": true,
-      "dynastyAdj": 0.99,
-      "name": "Tank Dell",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:48 PM PT Dec 18. Earlier: Dell (shoulder) was limited in practice on both Dec 16 and Dec 17 and has been playing through the injury. He is questionable for Sunday against Jacksonville but is expected to play, likely in a limited role.",
-      "redraftAdj": 1.0,
       "sleeperId": "9502",
-      "status": null,
-      "tag": "injury"
+      "name": "Tank Dell",
+      "note": "Sleeper now lists him questionable (abdomen) as of 5:26 PM PT Dec 21.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 0.99,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "auto": true,
@@ -925,7 +929,17 @@
       "sleeperId": "9997",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "8135",
+      "name": "Treylon Burks",
+      "note": "Sleeper now lists him doubtful (undisclosed) as of 5:26 PM PT Dec 21.",
+      "tag": "injury",
+      "redraftAdj": 0.93,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
     }
   ],
-  "statusChecked": "10:58 AM PT Dec 21"
+  "statusChecked": "5:26 PM PT Dec 21"
 }
