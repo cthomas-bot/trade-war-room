@@ -292,19 +292,19 @@
    "t": "CAR"
   },
   "11648": {
-   "changed": "2026-12-21T02:07:13.623194+00:00",
+   "changed": "2026-12-22T16:47:26.620495+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.95,
     "name": "Kedon Slovis",
-    "note": "Sleeper now lists him out (abdomen) as of 6:07 PM PT Dec 20. Earlier: Mike LaFleur named Slovis the Week 15 starter for today's Dec. 20 game vs. the Jets (announced Dec. 16), with Carson Beck as the backup, and called it a week-to-week decision.",
-    "redraftAdj": 0.9,
+    "note": "Sleeper's depth chart now has him as ARI's backup QB as of 8:47 AM PT Dec 22.",
+    "redraftAdj": 0.8,
     "sleeperId": "11648",
     "status": "Out",
-    "tag": "injury"
+    "tag": "role_down"
    },
    "i": "Out",
-   "qb1": true,
+   "qb1": false,
    "t": "ARI"
   },
   "11655": {
@@ -398,16 +398,6 @@
   },
   "12494": {
    "changed": "2026-12-19T14:12:01.934667+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 0.95,
-    "name": "Kyle McCord",
-    "note": "Sleeper's depth chart now has him as MIA's backup QB as of 6:12 AM PT Dec 19.",
-    "redraftAdj": 0.8,
-    "sleeperId": "12494",
-    "status": "",
-    "tag": "role_down"
-   },
    "i": null,
    "qb1": false,
    "t": "MIA"
@@ -429,9 +419,19 @@
    "t": "MIA"
   },
   "12500": {
-   "changed": "2026-12-18T22:48:49.213625+00:00",
+   "changed": "2026-12-22T16:47:26.620495+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.95,
+    "name": "Quinn Ewers",
+    "note": "Sleeper's depth chart now has him as JAX's backup QB as of 8:47 AM PT Dec 22.",
+    "redraftAdj": 0.8,
+    "sleeperId": "12500",
+    "status": "",
+    "tag": "role_down"
+   },
    "i": null,
-   "qb1": true,
+   "qb1": false,
    "t": "JAX"
   },
   "12501": {
@@ -618,19 +618,19 @@
    "t": "LV"
   },
   "13272": {
-   "changed": "2026-12-20T22:24:47.602330+00:00",
+   "changed": "2026-12-22T16:47:26.620495+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.97,
+    "dynastyAdj": 1.05,
     "name": "Carson Beck",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:24 PM PT Dec 20. Earlier: He is the backup behind Kedon Slovis for Arizona's Dec. 20 game vs. the Jets and remains questionable (back) on Sleeper as of Dec. 20.",
-    "redraftAdj": 1.0,
+    "note": "Sleeper's depth chart now has him as ARI's starting QB as of 8:47 AM PT Dec 22.",
+    "redraftAdj": 1.2,
     "sleeperId": "13272",
-    "status": null,
-    "tag": "injury"
+    "status": "",
+    "tag": "role_up"
    },
    "i": null,
-   "qb1": false,
+   "qb1": true,
    "t": "ARI"
   },
   "13274": {
@@ -1197,19 +1197,19 @@
    "t": "SEA"
   },
   "4972": {
-   "changed": "2026-12-22T01:26:46.075289+00:00",
+   "changed": "2026-12-22T16:47:26.620495+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.95,
     "name": "Mason Rudolph",
-    "note": "Sleeper now lists him out (hamstring) as of 5:26 PM PT Dec 21. Earlier: He started Dec. 20 (26-of-43, 209 yds, 1 rush TD; 16.26 half-PPR pts) but Sleeper listed him questionable with a hamstring injury as of 12:55 AM PT Dec. 21. His Week 16 status is unconfirmed, with Drew Allar the backup.",
-    "redraftAdj": 0.85,
+    "note": "Sleeper's depth chart now has him as PIT's backup QB as of 8:47 AM PT Dec 22.",
+    "redraftAdj": 0.8,
     "sleeperId": "4972",
     "status": "Out",
-    "tag": "injury"
+    "tag": "role_down"
    },
    "i": "Out",
-   "qb1": true,
+   "qb1": false,
    "t": "PIT"
   },
   "4983": {
@@ -1421,19 +1421,19 @@
    "t": "PIT"
   },
   "6904": {
-   "changed": "2026-12-21T18:58:31.362437+00:00",
+   "changed": "2026-12-22T16:47:26.620495+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.05,
+    "dynastyAdj": 0.95,
     "name": "Jalen Hurts",
-    "note": "Sleeper's depth chart now has him as PHI's starting QB as of 10:58 AM PT Dec 21.",
-    "redraftAdj": 1.2,
+    "note": "Sleeper's depth chart now has him as PHI's backup QB as of 8:47 AM PT Dec 22.",
+    "redraftAdj": 0.8,
     "sleeperId": "6904",
     "status": "IR",
-    "tag": "role_up"
+    "tag": "role_down"
    },
    "i": "IR",
-   "qb1": true,
+   "qb1": false,
    "t": "PHI"
   },
   "7002": {
@@ -1455,9 +1455,19 @@
    "t": null
   },
   "7523": {
-   "changed": "2026-12-18T22:48:49.213625+00:00",
+   "changed": "2026-12-22T16:47:26.620495+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.05,
+    "name": "Trevor Lawrence",
+    "note": "Sleeper's depth chart now has him as JAX's starting QB as of 8:47 AM PT Dec 22.",
+    "redraftAdj": 1.2,
+    "sleeperId": "7523",
+    "status": "Out",
+    "tag": "role_up"
+   },
    "i": "Out",
-   "qb1": false,
+   "qb1": true,
    "t": "JAX"
   },
   "7525": {
@@ -1536,8 +1546,18 @@
    "t": "HOU"
   },
   "7571": {
-   "changed": "2026-12-17T02:26:59.788667+00:00",
-   "i": null,
+   "changed": "2026-12-22T16:47:26.620495+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Rashod Bateman",
+    "note": "Sleeper now lists him not active (personal) as of 8:47 AM PT Dec 22.",
+    "redraftAdj": 0.95,
+    "sleeperId": "7571",
+    "status": "Out",
+    "tag": "injury"
+   },
+   "i": "NA",
    "qb1": null,
    "t": "BAL"
   },
