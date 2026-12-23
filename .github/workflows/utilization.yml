@@ -37,5 +37,6 @@ jobs:
             git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
             git rebase --abort 2>/dev/null || true
             sleep 5
+          
           done
           exit 1
