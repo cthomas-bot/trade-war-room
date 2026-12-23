@@ -181,11 +181,12 @@
     {
       "sleeperId": "4147",
       "name": "Samaje Perine",
-      "note": "Perine (3 carries for 5 yards on Dec 20) is the likely beneficiary in Week 16 if Chase Brown's Dec 20 ankle injury keeps him out.",
-      "tag": "role_up",
-      "redraftAdj": 1.08,
+      "note": "Sleeper now lists him questionable (hip) as of 6:21 PM PT Dec 22. Earlier: Perine (3 carries for 5 yards on Dec 20) is the likely beneficiary in Week 16 if Chase Brown's Dec 20 ankle injury keeps him out.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": ""
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "5995",
@@ -479,11 +480,12 @@
     {
       "sleeperId": "13301",
       "name": "Antonio Williams",
-      "note": "He started with Dyami Brown out and posted 4-46-1 on 5 targets Dec 20 vs. Atlanta, per Sleeper box score data. He is off the injury report after his knee issue.",
-      "tag": "role_up",
-      "redraftAdj": 1.1,
-      "dynastyAdj": 1.02,
-      "status": ""
+      "note": "Sleeper now lists him questionable (knee) as of 6:21 PM PT Dec 22. Earlier: He started with Dyami Brown out and posted 4-46-1 on 5 targets Dec 20 vs. Atlanta, per Sleeper box score data. He is off the injury report after his knee issue.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "13670",
@@ -836,14 +838,14 @@
       "tag": "injury"
     },
     {
-      "auto": true,
-      "dynastyAdj": 1.0,
-      "name": "T.J. Hockenson",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:07 PM PT Dec 20. Earlier: Hockenson (chest/illness) is still questionable for Sunday night's Dec. 20 game vs. Detroit after limited practices Thursday and Friday; he is expected to play, but his status will be confirmed about 90 minutes before the 8:20 PM ET kickoff. Ben Yurosek and Devin Culp would take the TE snaps if he sits.",
-      "redraftAdj": 1.0,
       "sleeperId": "5844",
-      "status": null,
-      "tag": "injury"
+      "name": "T.J. Hockenson",
+      "note": "Sleeper now lists him questionable (chest) as of 6:21 PM PT Dec 22.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "auto": true,
@@ -894,7 +896,27 @@
       "dynastyAdj": 1.0,
       "status": "Questionable",
       "auto": true
+    },
+    {
+      "sleeperId": "2449",
+      "name": "Stefon Diggs",
+      "note": "Sleeper now lists him questionable (knee) as of 6:21 PM PT Dec 22.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "4199",
+      "name": "Aaron Jones Sr.",
+      "note": "Sleeper now lists him questionable (knee) as of 6:21 PM PT Dec 22.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "1:58 PM PT Dec 22"
+  "statusChecked": "6:21 PM PT Dec 22"
 }

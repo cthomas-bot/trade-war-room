@@ -756,18 +756,18 @@
    "t": "CLE"
   },
   "13301": {
-   "changed": "2026-12-20T18:23:41.575410+00:00",
+   "changed": "2026-12-23T02:21:54.391566+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.02,
+    "dynastyAdj": 1.0,
     "name": "Antonio Williams",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 10:23 AM PT Dec 20. Earlier: He is questionable (knee, post-meniscus surgery) for Sunday, Dec 20 vs. Atlanta but went from limited to a full practice on Friday, Dec 18, per the Commanders' report, and GM Adam Peters was optimistic he plays. Dyami Brown is out, so Williams should step into a starting role if active.",
-    "redraftAdj": 1.0,
+    "note": "Sleeper now lists him questionable (knee) as of 6:21 PM PT Dec 22. Earlier: He started with Dyami Brown out and posted 4-46-1 on 5 targets Dec 20 vs. Atlanta, per Sleeper box score data. He is off the injury report after his knee issue.",
+    "redraftAdj": 0.98,
     "sleeperId": "13301",
-    "status": null,
+    "status": "Questionable",
     "tag": "injury"
    },
-   "i": null,
+   "i": "Questionable",
    "qb1": null,
    "t": "WAS"
   },
@@ -920,16 +920,6 @@
   },
   "13402": {
    "changed": "2026-12-20T00:58:45.523192+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 0.95,
-    "name": "Skyler Bell",
-    "note": "Sleeper now lists him out (coach's decision) as of 4:58 PM PT Dec 19. Earlier: Bell was a coach's-decision inactive on Dec 13 while Keon Coleman played 51 snaps. He has no injury designation for Saturday's Dec 19 game against Chicago, but his role is uncertain.",
-    "redraftAdj": 0.9,
-    "sleeperId": "13402",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "BUF"
@@ -1047,8 +1037,18 @@
    "t": "JAX"
   },
   "2449": {
-   "changed": "2026-11-27T02:11:04.120406+00:00",
-   "i": null,
+   "changed": "2026-12-23T02:21:54.391566+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Stefon Diggs",
+    "note": "Sleeper now lists him questionable (knee) as of 6:21 PM PT Dec 22.",
+    "redraftAdj": 0.98,
+    "sleeperId": "2449",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "WAS"
   },
@@ -1128,24 +1128,34 @@
    "t": "KC"
   },
   "4147": {
-   "changed": "2026-12-20T18:23:41.575410+00:00",
+   "changed": "2026-12-23T02:21:54.391566+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.98,
+    "dynastyAdj": 1.0,
     "name": "Samaje Perine",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 10:23 AM PT Dec 20. Earlier: Perine (hip) is questionable for Week 15. One report says he missed Friday's practice after a limited Thursday (unconfirmed for this week).",
-    "redraftAdj": 1.0,
+    "note": "Sleeper now lists him questionable (hip) as of 6:21 PM PT Dec 22. Earlier: Perine (3 carries for 5 yards on Dec 20) is the likely beneficiary in Week 16 if Chase Brown's Dec 20 ankle injury keeps him out.",
+    "redraftAdj": 0.98,
     "sleeperId": "4147",
-    "status": null,
+    "status": "Questionable",
     "tag": "injury"
    },
-   "i": null,
+   "i": "Questionable",
    "qb1": null,
    "t": "CIN"
   },
   "4199": {
-   "changed": "2026-10-30T18:56:59.888718+00:00",
-   "i": null,
+   "changed": "2026-12-23T02:21:54.391566+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Aaron Jones Sr.",
+    "note": "Sleeper now lists him questionable (knee) as of 6:21 PM PT Dec 22.",
+    "redraftAdj": 0.98,
+    "sleeperId": "4199",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "MIN"
   },
@@ -1164,16 +1174,6 @@
   },
   "4866": {
    "changed": "2026-12-20T00:58:45.523192+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Saquon Barkley",
-    "note": "Sleeper now lists him out (shoulder) as of 4:58 PM PT Dec 19.",
-    "redraftAdj": 0.9,
-    "sleeperId": "4866",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "PHI"
@@ -1252,18 +1252,18 @@
    "t": "DEN"
   },
   "5844": {
-   "changed": "2026-12-21T02:07:13.623194+00:00",
+   "changed": "2026-12-23T02:21:54.391566+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "T.J. Hockenson",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:07 PM PT Dec 20. Earlier: Hockenson (chest/illness) is still questionable for Sunday night's Dec. 20 game vs. Detroit after limited practices Thursday and Friday; he is expected to play, but his status will be confirmed about 90 minutes before the 8:20 PM ET kickoff. Ben Yurosek and Devin Culp would take the TE snaps if he sits.",
-    "redraftAdj": 1.0,
+    "note": "Sleeper now lists him questionable (chest) as of 6:21 PM PT Dec 22.",
+    "redraftAdj": 0.98,
     "sleeperId": "5844",
-    "status": null,
+    "status": "Questionable",
     "tag": "injury"
    },
-   "i": null,
+   "i": "Questionable",
    "qb1": null,
    "t": "MIN"
   },
@@ -1492,16 +1492,6 @@
   },
   "7525": {
    "changed": "2026-12-20T00:58:45.523192+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "DeVonta Smith",
-    "note": "Sleeper now lists him questionable (back) as of 4:58 PM PT Dec 19.",
-    "redraftAdj": 0.98,
-    "sleeperId": "7525",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": null,
    "t": "PHI"
@@ -1602,16 +1592,6 @@
   },
   "7611": {
    "changed": "2026-12-19T22:10:27.952628+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Rhamondre Stevenson",
-    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 2:10 PM PT Dec 19. Earlier: Stevenson (knee) was limited in practice Thursday, Dec 17, and is questionable on Sleeper for Monday's Dec 21 game at Kansas City. A report of an estimated limited Friday session is unconfirmed.",
-    "redraftAdj": 1.0,
-    "sleeperId": "7611",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "NE"
@@ -1773,16 +1753,6 @@
   },
   "8154": {
    "changed": "2026-12-19T22:10:27.952628+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Brian Robinson Jr.",
-    "note": "Cleared: no longer on Sleeper's injury report (was on injured reserve) as of 2:10 PM PT Dec 19.",
-    "redraftAdj": 0.98,
-    "sleeperId": "8154",
-    "status": null,
-    "tag": "injury"
-   },
    "i": null,
    "qb1": null,
    "t": "ATL"
@@ -2019,16 +1989,6 @@
   },
   "9753": {
    "changed": "2026-12-20T00:58:45.523192+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Zach Charbonnet",
-    "note": "Sleeper now lists him out (concussion) as of 4:58 PM PT Dec 19.",
-    "redraftAdj": 0.9,
-    "sleeperId": "9753",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "SEA"
