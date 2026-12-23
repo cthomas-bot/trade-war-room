@@ -25,7 +25,9 @@ jobs:
       - run: pip install pandas pyarrow
       - name: Build report
         working-directory: utilization
-        run: python3 build_utilization.py --season 2026 --out data
+        run: |
+          python3 build_utilization.py --season 2026 --out data
+          python3 notables.py --season 2026 --data data --sleeper ../status_snapshot.json
       - name: Commit changes
         run: |
           git add utilization/data
