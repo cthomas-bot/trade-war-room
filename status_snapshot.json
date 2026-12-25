@@ -502,9 +502,18 @@
    "t": "TEN"
   },
   "12504": {
-   "changed": null,
-   "entry": null,
-   "i": null,
+   "changed": "2026-12-25T17:47:06.480393+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Kaleb Johnson",
+    "note": "Sleeper now lists him out (coach's decision) as of 9:47 AM PT Dec 25.",
+    "redraftAdj": 0.9,
+    "sleeperId": "12504",
+    "status": "Out",
+    "tag": "injury"
+   },
+   "i": "Out",
    "qb1": null,
    "t": "GB"
   },
@@ -710,16 +719,6 @@
   },
   "13272": {
    "changed": "2026-12-22T16:47:26.620495+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.05,
-    "name": "Carson Beck",
-    "note": "Sleeper's depth chart now has him as ARI's starting QB as of 8:47 AM PT Dec 22.",
-    "redraftAdj": 1.2,
-    "sleeperId": "13272",
-    "status": "",
-    "tag": "role_up"
-   },
    "i": null,
    "qb1": true,
    "t": "ARI"
@@ -1598,16 +1597,6 @@
   },
   "6904": {
    "changed": "2026-12-22T16:47:26.620495+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 0.95,
-    "name": "Jalen Hurts",
-    "note": "Sleeper's depth chart now has him as PHI's backup QB as of 8:47 AM PT Dec 22.",
-    "redraftAdj": 0.8,
-    "sleeperId": "6904",
-    "status": "IR",
-    "tag": "role_down"
-   },
    "i": "IR",
    "qb1": false,
    "t": "PHI"
@@ -1733,16 +1722,6 @@
   },
   "7571": {
    "changed": "2026-12-22T16:47:26.620495+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Rashod Bateman",
-    "note": "Sleeper now lists him not active (personal) as of 8:47 AM PT Dec 22.",
-    "redraftAdj": 0.95,
-    "sleeperId": "7571",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "NA",
    "qb1": null,
    "t": "BAL"
