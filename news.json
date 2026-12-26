@@ -418,11 +418,12 @@
     {
       "sleeperId": "4983",
       "name": "DJ Moore",
-      "note": "Moore was left off the Bills' estimated injury report and said he is fine after a shoulder injury (AC joint sprain per Fox Sports), per PFT. Sleeper shows no designation, so he looks set to play at Denver today (Dec 25).",
+      "note": "Sleeper now lists him questionable (knee) as of 2:01 AM PT Dec 26. Earlier: Moore was left off the Bills' estimated injury report and said he is fine after a shoulder injury (AC joint sprain per Fox Sports), per PFT. Sleeper shows no designation, so he looks set to play at Denver today (Dec 25).",
       "tag": "injury",
-      "redraftAdj": 1.0,
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": ""
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "5872",
@@ -1026,7 +1027,17 @@
       "dynastyAdj": 1.0,
       "status": "Out",
       "auto": true
+    },
+    {
+      "sleeperId": "10236",
+      "name": "Dalton Kincaid",
+      "note": "Sleeper now lists him questionable (leg) as of 2:01 AM PT Dec 26.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "7:01 PM PT Dec 25"
+  "statusChecked": "2:01 AM PT Dec 26"
 }
