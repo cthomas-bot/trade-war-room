@@ -103,11 +103,12 @@
     {
       "sleeperId": "11292",
       "name": "Tommy DeVito",
-      "note": "He is questionable (chest/ribs) on Sleeper as of Dec. 27 but is expected to start Week 16 vs. the Jets with Drake Maye out, per previews. No official confirmation was found (unconfirmed).",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 11:48 AM PT Dec 27. Earlier: He is questionable (chest/ribs) on Sleeper as of Dec. 27 but is expected to start Week 16 vs. the Jets with Drake Maye out, per previews. No official confirmation was found (unconfirmed).",
       "tag": "injury",
-      "redraftAdj": 0.95,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "11564",
@@ -247,11 +248,12 @@
     {
       "sleeperId": "7611",
       "name": "Rhamondre Stevenson",
-      "note": "Stevenson (knee) is officially questionable for Sunday (Dec 27) vs. the Jets after three straight limited practices. He is New England's lead back with TreVeyon Henderson on IR; watch the inactives about 90 minutes before kickoff.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 11:48 AM PT Dec 27. Earlier: Stevenson (knee) is officially questionable for Sunday (Dec 27) vs. the Jets after three straight limited practices. He is New England's lead back with TreVeyon Henderson on IR; watch the inactives about 90 minutes before kickoff.",
       "tag": "injury",
-      "redraftAdj": 0.9,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "12529",
@@ -508,11 +510,12 @@
     {
       "sleeperId": "11646",
       "name": "Jalen Coker",
-      "note": "Sleeper still lists him questionable (quadriceps) for Sunday's Week 16 game (Dec 27). No final inactive ruling was found.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 11:48 AM PT Dec 27. Earlier: Sleeper still lists him questionable (quadriceps) for Sunday's Week 16 game (Dec 27). No final inactive ruling was found.",
       "tag": "injury",
-      "redraftAdj": 0.92,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "4983",
@@ -851,7 +854,47 @@
       "sleeperId": "9501",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "13302",
+      "name": "Adam Randall",
+      "note": "Sleeper now lists him out (coach's decision) as of 11:48 AM PT Dec 27.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "13306",
+      "name": "Taylen Green",
+      "note": "Sleeper now lists him out (coach's decision) as of 11:48 AM PT Dec 27.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "13602",
+      "name": "Jack Strand",
+      "note": "Sleeper now lists him out (coach's decision) as of 11:48 AM PT Dec 27.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "1373",
+      "name": "Geno Smith",
+      "note": "Sleeper now lists him questionable (knee) as of 11:48 AM PT Dec 27.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "6:40 AM PT Dec 27"
+  "statusChecked": "11:48 AM PT Dec 27"
 }
