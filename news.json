@@ -473,11 +473,12 @@
     {
       "sleeperId": "6803",
       "name": "Brandon Aiyuk",
-      "note": "He is still on Washington's practice squad. The team said it would decide on elevations by Christmas Day, but none has been reported for Saturday's game at Minnesota (Dec 26), and Sleeper lists him questionable (lower body).",
+      "note": "Sleeper now lists him out (lower body) as of 4:50 PM PT Dec 26. Earlier: He is still on Washington's practice squad. The team said it would decide on elevations by Christmas Day, but none has been reported for Saturday's game at Minnesota (Dec 26), and Sleeper lists him questionable (lower body).",
       "tag": "injury",
       "redraftAdj": 0.6,
       "dynastyAdj": 0.98,
-      "status": "Questionable"
+      "status": "Out",
+      "auto": true
     },
     {
       "sleeperId": "13301",
@@ -917,7 +918,17 @@
       "sleeperId": "9501",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "9229",
+      "name": "Anthony Richardson Sr.",
+      "note": "Sleeper now lists him questionable (arm) as of 4:50 PM PT Dec 26.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "12:54 PM PT Dec 26"
+  "statusChecked": "4:50 PM PT Dec 26"
 }
