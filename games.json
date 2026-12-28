@@ -1,25 +1,137 @@
 {
  "season": "2026",
  "week": 16,
- "updated": "2026-12-27 5:43 PM PT",
+ "updated": "2026-12-28 4:30 AM PT",
  "games": [
   {
-   "id": "401873154",
-   "kickoff": "2026-12-28T01:20Z",
-   "state": "in",
-   "home": "DAL",
-   "away": "JAX",
+   "id": "401873155",
+   "kickoff": "2026-12-29T01:15Z",
+   "state": "pre",
+   "home": "DET",
+   "away": "NYG",
    "homeScore": "0",
-   "awayScore": "7",
-   "venue": "AT&T Stadium",
-   "tv": "NBC",
+   "awayScore": "0",
+   "venue": "Ford Field",
+   "tv": "ESPN",
+   "details": "DET -6.5",
+   "total": 50.5,
+   "fav": "DET",
+   "spread": 6.5,
+   "homeML": null,
+   "awayML": null,
+   "homeImplied": 28.5,
+   "awayImplied": 22.0,
    "weather": {
-    "roof": "retract",
-    "temp": 50.2,
+    "roof": "dome"
+   }
+  },
+  {
+   "id": "401873140",
+   "kickoff": "2026-12-25T01:15Z",
+   "state": "post",
+   "home": "PHI",
+   "away": "HOU",
+   "homeScore": "13",
+   "awayScore": "17",
+   "venue": "Lincoln Financial Field",
+   "tv": "Prime Video",
+   "weather": {
+    "roof": "open",
+    "temp": 61.7,
+    "precip": 93,
+    "code": 3,
+    "wind": 7.0,
+    "night": true
+   }
+  },
+  {
+   "id": "401873141",
+   "kickoff": "2026-12-25T18:00Z",
+   "state": "post",
+   "home": "CHI",
+   "away": "GB",
+   "homeScore": "21",
+   "awayScore": "19",
+   "venue": "Soldier Field",
+   "tv": "Netflix",
+   "weather": {
+    "roof": "open",
+    "temp": 29.1,
     "precip": 0,
     "code": 0,
-    "wind": 2.5,
-    "night": true
+    "wind": 14.8,
+    "night": false
+   }
+  },
+  {
+   "id": "401873142",
+   "kickoff": "2026-12-25T21:30Z",
+   "state": "post",
+   "home": "DEN",
+   "away": "BUF",
+   "homeScore": "20",
+   "awayScore": "24",
+   "venue": "Empower Field at Mile High",
+   "tv": "Netflix",
+   "weather": {
+    "roof": "open",
+    "temp": 53.7,
+    "precip": 0,
+    "code": 3,
+    "wind": 5.9,
+    "night": false
+   }
+  },
+  {
+   "id": "401873143",
+   "kickoff": "2026-12-26T01:15Z",
+   "state": "post",
+   "home": "SEA",
+   "away": "LAR",
+   "homeScore": "20",
+   "awayScore": "13",
+   "venue": "Lumen Field",
+   "tv": "Fox",
+   "weather": {
+    "roof": "open",
+    "temp": 44.5,
+    "precip": 5,
+    "code": 0,
+    "wind": 2.7,
+    "night": false
+   }
+  },
+  {
+   "id": "401873145",
+   "kickoff": "2026-12-26T21:30Z",
+   "state": "post",
+   "home": "IND",
+   "away": "CIN",
+   "homeScore": "23",
+   "awayScore": "41",
+   "venue": "Lucas Oil Stadium",
+   "tv": "NFL Net",
+   "weather": {
+    "roof": "retract",
+    "temp": 47.4,
+    "precip": 0,
+    "code": 3,
+    "wind": 6.3,
+    "night": false
+   }
+  },
+  {
+   "id": "401873147",
+   "kickoff": "2026-12-27T01:00Z",
+   "state": "post",
+   "home": "MIN",
+   "away": "WAS",
+   "homeScore": "10",
+   "awayScore": "17",
+   "venue": "U.S. Bank Stadium",
+   "tv": "NFL Net",
+   "weather": {
+    "roof": "dome"
    }
   },
   {
@@ -165,134 +277,22 @@
    }
   },
   {
-   "id": "401873140",
-   "kickoff": "2026-12-25T01:15Z",
+   "id": "401873154",
+   "kickoff": "2026-12-28T01:20Z",
    "state": "post",
-   "home": "PHI",
-   "away": "HOU",
-   "homeScore": "13",
-   "awayScore": "17",
-   "venue": "Lincoln Financial Field",
-   "tv": "Prime Video",
-   "weather": {
-    "roof": "open",
-    "temp": 61.7,
-    "precip": 93,
-    "code": 3,
-    "wind": 7.0,
-    "night": true
-   }
-  },
-  {
-   "id": "401873141",
-   "kickoff": "2026-12-25T18:00Z",
-   "state": "post",
-   "home": "CHI",
-   "away": "GB",
-   "homeScore": "21",
-   "awayScore": "19",
-   "venue": "Soldier Field",
-   "tv": "Netflix",
-   "weather": {
-    "roof": "open",
-    "temp": 29.1,
-    "precip": 0,
-    "code": 0,
-    "wind": 14.8,
-    "night": false
-   }
-  },
-  {
-   "id": "401873142",
-   "kickoff": "2026-12-25T21:30Z",
-   "state": "post",
-   "home": "DEN",
-   "away": "BUF",
-   "homeScore": "20",
-   "awayScore": "24",
-   "venue": "Empower Field at Mile High",
-   "tv": "Netflix",
-   "weather": {
-    "roof": "open",
-    "temp": 53.7,
-    "precip": 0,
-    "code": 3,
-    "wind": 5.9,
-    "night": false
-   }
-  },
-  {
-   "id": "401873143",
-   "kickoff": "2026-12-26T01:15Z",
-   "state": "post",
-   "home": "SEA",
-   "away": "LAR",
-   "homeScore": "20",
-   "awayScore": "13",
-   "venue": "Lumen Field",
-   "tv": "Fox",
-   "weather": {
-    "roof": "open",
-    "temp": 44.5,
-    "precip": 5,
-    "code": 0,
-    "wind": 2.7,
-    "night": false
-   }
-  },
-  {
-   "id": "401873145",
-   "kickoff": "2026-12-26T21:30Z",
-   "state": "post",
-   "home": "IND",
-   "away": "CIN",
-   "homeScore": "23",
-   "awayScore": "41",
-   "venue": "Lucas Oil Stadium",
-   "tv": "NFL Net",
+   "home": "DAL",
+   "away": "JAX",
+   "homeScore": "24",
+   "awayScore": "30",
+   "venue": "AT&T Stadium",
+   "tv": "NBC",
    "weather": {
     "roof": "retract",
-    "temp": 47.4,
+    "temp": 49.5,
     "precip": 0,
-    "code": 3,
-    "wind": 6.3,
-    "night": false
-   }
-  },
-  {
-   "id": "401873147",
-   "kickoff": "2026-12-27T01:00Z",
-   "state": "post",
-   "home": "MIN",
-   "away": "WAS",
-   "homeScore": "10",
-   "awayScore": "17",
-   "venue": "U.S. Bank Stadium",
-   "tv": "NFL Net",
-   "weather": {
-    "roof": "dome"
-   }
-  },
-  {
-   "id": "401873155",
-   "kickoff": "2026-12-29T01:15Z",
-   "state": "pre",
-   "home": "DET",
-   "away": "NYG",
-   "homeScore": "0",
-   "awayScore": "0",
-   "venue": "Ford Field",
-   "tv": "ESPN",
-   "details": "DET -6",
-   "total": 50.5,
-   "fav": "DET",
-   "spread": 6.0,
-   "homeML": null,
-   "awayML": null,
-   "homeImplied": 28.2,
-   "awayImplied": 22.2,
-   "weather": {
-    "roof": "dome"
+    "code": 0,
+    "wind": 2.8,
+    "night": true
    }
   }
  ],
@@ -2159,44 +2159,44 @@
   },
   "11306": {
    "half": 0.66,
-   "ppr": 0.78,
+   "ppr": 0.77,
    "std": 0.55,
    "opp": "DET"
   },
   "11632": {
-   "half": 13.31,
-   "ppr": 16.4,
-   "std": 10.23,
+   "half": 13.28,
+   "ppr": 16.36,
+   "std": 10.19,
    "opp": "DET"
   },
   "11655": {
-   "half": 8.26,
-   "ppr": 9.32,
-   "std": 7.2,
+   "half": 8.21,
+   "ppr": 9.27,
+   "std": 7.15,
    "opp": "DET"
   },
   "12481": {
-   "half": 10.01,
-   "ppr": 10.88,
-   "std": 9.13,
+   "half": 9.96,
+   "ppr": 10.83,
+   "std": 9.08,
    "opp": "DET"
   },
   "13285": {
-   "half": 7.49,
-   "ppr": 8.83,
-   "std": 6.14,
+   "half": 7.46,
+   "ppr": 8.81,
+   "std": 6.12,
    "opp": "DET"
   },
   "11565": {
-   "half": 16.83,
-   "ppr": 16.83,
-   "std": 16.83,
+   "half": 16.74,
+   "ppr": 16.74,
+   "std": 16.74,
    "opp": "DET"
   },
   "11597": {
-   "half": 1.5,
-   "ppr": 1.83,
-   "std": 1.17,
+   "half": 1.49,
+   "ppr": 1.82,
+   "std": 1.16,
    "opp": "DET"
   },
   "8205": {
@@ -2206,33 +2206,33 @@
    "opp": "NYG"
   },
   "9221": {
-   "half": 24.87,
-   "ppr": 27.28,
-   "std": 22.46,
+   "half": 24.97,
+   "ppr": 27.37,
+   "std": 22.57,
    "opp": "NYG"
   },
   "9497": {
    "half": 0.98,
-   "ppr": 1.19,
+   "ppr": 1.18,
    "std": 0.78,
    "opp": "DET"
   },
   "7891": {
    "half": 1.32,
-   "ppr": 1.67,
+   "ppr": 1.68,
    "std": 0.96,
    "opp": "NYG"
   },
   "7547": {
-   "half": 15.15,
-   "ppr": 18.27,
-   "std": 12.04,
+   "half": 15.17,
+   "ppr": 18.29,
+   "std": 12.06,
    "opp": "NYG"
   },
   "8131": {
-   "half": 12.12,
-   "ppr": 14.89,
-   "std": 9.35,
+   "half": 12.07,
+   "ppr": 14.84,
+   "std": 9.3,
    "opp": "DET"
   },
   "11729": {
@@ -2242,45 +2242,45 @@
    "opp": "NYG"
   },
   "2306": {
-   "half": 0.57,
-   "ppr": 0.57,
-   "std": 0.57,
+   "half": 0.56,
+   "ppr": 0.56,
+   "std": 0.56,
    "opp": "DET"
   },
   "3163": {
-   "half": 18.24,
-   "ppr": 18.24,
-   "std": 18.24,
+   "half": 18.3,
+   "ppr": 18.3,
+   "std": 18.3,
    "opp": "NYG"
   },
   "6130": {
-   "half": 1.14,
-   "ppr": 1.35,
+   "half": 1.13,
+   "ppr": 1.34,
    "std": 0.93,
    "opp": "DET"
   },
   "10859": {
-   "half": 8.77,
-   "ppr": 10.79,
-   "std": 6.74,
+   "half": 8.78,
+   "ppr": 10.8,
+   "std": 6.75,
    "opp": "NYG"
   },
   "12535": {
-   "half": 3.74,
-   "ppr": 4.34,
+   "half": 3.75,
+   "ppr": 4.35,
    "std": 3.15,
    "opp": "NYG"
   },
   "12715": {
    "half": 0.54,
-   "ppr": 0.68,
+   "ppr": 0.67,
    "std": 0.4,
    "opp": "DET"
   },
   "8148": {
-   "half": 12.19,
-   "ppr": 14.08,
-   "std": 10.31,
+   "half": 12.21,
+   "ppr": 14.09,
+   "std": 10.33,
    "opp": "NYG"
   }
  }
