@@ -33,16 +33,6 @@
   },
   "10236": {
    "changed": "2026-12-26T10:01:07.093804+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Dalton Kincaid",
-    "note": "Sleeper now lists him questionable (leg) as of 2:01 AM PT Dec 26.",
-    "redraftAdj": 0.98,
-    "sleeperId": "10236",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": null,
    "t": "BUF"
@@ -426,10 +416,19 @@
    "t": "SEA"
   },
   "12511": {
-   "changed": null,
-   "entry": null,
+   "changed": "2026-12-29T18:02:55.050075+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.95,
+    "name": "Will Howard",
+    "note": "Sleeper's depth chart now has him as PIT's backup QB as of 10:02 AM PT Dec 29.",
+    "redraftAdj": 0.8,
+    "sleeperId": "12511",
+    "status": "",
+    "tag": "role_down"
+   },
    "i": null,
-   "qb1": true,
+   "qb1": false,
    "t": "PIT"
   },
   "12512": {
@@ -613,9 +612,19 @@
    "t": "TEN"
   },
   "13289": {
-   "changed": "2026-12-23T10:02:29.936678+00:00",
+   "changed": "2026-12-29T18:02:55.050075+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.05,
+    "name": "Drew Allar",
+    "note": "Sleeper's depth chart now has him as PIT's starting QB as of 10:02 AM PT Dec 29.",
+    "redraftAdj": 1.2,
+    "sleeperId": "13289",
+    "status": "",
+    "tag": "role_up"
+   },
    "i": null,
-   "qb1": false,
+   "qb1": true,
    "t": "PIT"
   },
   "13293": {
@@ -672,10 +681,19 @@
    "t": "BAL"
   },
   "13303": {
-   "changed": null,
-   "entry": null,
+   "changed": "2026-12-29T18:02:55.050075+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.05,
+    "name": "Cade Klubnik",
+    "note": "Sleeper's depth chart now has him as NYJ's starting QB as of 10:02 AM PT Dec 29.",
+    "redraftAdj": 1.2,
+    "sleeperId": "13303",
+    "status": "",
+    "tag": "role_up"
+   },
    "i": null,
-   "qb1": false,
+   "qb1": true,
    "t": "NYJ"
   },
   "13305": {
@@ -878,19 +896,19 @@
    "t": "ARI"
   },
   "1373": {
-   "changed": "2026-12-27T23:55:56.069168+00:00",
+   "changed": "2026-12-29T18:02:55.050075+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.95,
     "name": "Geno Smith",
-    "note": "Sleeper now lists him out (knee) as of 3:55 PM PT Dec 27.",
-    "redraftAdj": 0.9,
+    "note": "Sleeper's depth chart now has him as NYJ's backup QB as of 10:02 AM PT Dec 29.",
+    "redraftAdj": 0.8,
     "sleeperId": "1373",
     "status": "Out",
-    "tag": "injury"
+    "tag": "role_down"
    },
    "i": "Out",
-   "qb1": true,
+   "qb1": false,
    "t": "NYJ"
   },
   "1466": {
@@ -1079,16 +1097,6 @@
   },
   "4983": {
    "changed": "2026-12-26T10:01:07.093804+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "DJ Moore",
-    "note": "Sleeper now lists him questionable (knee) as of 2:01 AM PT Dec 26. Earlier: Moore was left off the Bills' estimated injury report and said he is fine after a shoulder injury (AC joint sprain per Fox Sports), per PFT. Sleeper shows no designation, so he looks set to play at Denver today (Dec 25).",
-    "redraftAdj": 0.98,
-    "sleeperId": "4983",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": null,
    "t": "BUF"
@@ -1579,19 +1587,19 @@
    "t": "NYJ"
   },
   "8161": {
-   "changed": "2026-12-29T01:55:25.291414+00:00",
+   "changed": "2026-12-29T18:02:55.050075+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.95,
     "name": "Malik Willis",
-    "note": "Sleeper now lists him out (abdomen) as of 5:55 PM PT Dec 28.",
-    "redraftAdj": 0.9,
+    "note": "Sleeper's depth chart now has him as MIA's backup QB as of 10:02 AM PT Dec 29.",
+    "redraftAdj": 0.8,
     "sleeperId": "8161",
     "status": "Out",
-    "tag": "injury"
+    "tag": "role_down"
    },
    "i": "Out",
-   "qb1": true,
+   "qb1": false,
    "t": "MIA"
   },
   "8167": {
