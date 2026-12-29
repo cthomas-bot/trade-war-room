@@ -121,11 +121,12 @@
     {
       "sleeperId": "4147",
       "name": "Samaje Perine",
-      "note": "With Chase Brown (ankle) out, Perine ran 20 times for 137 yards and a TD and caught 3 passes for 29 yards and a TD at Indianapolis on Dec 26 (30.1 half-PPR). Brown is still listed out on Sleeper as of Dec 28, so Perine stays the lead back for now.",
-      "tag": "role_up",
-      "redraftAdj": 1.25,
-      "dynastyAdj": 1.03,
-      "status": ""
+      "note": "Sleeper now lists him questionable (knee) as of 5:55 PM PT Dec 28. Earlier: With Chase Brown (ankle) out, Perine ran 20 times for 137 yards and a TD and caught 3 passes for 29 yards and a TD at Indianapolis on Dec 26 (30.1 half-PPR). Brown is still listed out on Sleeper as of Dec 28, so Perine stays the lead back for now.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "9224",
@@ -445,11 +446,12 @@
     {
       "sleeperId": "7547",
       "name": "Amon-Ra St. Brown",
-      "note": "He has a broken rib, and Sleeper lists him questionable for Monday night vs. the Giants (Dec 28). Reports call him a game-time decision whose availability depends on pain tolerance. Dan Campbell is optimistic but says playing is not guaranteed.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 5:55 PM PT Dec 28. Earlier: He has a broken rib, and Sleeper lists him questionable for Monday night vs. the Giants (Dec 28). Reports call him a game-time decision whose availability depends on pain tolerance. Dan Campbell is optimistic but says playing is not guaranteed.",
       "tag": "injury",
-      "redraftAdj": 0.85,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "8148",
@@ -993,7 +995,17 @@
       "sleeperId": "7553",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "8161",
+      "name": "Malik Willis",
+      "note": "Sleeper now lists him out (abdomen) as of 5:55 PM PT Dec 28.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
     }
   ],
-  "statusChecked": "9:50 AM PT Dec 28"
+  "statusChecked": "5:55 PM PT Dec 28"
 }
