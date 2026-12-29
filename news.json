@@ -24,11 +24,12 @@
     {
       "sleeperId": "11565",
       "name": "J.J. McCarthy",
-      "note": "He hurt his right (throwing) hand late in the Giants' 17-10 MNF loss at Detroit on Dec. 28 (182 yds, 1 TD) after hitting a defender's helmet; X-rays were taken and an MRI is expected Tuesday, Dec. 29. Coach John Harbaugh gave no diagnosis, so his Week 17 status vs. Dallas is uncertain.",
+      "note": "Sleeper now lists him out (thumb) as of 3:40 PM PT Dec 29. Earlier: He hurt his right (throwing) hand late in the Giants' 17-10 MNF loss at Detroit on Dec. 28 (182 yds, 1 TD) after hitting a defender's helmet; X-rays were taken and an MRI is expected Tuesday, Dec. 29. Coach John Harbaugh gave no diagnosis, so his Week 17 status vs. Dallas is uncertain.",
       "tag": "injury",
       "redraftAdj": 0.6,
       "dynastyAdj": 0.98,
-      "status": "Questionable"
+      "status": "Out",
+      "auto": true
     },
     {
       "sleeperId": "2306",
@@ -107,12 +108,12 @@
     {
       "sleeperId": "8161",
       "name": "Malik Willis",
-      "tag": "role_down",
-      "redraftAdj": 0.8,
+      "note": "Sleeper now lists him on injured reserve (abdomen) as of 3:40 PM PT Dec 29.",
+      "tag": "injury",
+      "redraftAdj": 0.7,
       "dynastyAdj": 0.95,
-      "status": "Out",
-      "auto": true,
-      "note": "Sleeper's depth chart now has him as MIA's backup QB as of 10:02 AM PT Dec 29."
+      "status": "IR",
+      "auto": true
     },
     {
       "sleeperId": "4881",
@@ -729,11 +730,12 @@
     {
       "sleeperId": "11624",
       "name": "Xavier Worthy",
-      "note": "Worthy was held without a catch on 2 targets against San Francisco on Dec. 27, per Sleeper box scores, while Rashee Rice dominated targets.",
-      "tag": "role_down",
+      "note": "Sleeper now lists him questionable (shoulder) as of 3:40 PM PT Dec 29. Earlier: Worthy was held without a catch on 2 targets against San Francisco on Dec. 27, per Sleeper box scores, while Rashee Rice dominated targets.",
+      "tag": "injury",
       "redraftAdj": 0.85,
       "dynastyAdj": 0.97,
-      "status": ""
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "10229",
@@ -883,7 +885,17 @@
       "sleeperId": "13602",
       "status": "Out",
       "tag": "injury"
+    },
+    {
+      "sleeperId": "2449",
+      "name": "Stefon Diggs",
+      "note": "Sleeper now lists him questionable (illness) as of 3:40 PM PT Dec 29.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "10:02 AM PT Dec 29"
+  "statusChecked": "3:40 PM PT Dec 29"
 }
