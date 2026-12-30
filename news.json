@@ -24,21 +24,22 @@
     {
       "sleeperId": "11565",
       "name": "J.J. McCarthy",
-      "note": "Sleeper now lists him out (thumb) as of 3:40 PM PT Dec 29. Earlier: He hurt his right (throwing) hand late in the Giants' 17-10 MNF loss at Detroit on Dec. 28 (182 yds, 1 TD) after hitting a defender's helmet; X-rays were taken and an MRI is expected Tuesday, Dec. 29. Coach John Harbaugh gave no diagnosis, so his Week 17 status vs. Dallas is uncertain.",
-      "tag": "injury",
-      "redraftAdj": 0.6,
-      "dynastyAdj": 0.98,
+      "tag": "role_down",
+      "redraftAdj": 0.8,
+      "dynastyAdj": 0.95,
       "status": "Out",
-      "auto": true
+      "auto": true,
+      "note": "Sleeper's depth chart now has him as NYG's backup QB as of 10:30 PM PT Dec 29."
     },
     {
       "sleeperId": "2306",
       "name": "Jameis Winston",
-      "note": "He replaced an injured J.J. McCarthy (right hand) for the final three snaps of the Dec. 28 MNF loss at Detroit. He would start Week 17 vs. Dallas if McCarthy's MRI is bad, but that is unconfirmed.",
       "tag": "role_up",
-      "redraftAdj": 1.3,
-      "dynastyAdj": 1.0,
-      "status": ""
+      "redraftAdj": 1.2,
+      "dynastyAdj": 1.05,
+      "status": "",
+      "auto": true,
+      "note": "Sleeper's depth chart now has him as NYG's starting QB as of 10:30 PM PT Dec 29."
     },
     {
       "sleeperId": "13289",
@@ -895,7 +896,27 @@
       "dynastyAdj": 1.0,
       "status": "Questionable",
       "auto": true
+    },
+    {
+      "sleeperId": "10219",
+      "name": "Chris Rodriguez Jr.",
+      "note": "Sleeper now lists him questionable (neck) as of 10:30 PM PT Dec 29.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
+    },
+    {
+      "sleeperId": "9482",
+      "name": "Michael Mayer",
+      "note": "Sleeper now lists him on injured reserve (knee) as of 10:30 PM PT Dec 29.",
+      "tag": "injury",
+      "redraftAdj": 0.7,
+      "dynastyAdj": 0.97,
+      "status": "IR",
+      "auto": true
     }
   ],
-  "statusChecked": "3:40 PM PT Dec 29"
+  "statusChecked": "10:30 PM PT Dec 29"
 }

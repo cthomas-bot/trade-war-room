@@ -14,8 +14,18 @@
    "t": "HOU"
   },
   "10219": {
-   "changed": "2026-12-24T22:56:23.500328+00:00",
-   "i": null,
+   "changed": "2026-12-30T06:30:56.037493+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Chris Rodriguez Jr.",
+    "note": "Sleeper now lists him questionable (neck) as of 10:30 PM PT Dec 29.",
+    "redraftAdj": 0.98,
+    "sleeperId": "10219",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "JAX"
   },
@@ -98,19 +108,19 @@
    "t": "NE"
   },
   "11565": {
-   "changed": "2026-12-29T23:40:07.300595+00:00",
+   "changed": "2026-12-30T06:30:56.037493+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.98,
+    "dynastyAdj": 0.95,
     "name": "J.J. McCarthy",
-    "note": "Sleeper now lists him out (thumb) as of 3:40 PM PT Dec 29. Earlier: He hurt his right (throwing) hand late in the Giants' 17-10 MNF loss at Detroit on Dec. 28 (182 yds, 1 TD) after hitting a defender's helmet; X-rays were taken and an MRI is expected Tuesday, Dec. 29. Coach John Harbaugh gave no diagnosis, so his Week 17 status vs. Dallas is uncertain.",
-    "redraftAdj": 0.6,
+    "note": "Sleeper's depth chart now has him as NYG's backup QB as of 10:30 PM PT Dec 29.",
+    "redraftAdj": 0.8,
     "sleeperId": "11565",
     "status": "Out",
-    "tag": "injury"
+    "tag": "role_down"
    },
    "i": "Out",
-   "qb1": true,
+   "qb1": false,
    "t": "NYG"
   },
   "11566": {
@@ -946,9 +956,19 @@
    "t": "SF"
   },
   "2306": {
-   "changed": "2026-12-05T00:59:19.672564+00:00",
+   "changed": "2026-12-30T06:30:56.037493+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.05,
+    "name": "Jameis Winston",
+    "note": "Sleeper's depth chart now has him as NYG's starting QB as of 10:30 PM PT Dec 29.",
+    "redraftAdj": 1.2,
+    "sleeperId": "2306",
+    "status": "",
+    "tag": "role_up"
+   },
    "i": null,
-   "qb1": false,
+   "qb1": true,
    "t": "NYG"
   },
   "2359": {
@@ -1281,16 +1301,6 @@
   },
   "6803": {
    "changed": "2026-12-27T00:50:39.520814+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 0.98,
-    "name": "Brandon Aiyuk",
-    "note": "Sleeper now lists him out (lower body) as of 4:50 PM PT Dec 26. Earlier: He is still on Washington's practice squad. The team said it would decide on elevations by Christmas Day, but none has been reported for Saturday's game at Minnesota (Dec 26), and Sleeper lists him questionable (lower body).",
-    "redraftAdj": 0.6,
-    "sleeperId": "6803",
-    "status": "Out",
-    "tag": "injury"
-   },
    "i": "Out",
    "qb1": null,
    "t": "WAS"
@@ -1688,16 +1698,6 @@
   },
   "9229": {
    "changed": "2026-12-27T00:50:39.520814+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.0,
-    "name": "Anthony Richardson Sr.",
-    "note": "Sleeper now lists him questionable (arm) as of 4:50 PM PT Dec 26.",
-    "redraftAdj": 0.98,
-    "sleeperId": "9229",
-    "status": "Questionable",
-    "tag": "injury"
-   },
    "i": "Questionable",
    "qb1": true,
    "t": "IND"
@@ -1710,8 +1710,18 @@
    "t": "JAX"
   },
   "9482": {
-   "changed": "2026-12-26T03:01:47.584257+00:00",
-   "i": "Out",
+   "changed": "2026-12-30T06:30:56.037493+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.97,
+    "name": "Michael Mayer",
+    "note": "Sleeper now lists him on injured reserve (knee) as of 10:30 PM PT Dec 29.",
+    "redraftAdj": 0.7,
+    "sleeperId": "9482",
+    "status": "IR",
+    "tag": "injury"
+   },
+   "i": "IR",
    "qb1": null,
    "t": "LV"
   },
