@@ -54,14 +54,34 @@
    "t": "DET"
   },
   "11292": {
-   "changed": "2026-12-27T19:48:37.857513+00:00",
-   "i": null,
+   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 0.98,
+    "name": "Tommy DeVito",
+    "note": "Sleeper now lists him questionable (chest) as of 6:43 PM PT Dec 30. Earlier: With Drake Maye (fibula) reportedly out for Week 17, DeVito is expected to start again vs. Denver. His ceiling is low after a 49-yard passing game on Dec 27.",
+    "redraftAdj": 0.98,
+    "sleeperId": "11292",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": true,
    "t": "NE"
   },
   "11435": {
-   "changed": "2026-12-12T11:08:09.038939+00:00",
-   "i": null,
+   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Emanuel Wilson",
+    "note": "Sleeper now lists him questionable (shoulder) as of 6:43 PM PT Dec 30. Earlier: Wilson ran 24 times for 113 yards (12.9 half-PPR) on Dec 25 as Zach Charbonnet's fill-in, but Charbonnet has been upgraded to questionable and the Seahawks are optimistic he returns for Week 17, which would shrink Wilson's role.",
+    "redraftAdj": 0.98,
+    "sleeperId": "11435",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "SEA"
   },
@@ -126,9 +146,18 @@
    "t": "NYJ"
   },
   "11579": {
-   "changed": null,
-   "entry": null,
-   "i": null,
+   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Audric Estime",
+    "note": "Sleeper now lists him questionable (illness) as of 6:43 PM PT Dec 30. Earlier: Estime out-carried Travis Etienne 15 to 14 and scored twice in Week 16 (22.2 half-PPR), and CBS lists him as a top Week 17 waiver target.",
+    "redraftAdj": 0.98,
+    "sleeperId": "11579",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "NO"
   },
@@ -286,9 +315,18 @@
    "t": "MIN"
   },
   "11729": {
-   "changed": null,
-   "entry": null,
-   "i": null,
+   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Sione Vaki",
+    "note": "Sleeper now lists him questionable (ribs) as of 6:43 PM PT Dec 30.",
+    "redraftAdj": 0.98,
+    "sleeperId": "11729",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "DET"
   },
@@ -340,6 +378,11 @@
    "qb1": null,
    "t": "NYG"
   },
+  "12482": {
+   "i": null,
+   "qb1": null,
+   "t": "GB"
+  },
   "12484": {
    "changed": null,
    "entry": null,
@@ -374,8 +417,18 @@
    "t": "DEN"
   },
   "12495": {
-   "changed": "2026-12-25T22:56:49.801550+00:00",
-   "i": null,
+   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Ollie Gordon II",
+    "note": "Sleeper now lists him questionable (ankle) as of 6:43 PM PT Dec 30.",
+    "redraftAdj": 0.98,
+    "sleeperId": "12495",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "MIA"
   },
@@ -445,22 +498,6 @@
    "i": null,
    "qb1": false,
    "t": "SEA"
-  },
-  "12511": {
-   "changed": "2026-12-29T18:02:55.050075+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 0.95,
-    "name": "Will Howard",
-    "note": "Sleeper's depth chart now has him as PIT's backup QB as of 10:02 AM PT Dec 29.",
-    "redraftAdj": 0.8,
-    "sleeperId": "12511",
-    "status": "",
-    "tag": "role_down"
-   },
-   "i": null,
-   "qb1": false,
-   "t": "PIT"
   },
   "12512": {
    "changed": "2026-12-25T22:56:49.801550+00:00",
@@ -742,19 +779,19 @@
    "t": "BAL"
   },
   "13303": {
-   "changed": "2026-12-29T18:02:55.050075+00:00",
+   "changed": "2026-12-31T02:43:17.890207+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.05,
+    "dynastyAdj": 0.95,
     "name": "Cade Klubnik",
-    "note": "Sleeper's depth chart now has him as NYJ's starting QB as of 10:02 AM PT Dec 29.",
-    "redraftAdj": 1.2,
+    "note": "Sleeper's depth chart now has him as NYJ's backup QB as of 6:43 PM PT Dec 30.",
+    "redraftAdj": 0.8,
     "sleeperId": "13303",
     "status": "",
-    "tag": "role_up"
+    "tag": "role_down"
    },
    "i": null,
-   "qb1": true,
+   "qb1": false,
    "t": "NYJ"
   },
   "13305": {
@@ -938,18 +975,18 @@
    "t": "IND"
   },
   "13533": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2026-12-31T02:43:17.890207+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Barion Brown",
-    "note": "Sleeper now lists him doubtful (knee) as of 7:12 AM PT Dec 30. Earlier: Sleeper has upgraded him from out to doubtful (knee) as of Dec 30 after three straight missed games. A Week 17 return still looks unlikely.",
-    "redraftAdj": 0.93,
+    "note": "Sleeper now lists him questionable (knee) as of 6:43 PM PT Dec 30.",
+    "redraftAdj": 0.98,
     "sleeperId": "13533",
-    "status": "Out",
+    "status": "Questionable",
     "tag": "injury"
    },
-   "i": "Doubtful",
+   "i": "Questionable",
    "qb1": null,
    "t": "NO"
   },
@@ -977,19 +1014,19 @@
    "t": "ARI"
   },
   "1373": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2026-12-31T02:43:17.890207+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 1.05,
     "name": "Geno Smith",
-    "note": "Sleeper now lists him questionable (knee - mcl) as of 7:12 AM PT Dec 30. Earlier: Coach Aaron Glenn said Smith (left knee, believed to be an MCL injury) will start Week 17 vs. Minnesota only if healthy, with Cade Klubnik starting otherwise, per reports Dec 28. One report says he is out for the season (unconfirmed), and Sleeper lists him questionable and as the backup on the depth chart.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper's depth chart now has him as NYJ's starting QB as of 6:43 PM PT Dec 30.",
+    "redraftAdj": 1.2,
     "sleeperId": "1373",
     "status": "Questionable",
-    "tag": "injury"
+    "tag": "role_up"
    },
    "i": "Questionable",
-   "qb1": false,
+   "qb1": true,
    "t": "NYJ"
   },
   "1466": {
@@ -1452,8 +1489,18 @@
    "t": "JAX"
   },
   "7525": {
-   "changed": "2026-12-23T10:02:29.936678+00:00",
-   "i": null,
+   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "DeVonta Smith",
+    "note": "Sleeper now lists him questionable (calf) as of 6:43 PM PT Dec 30.",
+    "redraftAdj": 0.98,
+    "sleeperId": "7525",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "PHI"
   },
@@ -1626,9 +1673,18 @@
    "t": "ARI"
   },
   "8130": {
-   "changed": null,
-   "entry": null,
-   "i": null,
+   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Trey McBride",
+    "note": "Sleeper now lists him questionable (knee) as of 6:43 PM PT Dec 30.",
+    "redraftAdj": 0.98,
+    "sleeperId": "8130",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": null,
    "t": "ARI"
   },
@@ -1793,18 +1849,18 @@
    "t": "MIN"
   },
   "9221": {
-   "changed": "2026-12-29T09:38:10.549056+00:00",
+   "changed": "2026-12-31T02:43:17.890207+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Jahmyr Gibbs",
-    "note": "Sleeper now lists him questionable (hip) as of 1:38 AM PT Dec 29.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 6:43 PM PT Dec 30. Earlier: Gibbs (hip contusion from the Dec 28 win over the Giants) remains questionable on Sleeper, though several fantasy outlets expect him to play Sunday at Chicago and he said he will. Sione Vaki would be the fill-in if he sits.",
+    "redraftAdj": 1.0,
     "sleeperId": "9221",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "DET"
   },
