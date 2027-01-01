@@ -4,11 +4,12 @@
     {
       "sleeperId": "9221",
       "name": "Jahmyr Gibbs",
-      "note": "Sleeper no longer lists an injury designation for Gibbs as of Dec. 31, after he was questionable with a hip contusion from the Dec. 28 win over the Giants. That points to him playing Sunday at Chicago.",
-      "tag": "return",
-      "redraftAdj": 1.0,
+      "note": "Sleeper now lists him questionable (ankle) as of 4:37 PM PT Dec 31. Earlier: Sleeper no longer lists an injury designation for Gibbs as of Dec. 31, after he was questionable with a hip contusion from the Dec. 28 win over the Giants. That points to him playing Sunday at Chicago.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
       "dynastyAdj": 1.0,
-      "status": ""
+      "status": "Questionable",
+      "auto": true
     },
     {
       "sleeperId": "1373",
@@ -202,11 +203,12 @@
     {
       "sleeperId": "11435",
       "name": "Emanuel Wilson",
-      "note": "Wilson (shoulder) was limited Dec 30, and with Zach Charbonnet practicing fully his lead role from Week 16 (24 carries, 113 yards, 12.9 half-PPR) is likely to shrink.",
-      "tag": "role_down",
-      "redraftAdj": 0.7,
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 4:37 PM PT Dec 31. Earlier: Wilson (shoulder) was limited Dec 30, and with Zach Charbonnet practicing fully his lead role from Week 16 (24 carries, 113 yards, 12.9 half-PPR) is likely to shrink.",
+      "tag": "injury",
+      "redraftAdj": 1.0,
       "dynastyAdj": 0.98,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "4018",
@@ -256,11 +258,12 @@
     {
       "sleeperId": "12495",
       "name": "Ollie Gordon II",
-      "note": "Gordon (ankle) was limited in practice Dec 30 and is questionable on Sleeper for Week 17.",
+      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 4:37 PM PT Dec 31. Earlier: Gordon (ankle) was limited in practice Dec 30 and is questionable on Sleeper for Week 17.",
       "tag": "injury",
-      "redraftAdj": 0.9,
+      "redraftAdj": 1.0,
       "dynastyAdj": 1.0,
-      "status": "Questionable"
+      "status": null,
+      "auto": true
     },
     {
       "sleeperId": "13305",
@@ -654,11 +657,12 @@
     {
       "sleeperId": "11624",
       "name": "Xavier Worthy",
-      "note": "Worthy remains Questionable (shoulder) on Sleeper as of Dec. 31 for Saturday's game at the Chargers. He had no catches on 2 targets in Week 16.",
+      "note": "Sleeper now lists him out (shoulder) as of 4:37 PM PT Dec 31. Earlier: Worthy remains Questionable (shoulder) on Sleeper as of Dec. 31 for Saturday's game at the Chargers. He had no catches on 2 targets in Week 16.",
       "tag": "injury",
       "redraftAdj": 0.85,
       "dynastyAdj": 0.97,
-      "status": "Questionable"
+      "status": "Out",
+      "auto": true
     },
     {
       "sleeperId": "10229",
@@ -815,14 +819,14 @@
       "tag": "injury"
     },
     {
-      "auto": true,
-      "dynastyAdj": 1.0,
-      "name": "Woody Marks",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 7:12 AM PT Dec 30.",
-      "redraftAdj": 1.0,
       "sleeperId": "12474",
-      "status": null,
-      "tag": "injury"
+      "name": "Woody Marks",
+      "note": "Sleeper now lists him questionable (ankle) as of 4:37 PM PT Dec 31.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "auto": true,
@@ -855,14 +859,14 @@
       "tag": "injury"
     },
     {
-      "auto": true,
-      "dynastyAdj": 1.0,
-      "name": "Denzel Boston",
-      "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 7:12 AM PT Dec 30. Earlier: He is no longer on Sleeper's injury report as of Dec 30 (he had been questionable with an abdomen injury), after a 5-79-1 line in Week 16.",
-      "redraftAdj": 1.0,
       "sleeperId": "13346",
-      "status": null,
-      "tag": "injury"
+      "name": "Denzel Boston",
+      "note": "Sleeper now lists him questionable (hamstring) as of 4:37 PM PT Dec 31.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     },
     {
       "auto": true,
@@ -903,7 +907,37 @@
       "sleeperId": "9229",
       "status": null,
       "tag": "injury"
+    },
+    {
+      "sleeperId": "11631",
+      "name": "Brian Thomas Jr.",
+      "note": "Sleeper now lists him out (hamstring) as of 4:37 PM PT Dec 31.",
+      "tag": "injury",
+      "redraftAdj": 0.9,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "4034",
+      "name": "Christian McCaffrey",
+      "note": "Sleeper now lists him doubtful (abdomen) as of 4:37 PM PT Dec 31.",
+      "tag": "injury",
+      "redraftAdj": 0.93,
+      "dynastyAdj": 1.0,
+      "status": "Out",
+      "auto": true
+    },
+    {
+      "sleeperId": "5850",
+      "name": "Josh Jacobs",
+      "note": "Sleeper now lists him questionable (quadriceps) as of 4:37 PM PT Dec 31.",
+      "tag": "injury",
+      "redraftAdj": 0.98,
+      "dynastyAdj": 1.0,
+      "status": "Questionable",
+      "auto": true
     }
   ],
-  "statusChecked": "10:46 AM PT Dec 31"
+  "statusChecked": "4:37 PM PT Dec 31"
 }
