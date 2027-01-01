@@ -118,18 +118,18 @@
    "t": "NE"
   },
   "11565": {
-   "changed": "2026-12-30T06:30:56.037493+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 0.95,
+    "dynastyAdj": 0.96,
     "name": "J.J. McCarthy",
-    "note": "Sleeper's depth chart now has him as NYG's backup QB as of 10:30 PM PT Dec 29.",
-    "redraftAdj": 0.8,
+    "note": "Sleeper now lists him on injured reserve (thumb) as of 3:39 PM PT Jan 1. Earlier: He fractured his right (throwing) thumb in Week 16 and is out vs. Dallas on Jan 3, with Jameis Winston starting. The Giants hope he avoids surgery and returns in 'a couple weeks', but some reports say surgery is possible, so the timeline is unconfirmed.",
+    "redraftAdj": 0.2,
     "sleeperId": "11565",
-    "status": "Out",
-    "tag": "role_down"
+    "status": "IR",
+    "tag": "injury"
    },
-   "i": "Out",
+   "i": "IR",
    "qb1": false,
    "t": "NYG"
   },
@@ -185,6 +185,11 @@
    "i": null,
    "qb1": null,
    "t": "LAR"
+  },
+  "11593": {
+   "i": null,
+   "qb1": null,
+   "t": "DAL"
   },
   "11604": {
    "changed": "2026-12-24T22:56:23.500328+00:00",
@@ -287,18 +292,18 @@
    "t": "CAR"
   },
   "11648": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.99,
     "name": "Kedon Slovis",
-    "note": "Sleeper now lists him questionable (abdomen) as of 7:12 AM PT Dec 30.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him out (chest) as of 3:39 PM PT Jan 1. Earlier: He was a practice non-participant this week with a chest injury (Sleeper lists abdomen), and Carson Beck was named the Week 17 starter vs. Las Vegas.",
+    "redraftAdj": 0.85,
     "sleeperId": "11648",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "Out",
    "qb1": false,
    "t": "ARI"
   },
@@ -496,8 +501,18 @@
    "t": "LAC"
   },
   "12510": {
-   "changed": "2026-12-02T13:53:54.859629+00:00",
-   "i": null,
+   "changed": "2027-01-01T23:39:32.332463+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "Jalen Milroe",
+    "note": "Sleeper now lists him questionable (oblique) as of 3:39 PM PT Jan 1.",
+    "redraftAdj": 0.98,
+    "sleeperId": "12510",
+    "status": "Questionable",
+    "tag": "injury"
+   },
+   "i": "Questionable",
    "qb1": false,
    "t": "SEA"
   },
@@ -665,18 +680,18 @@
    "t": "LAR"
   },
   "13279": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Carnell Tate",
-    "note": "Sleeper now lists him questionable (ankle) as of 7:12 AM PT Dec 30. Earlier: Sleeper has upgraded him from out to questionable (ankle sprain) as of Dec 30. He has a low-grade sprain, and one report says Tennessee will give Week 17 an honest look but is more hopeful about Week 18 (single source, unconfirmed).",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him out (ankle) as of 3:39 PM PT Jan 1. Earlier: He did not practice Dec 30 with a low-grade ankle sprain, and Robert Saleh said his availability vs. Pittsburgh on Jan 3 remains to be seen. One report says Tennessee is more hopeful about Week 18 (single source, unconfirmed).",
+    "redraftAdj": 0.7,
     "sleeperId": "13279",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "Out",
    "qb1": null,
    "t": "TEN"
   },
@@ -713,16 +728,6 @@
   },
   "13289": {
    "changed": "2026-12-29T18:02:55.050075+00:00",
-   "entry": {
-    "auto": true,
-    "dynastyAdj": 1.05,
-    "name": "Drew Allar",
-    "note": "Sleeper's depth chart now has him as PIT's starting QB as of 10:02 AM PT Dec 29.",
-    "redraftAdj": 1.2,
-    "sleeperId": "13289",
-    "status": "",
-    "tag": "role_up"
-   },
    "i": null,
    "qb1": true,
    "t": "PIT"
@@ -797,18 +802,18 @@
    "t": "NYJ"
   },
   "13305": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Mike Washington Jr.",
-    "note": "Sleeper now lists him questionable (concussion) as of 7:12 AM PT Dec 30. Earlier: Washington (concussion from Dec 27) has moved from out to questionable on Sleeper, but he remains in the protocol with no reported clearance, and Fantasy Points advises planning for him to miss a week.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him out (concussion) as of 3:39 PM PT Jan 1. Earlier: Washington (concussion, Dec 27) remains questionable on Sleeper as of Dec 31 with no reported protocol clearance, and Dylan Laube would back up Ashton Jeanty if he sits vs. Arizona.",
+    "redraftAdj": 0.5,
     "sleeperId": "13305",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "Out",
    "qb1": null,
    "t": "LV"
   },
@@ -887,18 +892,18 @@
    "t": "DEN"
   },
   "13346": {
-   "changed": "2027-01-01T00:37:08.622105+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Denzel Boston",
-    "note": "Sleeper now lists him questionable (hamstring) as of 4:37 PM PT Dec 31.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:39 PM PT Jan 1. Earlier: Sleeper lists him questionable (hamstring) as of Dec 31 after a 5-79-1 line in Week 16. No practice report was found.",
+    "redraftAdj": 1.0,
     "sleeperId": "13346",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "CLE"
   },
@@ -977,18 +982,18 @@
    "t": "IND"
   },
   "13533": {
-   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Barion Brown",
-    "note": "Sleeper now lists him questionable (knee) as of 6:43 PM PT Dec 30.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:39 PM PT Jan 1.",
+    "redraftAdj": 1.0,
     "sleeperId": "13533",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "NO"
   },
@@ -1050,18 +1055,18 @@
    "t": "LAR"
   },
   "2216": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Mike Evans",
-    "note": "Sleeper now lists him questionable (achilles) as of 7:12 AM PT Dec 30. Earlier: Sleeper has upgraded Evans (Achilles tendinitis) from Out to Questionable as of Dec. 30. No coach update on his Week 17 availability was found.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him out (achilles) as of 3:39 PM PT Jan 1. Earlier: Evans remains Questionable (Achilles) on Sleeper as of Jan. 1; a report that he did not participate in a Week 17 practice is unconfirmed.",
+    "redraftAdj": 0.9,
     "sleeperId": "2216",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "Out",
    "qb1": null,
    "t": "SF"
   },
@@ -1163,18 +1168,18 @@
    "t": "SEA"
   },
   "4034": {
-   "changed": "2027-01-01T00:37:08.622105+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.95,
     "name": "Christian McCaffrey",
-    "note": "Sleeper now lists him doubtful (abdomen) as of 4:37 PM PT Dec 31.",
-    "redraftAdj": 0.93,
+    "note": "Sleeper now lists him out (abdomen) as of 3:39 PM PT Jan 1. Earlier: McCaffrey is doubtful on Sleeper and multiple reports (Fox, SF Chronicle, NBC) say he is expected to miss Week 17 vs. Philadelphia with a kidney issue after not practicing Dec 31; Sleeper lists it as abdomen, and further testing is pending.",
+    "redraftAdj": 0.15,
     "sleeperId": "4034",
     "status": "Out",
     "tag": "injury"
    },
-   "i": "Doubtful",
+   "i": "Out",
    "qb1": null,
    "t": "SF"
   },
@@ -1256,8 +1261,18 @@
    "t": "SEA"
   },
   "4983": {
-   "changed": "2026-12-26T10:01:07.093804+00:00",
-   "i": "Questionable",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
+   "entry": {
+    "auto": true,
+    "dynastyAdj": 1.0,
+    "name": "DJ Moore",
+    "note": "Sleeper now lists him out (knee) as of 3:39 PM PT Jan 1. Earlier: He was listed as DNP for the Bills' Dec 30 walkthrough with his hyperextended knee. Joe Brady said his Week 17 status is open, and Buffalo has essentially secured its playoff spot, which gives it room to rest him at Miami on Jan 3.",
+    "redraftAdj": 0.82,
+    "sleeperId": "4983",
+    "status": "Out",
+    "tag": "injury"
+   },
+   "i": "Out",
    "qb1": null,
    "t": "BUF"
   },
@@ -1342,18 +1357,18 @@
    "t": "ATL"
   },
   "5872": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
-    "dynastyAdj": 1.0,
+    "dynastyAdj": 0.99,
     "name": "Deebo Samuel Sr.",
-    "note": "Sleeper now lists him questionable (shoulder) as of 7:12 AM PT Dec 30. Earlier: Sleeper has upgraded him from out to questionable (shoulder) as of Dec 30 after he missed the Dec 27 game. No coach update on his Week 17 status has been found.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him out (shoulder) as of 3:39 PM PT Jan 1. Earlier: Kyle Shanahan said Dec 30 that he doesn't expect Samuel (shoulder) to practice this week and would be surprised if he plays vs. Philadelphia on Jan 3. He is likely to miss a second straight game.",
+    "redraftAdj": 0.35,
     "sleeperId": "5872",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "Out",
    "qb1": null,
    "t": "SF"
   },
@@ -1511,18 +1526,18 @@
    "t": "JAX"
   },
   "7525": {
-   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "DeVonta Smith",
-    "note": "Sleeper now lists him questionable (calf) as of 6:43 PM PT Dec 30.",
-    "redraftAdj": 0.98,
+    "note": "Sleeper now lists him out (calf) as of 3:39 PM PT Jan 1. Earlier: He did not practice Dec 30 with a calf injury ahead of the Jan 3 game at San Francisco. His Thursday status could not be confirmed.",
+    "redraftAdj": 0.85,
     "sleeperId": "7525",
-    "status": "Questionable",
+    "status": "Out",
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": "Out",
    "qb1": null,
    "t": "PHI"
   },
@@ -1558,18 +1573,18 @@
    "t": "DET"
   },
   "7553": {
-   "changed": "2026-12-30T21:25:21.729079+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Kyle Pitts Sr.",
-    "note": "Sleeper now lists him questionable (foot) as of 1:25 PM PT Dec 30.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:39 PM PT Jan 1. Earlier: Pitts (foot) was limited again Thursday, Dec. 31, but he has played through the same foot issue for three straight weeks and is likely available Sunday vs. New Orleans.",
+    "redraftAdj": 1.0,
     "sleeperId": "7553",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "ATL"
   },
@@ -1612,18 +1627,18 @@
    "t": "CAR"
   },
   "7600": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Pat Freiermuth",
-    "note": "Sleeper now lists him questionable (knee) as of 7:12 AM PT Dec 30. Earlier: Freiermuth (knee/hamstring) missed Week 16 vs. Carolina, but Sleeper now lists him questionable rather than out as of Dec. 30, ahead of Week 17 vs. Tennessee on Jan. 3. No practice report or coach update confirming his return was found (unconfirmed).",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:39 PM PT Jan 1. Earlier: Freiermuth (knee/hamstring) was limited again Thursday, Dec. 31, his second straight limited day, and is trending toward playing Week 17 at Tennessee with rookie Drew Allar making his first start.",
+    "redraftAdj": 1.0,
     "sleeperId": "7600",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "PIT"
   },
@@ -1657,18 +1672,18 @@
    "t": "DAL"
   },
   "8112": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Drake London",
-    "note": "Sleeper now lists him questionable (concussion) as of 7:12 AM PT Dec 30. Earlier: Sleeper has upgraded him from out to questionable (concussion) as of Dec 30. A Fantasy Footballers item says the coach called him day-to-day (single source, unconfirmed).",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:39 PM PT Jan 1. Earlier: He practiced in a limited capacity Dec 30 but is still in the concussion protocol after missing the Dec 27 loss to Tampa Bay. No Thursday report or clearance was found.",
+    "redraftAdj": 1.0,
     "sleeperId": "8112",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "ATL"
   },
@@ -1685,18 +1700,18 @@
    "t": "ARI"
   },
   "8130": {
-   "changed": "2026-12-31T02:43:17.890207+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Trey McBride",
-    "note": "Sleeper now lists him questionable (knee) as of 6:43 PM PT Dec 30.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:39 PM PT Jan 1. Earlier: McBride (knee) was limited again Thursday, Dec. 31, but coach Mike LaFleur downplayed the issue and he is tentatively on track to play Sunday vs. the Raiders.",
+    "redraftAdj": 1.0,
     "sleeperId": "8130",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "ARI"
   },
@@ -2039,18 +2054,18 @@
    "t": "LAC"
   },
   "9753": {
-   "changed": "2026-12-30T15:12:27.945838+00:00",
+   "changed": "2027-01-01T23:39:32.332463+00:00",
    "entry": {
     "auto": true,
     "dynastyAdj": 1.0,
     "name": "Zach Charbonnet",
-    "note": "Sleeper now lists him questionable (concussion) as of 7:12 AM PT Dec 30. Earlier: Charbonnet (concussion) has moved from out to questionable on Sleeper, and Mike Macdonald is optimistic he can clear the protocol and play Sunday vs. Carolina. As of Dec 29 no clearance or practice participation had been reported.",
-    "redraftAdj": 0.98,
+    "note": "Cleared: no longer on Sleeper's injury report (was questionable) as of 3:39 PM PT Jan 1. Earlier: Charbonnet (concussion) was a full practice participant for a second straight day Dec 31 and is on track to play Sunday at Carolina, though Sleeper still lists him questionable.",
+    "redraftAdj": 1.0,
     "sleeperId": "9753",
-    "status": "Questionable",
+    "status": null,
     "tag": "injury"
    },
-   "i": "Questionable",
+   "i": null,
    "qb1": null,
    "t": "SEA"
   },
